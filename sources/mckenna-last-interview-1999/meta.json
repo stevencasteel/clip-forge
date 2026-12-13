@@ -1,0 +1,41 @@
+{
+  "slug": "mckenna-last-interview-1999",
+  "title": "Terence McKenna: The Last Interview (with Erik Davis)",
+  "recorded_date": "1999-11",
+  "location": "South Kona, Big Island, Hawaii",
+  "media_type": "audio",
+  "speakers": [
+    "Terence McKenna",
+    "Erik Davis",
+    "Lorenzo Hagerty"
+  ],
+  "source_notes": "Originally recorded audio-only by Erik Davis for Wired Magazine (Nov 1999), later released as a 2-CD set and rebroadcast via Psychedelic Salon Podcasts #262 (Part 1) and #263 (Part 2).",
+  "transcription": {
+    "model": "models/gemini-transcribe-1",
+    "mode": "verbatim",
+    "word_timestamps": true,
+    "vocab_file": "vocab/terence-mckenna.txt"
+  },
+  "parts": [
+    {
+      "id": "pt1",
+      "original_filename": "262-McKennaDavisPt1.mp3",
+      "duration_seconds": 4362.38,
+      "word_count": 8951,
+      "raw_aistudio_json": "raw/pt1-aistudio.json",
+      "words_json": "pt1-words.json",
+      "subtitles_srt": "pt1-subtitles.srt",
+      "subtitles_kinetic_srt": "pt1-subtitles-kinetic.srt",
+      "transcript_txt": "pt1-transcript.txt"
+    }
+  ],
+  "tags": [
+    "terence-mckenna",
+    "erik-davis",
+    "psychedelic-salon",
+    "alchemy",
+    "internet",
+    "psychedelics",
+    "philosophy"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "project": "clip-forge",
+  "owner": "stevencasteel",
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "sources": [
+    {
+      "slug": "mckenna-last-interview-1999",
+      "title": "Terence McKenna: The Last Interview (with Erik Davis)",
+      "date": "1999-11",
+      "media_type": "audio",
+      "parts_ingested": [
+        "pt1"
+      ],
+      "parts_pending": [
+        "pt2"
+      ],
+      "meta_path": "sources/mckenna-last-interview-1999/meta.json",
+      "tags": [
+        "terence-mckenna",
+        "erik-davis",
+        "alchemy",
+        "internet",
+        "psychedelics"
+      ]
+    }
+  ],
+  "planned_sources": [
+    {
+      "slug": "mckenna-john-hazard-1998",
+      "title": "Terence McKenna: Interview with John Hazard (Hawaii, Oct 1998)",
+      "date": "1998-10",
+      "media_type": "video",
+      "reference_url": "https://www.youtube.com/watch?v=laRHM0AG14s",
+      "notes": "Outdoor Hawaii video interview; contains the 'weirder and weirder / novelty theory can come out of the woods / next 14 years' sequence (~53:40-55:15)."
+    },
+    {
+      "slug": "mckenna-the-last-word-1999",
+      "title": "Terence McKenna: The Last Word (with Graham Jefferys, Dec 1999)",
+      "date": "1999-12-09",
+      "media_type": "video",
+      "reference_url": "https://www.youtube.com/watch?v=SEFVC5e6JdI",
+      "notes": "Final filmed video interview in Hawaii."
+    }
+  ],
+  "clips": []
+}

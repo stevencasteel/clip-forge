@@ -1,0 +1,5255 @@
+1
+00:00:18,440 --> 00:00:20,800
+Greetings from cyberdelic space. This is
+
+2
+00:00:20,800 --> 00:00:22,520
+Lorenzo and I'm your host here in the
+
+3
+00:00:22,520 --> 00:00:25,800
+psychedelic salon. And to begin with, I
+
+4
+00:00:25,800 --> 00:00:27,520
+would like to thank some of our fellow
+
+5
+00:00:27,520 --> 00:00:29,440
+saloners who made donations either
+
+6
+00:00:29,440 --> 00:00:32,000
+directly to the salon or by buying a copy
+
+7
+00:00:32,000 --> 00:00:34,160
+of my pay what you can audio book, my
+
+8
+00:00:34,160 --> 00:00:35,800
+novel The Genesis Generation.
+
+9
+00:00:36,680 --> 00:00:40,480
+And these generous souls are Eric R,
+
+10
+00:00:40,480 --> 00:00:46,000
+Geoffrey S, Joshua M, Franklin H, Paul D,
+
+11
+00:00:46,000 --> 00:00:50,440
+Katuah, Paul W, JLR Murals.
+
+12
+00:00:50,680 --> 00:00:53,400
+And I'd also like to thank Carl S and the
+
+13
+00:00:53,400 --> 00:00:55,120
+rest of our fellow saloners who have
+
+14
+00:00:55,120 --> 00:00:57,200
+contributed to Dennis McKenna's
+
+15
+00:00:57,200 --> 00:00:59,720
+Kickstarter project, which I'll mention
+
+16
+00:00:59,720 --> 00:01:01,080
+again at the end of this podcast.
+
+17
+00:01:02,200 --> 00:01:04,520
+Also, there is one of our fellow saloners
+
+18
+00:01:04,520 --> 00:01:06,560
+who has gone way over and above the call
+
+19
+00:01:06,560 --> 00:01:09,640
+of duty, and that is John J, whose second
+
+20
+00:01:09,640 --> 00:01:12,040
+donation this year has now made him one of
+
+21
+00:01:12,040 --> 00:01:15,240
+our top four all-time donors, someone I
+
+22
+00:01:15,240 --> 00:01:16,160
+think of as a patron.
+
+23
+00:01:17,080 --> 00:01:19,160
+And here's a note that John sent along
+
+24
+00:01:19,160 --> 00:01:20,480
+with his very generous check.
+
+25
+00:01:20,480 --> 00:01:22,920
+I'd like to read that for you now.
+
+26
+00:01:22,920 --> 00:01:25,200
+Hey Lorenzo, just finished listening to
+
+27
+00:01:25,200 --> 00:01:27,000
+the last two Terence McKenna talks that
+
+28
+00:01:27,000 --> 00:01:29,320
+you put up, and it certainly helped to
+
+29
+00:01:29,320 --> 00:01:31,280
+snap me out of the bad funk that I was
+
+30
+00:01:31,280 --> 00:01:33,520
+in. In gratitude, I'd like to give you
+
+31
+00:01:33,520 --> 00:01:35,800
+another chunk of my corporate slave wages
+
+32
+00:01:35,800 --> 00:01:38,280
+to help cover your costs because quite
+
+33
+00:01:38,280 --> 00:01:40,040
+honestly, I wouldn't be the rock star
+
+34
+00:01:40,040 --> 00:01:42,480
+programmer that my company thinks I am if
+
+35
+00:01:42,480 --> 00:01:45,000
+I didn't have the salon to lift my spirits
+
+36
+00:01:45,000 --> 00:01:46,680
+here in my grey-walled cubicle.
+
+37
+00:01:47,480 --> 00:01:49,360
+Thanks again for your work and dedication.
+
+38
+00:01:49,360 --> 00:01:53,280
+Sincerely, John. Well, John, your letter
+
+39
+00:01:53,280 --> 00:01:55,600
+really touched me, and particularly in
+
+40
+00:01:55,600 --> 00:01:58,440
+view of the fact that I too spent many a
+
+41
+00:01:58,440 --> 00:02:00,800
+long, dull year in a grey-walled cubicle
+
+42
+00:02:00,800 --> 00:02:01,360
+cutting code.
+
+43
+00:02:02,200 --> 00:02:04,360
+Although I never did make it to the rock
+
+44
+00:02:04,360 --> 00:02:06,480
+star league, and that's probably why
+
+45
+00:02:06,480 --> 00:02:07,960
+eventually I got sidelined into
+
+46
+00:02:07,960 --> 00:02:11,080
+management. But that's another story.
+
+47
+00:02:11,080 --> 00:02:13,120
+My point in reading John's letter is to
+
+48
+00:02:13,120 --> 00:02:15,520
+emphasize that we all have to continually
+
+49
+00:02:15,520 --> 00:02:17,960
+find ways to hold ourselves together,
+
+50
+00:02:17,960 --> 00:02:20,600
+whether it's the salon, other podcasts,
+
+51
+00:02:20,600 --> 00:02:21,960
+music, reading, or whatever.
+
+52
+00:02:22,920 --> 00:02:25,720
+As world events continue to unravel at an
+
+53
+00:02:25,720 --> 00:02:29,400
+ever increasing speed, it's you and me and
+
+54
+00:02:29,400 --> 00:02:31,320
+the rest of the psychedelically inclined
+
+55
+00:02:31,320 --> 00:02:34,160
+thinkers on this little planet who I think
+
+56
+00:02:34,160 --> 00:02:36,360
+are going to be the ones who are likely
+
+57
+00:02:36,360 --> 00:02:38,640
+leaned upon by our friends and families
+
+58
+00:02:38,640 --> 00:02:40,000
+when things get really strange.
+
+59
+00:02:40,920 --> 00:02:43,040
+And most likely that's going to be sooner
+
+60
+00:02:43,040 --> 00:02:45,400
+rather than later. And don't think that
+
+61
+00:02:45,400 --> 00:02:47,080
+you weren't meant to be one of the strong
+
+62
+00:02:47,080 --> 00:02:49,520
+ones. The fact is that you wouldn't even
+
+63
+00:02:49,520 --> 00:02:51,200
+be listening to these podcasts if you
+
+64
+00:02:51,200 --> 00:02:53,360
+weren't a long-term survivor. Instead,
+
+65
+00:02:53,360 --> 00:02:55,280
+you'd be out chasing that ever elusive
+
+66
+00:02:55,280 --> 00:02:59,080
+material dream. So, to John and to all of
+
+67
+00:02:59,080 --> 00:03:01,480
+us current and former cubicle workers,
+
+68
+00:03:01,480 --> 00:03:03,440
+factory workers, professionals, farm
+
+69
+00:03:03,440 --> 00:03:06,560
+workers, and military women and men, all
+
+70
+00:03:06,560 --> 00:03:08,800
+of which occupations I've had at one time
+
+71
+00:03:08,800 --> 00:03:09,680
+in my life or another.
+
+72
+00:03:10,820 --> 00:03:13,300
+Well, I guess almost all of them.
+
+73
+00:03:13,300 --> 00:03:15,500
+I was a military man, but not a military
+
+74
+00:03:15,500 --> 00:03:17,340
+woman. But then I guess you could have
+
+75
+00:03:17,340 --> 00:03:18,420
+figured that out on your own.
+
+76
+00:03:18,420 --> 00:03:19,900
+At least I hope so.
+
+77
+00:03:19,900 --> 00:03:22,460
+Anyway, all kidding aside, I want to thank
+
+78
+00:03:22,460 --> 00:03:24,860
+you all for having the courage to get up
+
+79
+00:03:24,860 --> 00:03:26,620
+and go at it again each and every day.
+
+80
+00:03:27,260 --> 00:03:29,860
+I know how hard that can be sometimes, and
+
+81
+00:03:29,860 --> 00:03:32,660
+you're all heroes in my book.
+
+82
+00:03:32,660 --> 00:03:35,700
+Now, as promised in my last podcast, today
+
+83
+00:03:35,700 --> 00:03:38,020
+I'm going to play part one of the last
+
+84
+00:03:38,020 --> 00:03:39,900
+interview that Terence McKenna gave before
+
+85
+00:03:39,900 --> 00:03:42,300
+his untimely death in April of 2000.
+
+86
+00:03:43,180 --> 00:03:45,300
+As I mentioned last week, we have three
+
+87
+00:03:45,300 --> 00:03:46,940
+people to thank for the opportunity to
+
+88
+00:03:46,940 --> 00:03:49,260
+play this interview. First of all, it
+
+89
+00:03:49,260 --> 00:03:51,820
+began when fellow saloner Alex Chuck Wall
+
+90
+00:03:51,820 --> 00:03:54,700
+took it upon himself to get permission to
+
+91
+00:03:54,700 --> 00:03:55,860
+play it here in the salon.
+
+92
+00:03:56,480 --> 00:03:58,280
+And with the help of the traveler, they
+
+93
+00:03:58,280 --> 00:04:00,640
+were able to make the two CD set of
+
+94
+00:04:00,640 --> 00:04:02,480
+recordings available for me to play here
+
+95
+00:04:02,480 --> 00:04:05,600
+in the salon. So after they contacted me
+
+96
+00:04:05,600 --> 00:04:08,160
+to let me know that, I asked Erik Davis if
+
+97
+00:04:08,160 --> 00:04:10,720
+it was okay with him, for as you know,
+
+98
+00:04:10,720 --> 00:04:12,680
+Erik Davis is the one who actually
+
+99
+00:04:12,680 --> 00:04:14,360
+conducted the interview for Wired
+
+100
+00:04:14,360 --> 00:04:17,960
+Magazine. And here's what Erik had to say.
+
+101
+00:04:17,960 --> 00:04:19,560
+Hey man, go for it.
+
+102
+00:04:19,560 --> 00:04:22,480
+I own the tapes. The CD we made has long
+
+103
+00:04:22,480 --> 00:04:24,800
+ago sold out, though I still have a few
+
+104
+00:04:24,800 --> 00:04:26,160
+copies, so let it fly.
+
+105
+00:04:27,000 --> 00:04:28,560
+Not sure if you're going to introduce the
+
+106
+00:04:28,560 --> 00:04:30,440
+interviews, but please just mention my
+
+107
+00:04:30,440 --> 00:04:32,800
+name and Wired's name. Let me know when
+
+108
+00:04:32,800 --> 00:04:34,640
+you release them so I can send folks that
+
+109
+00:04:34,640 --> 00:04:37,280
+way. I know there are already chopped up
+
+110
+00:04:37,280 --> 00:04:39,920
+versions floating around the MP3 verse, so
+
+111
+00:04:39,920 --> 00:04:41,400
+I'm glad that this dude made some
+
+112
+00:04:41,400 --> 00:04:46,240
+continuous tracks. Cheers, Erik. And thank
+
+113
+00:04:46,240 --> 00:04:48,200
+you to the three of you for making this
+
+114
+00:04:48,200 --> 00:04:50,120
+important piece of our tribe's history
+
+115
+00:04:50,120 --> 00:04:52,120
+available to all of our fellow saloners.
+
+116
+00:04:52,720 --> 00:04:54,880
+And in particular, I do want to again
+
+117
+00:04:54,880 --> 00:04:57,880
+thank Erik Davis because it was Erik back
+
+118
+00:04:57,880 --> 00:05:01,000
+in 2003 who was the first speaker to agree
+
+119
+00:05:01,000 --> 00:05:03,240
+to talk at my initial Palenque Norte
+
+120
+00:05:03,240 --> 00:05:04,760
+lecture series at the Burning Man
+
+121
+00:05:04,760 --> 00:05:07,240
+festival. And it was Erik who was also
+
+122
+00:05:07,240 --> 00:05:09,280
+very instrumental in helping me to get
+
+123
+00:05:09,280 --> 00:05:11,280
+some of the other speakers involved.
+
+124
+00:05:11,280 --> 00:05:13,400
+People like Daniel Pinchbeck and Allison
+
+125
+00:05:13,400 --> 00:05:16,600
+and Alex Grey. You see, it was out of the
+
+126
+00:05:16,600 --> 00:05:18,440
+Palenque Norte lectures that this little
+
+127
+00:05:18,440 --> 00:05:20,120
+psychedelic salon project has grown.
+
+128
+00:05:21,000 --> 00:05:23,120
+And so I give Erik a lot of credit and
+
+129
+00:05:23,120 --> 00:05:25,360
+thanks for his long time support of the
+
+130
+00:05:25,360 --> 00:05:28,320
+salon and of our Burning Man projects.
+
+131
+00:05:28,320 --> 00:05:31,120
+And now, without any further ado, let's
+
+132
+00:05:31,120 --> 00:05:33,680
+join Erik Davis and Terence McKenna in
+
+133
+00:05:33,680 --> 00:05:35,800
+Terence's home sometime around the end of
+
+134
+00:05:35,800 --> 00:05:37,480
+October 1999.
+
+135
+00:05:38,480 --> 00:05:40,640
+And in about six months time after this
+
+136
+00:05:40,640 --> 00:05:42,800
+interview, Terence would be gone.
+
+137
+00:05:42,800 --> 00:05:45,360
+And as you will now hear, although hope
+
+138
+00:05:45,360 --> 00:05:47,160
+for his survival at the time was still
+
+139
+00:05:47,160 --> 00:05:49,320
+quite high, the effects of his recent
+
+140
+00:05:49,320 --> 00:05:51,720
+brain surgery and the multiple medications
+
+141
+00:05:51,720 --> 00:05:54,160
+they were giving him seem to have worn him
+
+142
+00:05:54,160 --> 00:05:56,740
+down a bit. But while it isn't the same
+
+143
+00:05:56,740 --> 00:05:58,860
+old bouncy Terence that we know and love,
+
+144
+00:05:58,860 --> 00:06:01,060
+I think that you'll be amazed as I am at
+
+145
+00:06:01,060 --> 00:06:03,940
+the power of the mind of Terence McKenna,
+
+146
+00:06:03,940 --> 00:06:06,260
+along with his ability to make complex
+
+147
+00:06:06,260 --> 00:06:08,940
+ideas understandable, both of which powers
+
+148
+00:06:08,940 --> 00:06:10,300
+stayed with him right up until the end.
+
+149
+00:06:11,660 --> 00:06:13,380
+Now let's join Erik Davis for an
+
+150
+00:06:13,380 --> 00:06:15,540
+introduction to the last interview of
+
+151
+00:06:15,540 --> 00:06:21,100
+Terence McKenna. I'm Erik Davis, and I had
+
+152
+00:06:21,100 --> 00:06:22,860
+the great good fortune of spending a few
+
+153
+00:06:22,860 --> 00:06:24,340
+days with Terence McKenna and his
+
+154
+00:06:24,340 --> 00:06:26,460
+girlfriend Christy Silness in their jungle
+
+155
+00:06:26,460 --> 00:06:28,540
+home on the island of Hawaii in November
+
+156
+00:06:28,540 --> 00:06:29,460
+1999.
+
+157
+00:06:30,600 --> 00:06:32,840
+Sadly, the occasion was not so fortunate.
+
+158
+00:06:32,840 --> 00:06:34,680
+McKenna had been diagnosed with a brain
+
+159
+00:06:34,680 --> 00:06:36,760
+tumor the previous summer, and he was home
+
+160
+00:06:36,760 --> 00:06:39,440
+recovering from a recent craniotomy.
+
+161
+00:06:39,440 --> 00:06:41,120
+I was there to profile him for Wired
+
+162
+00:06:41,120 --> 00:06:42,680
+Magazine, and it turned out to be the
+
+163
+00:06:42,680 --> 00:06:44,920
+final interview he gave before his death
+
+164
+00:06:44,920 --> 00:06:47,440
+at the age of 53 in April 2000.
+
+165
+00:06:48,600 --> 00:06:50,520
+McKenna's home lay along a rutted road
+
+166
+00:06:50,520 --> 00:06:52,320
+that wound its way up the slopes of Mauna
+
+167
+00:06:52,320 --> 00:06:54,520
+Loa from the South Kona coast.
+
+168
+00:06:54,520 --> 00:06:56,840
+It was a white modernist origami structure
+
+169
+00:06:56,840 --> 00:06:59,000
+topped with a massive satellite dish and a
+
+170
+00:06:59,000 --> 00:07:01,000
+small astronomy dome designed to house a
+
+171
+00:07:01,000 --> 00:07:03,080
+telescope that McKenna could not yet
+
+172
+00:07:03,080 --> 00:07:03,440
+afford.
+
+173
+00:07:04,320 --> 00:07:06,160
+The house and gardens were surrounded by a
+
+174
+00:07:06,160 --> 00:07:08,280
+riot of vegetation, but among the native
+
+175
+00:07:08,280 --> 00:07:10,720
+flora lay thick ropes of Banisteriopsis
+
+176
+00:07:10,720 --> 00:07:13,480
+caapi and a sprinkling of flowering Salvia
+
+177
+00:07:13,480 --> 00:07:13,800
+divinorum.
+
+178
+00:07:15,320 --> 00:07:16,880
+Every morning I ascended a spiral
+
+179
+00:07:16,880 --> 00:07:19,240
+staircase decorated with blue LEDs to get
+
+180
+00:07:19,240 --> 00:07:21,160
+to the study, where McKenna spent the bulk
+
+181
+00:07:21,160 --> 00:07:23,000
+of his time either working on his
+
+182
+00:07:23,000 --> 00:07:25,200
+Macintosh or sitting cross-legged on the
+
+183
+00:07:25,200 --> 00:07:27,600
+floor before a small oriental carpet,
+
+184
+00:07:27,600 --> 00:07:29,480
+surrounded by books, smoking
+
+185
+00:07:29,480 --> 00:07:31,720
+paraphernalia, and twigs of sage he
+
+186
+00:07:31,720 --> 00:07:33,640
+occasionally lit up and wafted through the
+
+187
+00:07:33,640 --> 00:07:33,740
+air.
+
+188
+00:07:35,080 --> 00:07:37,840
+His library was magnificent, thousands of
+
+189
+00:07:37,840 --> 00:07:40,520
+books on alchemy, Tibetan art, Hindu
+
+190
+00:07:40,520 --> 00:07:43,680
+metaphysics, systems theory, archaeology,
+
+191
+00:07:43,680 --> 00:07:47,080
+astronomy, and of course, psychoactive
+
+192
+00:07:47,080 --> 00:07:49,720
+lore. During the day, I asked the usual
+
+193
+00:07:49,720 --> 00:07:51,880
+reporter's questions, but in the evening
+
+194
+00:07:51,880 --> 00:07:54,600
+we would relax and follow less quotidian
+
+195
+00:07:54,600 --> 00:07:56,440
+pathways through the cosmos of
+
+196
+00:07:56,440 --> 00:07:57,120
+conversation.
+
+197
+00:07:58,020 --> 00:08:00,540
+McKenna rose to the occasion of his own
+
+198
+00:08:00,540 --> 00:08:02,860
+mortal condition, and though he tired
+
+199
+00:08:02,860 --> 00:08:05,500
+quickly and occasionally spaced out, he
+
+200
+00:08:05,500 --> 00:08:08,060
+was as brilliant and funny as ever.
+
+201
+00:08:08,060 --> 00:08:10,620
+What follows are edited portions of these
+
+202
+00:08:10,620 --> 00:08:11,000
+dialogues.
+
+203
+00:08:11,940 --> 00:08:16,020
+So what was your what was your first like
+
+204
+00:08:16,020 --> 00:08:19,060
+encounter like with psychedelics either in
+
+205
+00:08:19,060 --> 00:08:24,060
+a strong way or just Well, it was a friend
+
+206
+00:08:24,060 --> 00:08:26,580
+of a friend of mine when I graduated from
+
+207
+00:08:26,580 --> 00:08:29,340
+high school and they were building that
+
+208
+00:08:29,340 --> 00:08:34,000
+band. So he insisted that we eventually
+
+209
+00:08:34,000 --> 00:08:39,400
+smoke pot and take acid and and I had
+
+210
+00:08:39,400 --> 00:08:42,720
+never encountered old lefties or acid
+
+211
+00:08:42,720 --> 00:08:47,320
+heads or musicians or people who gave a
+
+212
+00:08:47,320 --> 00:08:49,200
+shit about any of this stuff before.
+
+213
+00:08:49,360 --> 00:08:50,480
+It was all new to me.
+
+214
+00:08:50,480 --> 00:08:54,200
+I had just come from Colorado to the West
+
+215
+00:08:54,200 --> 00:08:58,200
+Coast, so I was easily swept into all of
+
+216
+00:08:58,200 --> 00:09:03,760
+this. And yeah, he and his friends were
+
+217
+00:09:03,760 --> 00:09:04,160
+into
+
+218
+00:09:07,700 --> 00:09:10,360
+who was that strange heroin based
+
+219
+00:09:10,360 --> 00:09:13,920
+comedian? Lenny Bruce? No, no, not Lenny
+
+220
+00:09:13,920 --> 00:09:18,320
+Bruce. Stranger, more heroin based.
+
+221
+00:09:18,320 --> 00:09:18,560
+The
+
+222
+00:09:20,080 --> 00:09:25,400
+the guy who did the thing about denaz.
+
+223
+00:09:25,400 --> 00:09:29,600
+Lord Buckley. Oh, okay. Yeah.
+
+224
+00:09:29,600 --> 00:09:31,320
+And they were into all of this stuff.
+
+225
+00:09:31,500 --> 00:09:34,160
+And I had been studying the Evergreen
+
+226
+00:09:34,160 --> 00:09:37,440
+Review for a couple of years trying to
+
+227
+00:09:37,440 --> 00:09:38,960
+figure out what was going on with the
+
+228
+00:09:38,960 --> 00:09:41,800
+culture, but when I finally got to the
+
+229
+00:09:41,800 --> 00:09:44,600
+scene and all this acid and all this left
+
+230
+00:09:44,600 --> 00:09:49,360
+wing politics and all that, then I
+
+231
+00:09:49,360 --> 00:09:50,000
+understood and
+
+232
+00:09:51,920 --> 00:09:53,800
+So anyway, so you got so he turned he
+
+233
+00:09:53,800 --> 00:09:58,540
+turned He basically turned me on and Were
+
+234
+00:09:58,540 --> 00:10:01,220
+you kind of fascinated from the get-go?
+
+235
+00:10:01,220 --> 00:10:03,700
+Well, I'd been worrying about mescaline
+
+236
+00:10:03,700 --> 00:10:07,860
+since I'd read Doors of Perception three
+
+237
+00:10:07,860 --> 00:10:09,460
+or four years before.
+
+238
+00:10:10,800 --> 00:10:15,980
+And I'd also read um Havelock Ellis's The
+
+239
+00:10:15,980 --> 00:10:19,540
+Dance of Life, which has a long chapter on
+
+240
+00:10:19,540 --> 00:10:23,700
+mescaline. Actually, that that passage in
+
+241
+00:10:23,700 --> 00:10:27,500
+Havelock Ellis, it's only a page or so, is
+
+242
+00:10:27,500 --> 00:10:32,340
+one of the most seducing passages in all
+
+243
+00:10:32,340 --> 00:10:33,660
+of psychedelic literature.
+
+244
+00:10:34,980 --> 00:10:36,900
+They were to He was taking peyote at the
+
+245
+00:10:36,900 --> 00:10:39,260
+turn of the century. These are the people
+
+246
+00:10:39,260 --> 00:10:42,580
+who really got into the under the wire.
+
+247
+00:10:42,580 --> 00:10:45,260
+People who took it a hundred years ago.
+
+248
+00:10:45,260 --> 00:10:46,020
+Can you imagine?
+
+249
+00:10:47,800 --> 00:10:52,980
+That is hard to grab hold of.
+
+250
+00:10:52,980 --> 00:10:56,340
+But you Were you always sort of partly as
+
+251
+00:10:56,340 --> 00:11:00,300
+much influenced by uh the kind of
+
+252
+00:11:00,300 --> 00:11:03,740
+alchemical, mystical book historical books
+
+253
+00:11:03,740 --> 00:11:06,780
+you read in some way as as well as like
+
+254
+00:11:06,780 --> 00:11:11,140
+the more primal, evolving Well, I was
+
+255
+00:11:11,140 --> 00:11:15,860
+raised by Catholic rationalists, so you
+
+256
+00:11:15,860 --> 00:11:17,540
+know, it's hard to square that.
+
+257
+00:11:17,540 --> 00:11:19,580
+In other words, you would run around
+
+258
+00:11:19,580 --> 00:11:21,180
+spending part of your time trying to
+
+259
+00:11:21,180 --> 00:11:24,180
+understand the nature of guardian angels,
+
+260
+00:11:24,180 --> 00:11:27,100
+and the rest of the time grappling with
+
+261
+00:11:27,100 --> 00:11:31,260
+fairly rational concepts. I mean, my
+
+262
+00:11:31,260 --> 00:11:36,500
+family's basic orientation was mining and
+
+263
+00:11:36,500 --> 00:11:39,660
+not science in the sense of degreed
+
+264
+00:11:39,660 --> 00:11:43,060
+science, but my father was an electrician.
+
+265
+00:11:44,120 --> 00:11:48,680
+My uncles ran radio and television repair
+
+266
+00:11:48,680 --> 00:11:53,360
+shops, and my father flew, navigated, did
+
+267
+00:11:53,360 --> 00:11:58,120
+radio. So uh But I did spend a lot of
+
+268
+00:11:58,120 --> 00:12:01,360
+time grappling with shit like the nature
+
+269
+00:12:01,360 --> 00:12:07,240
+of the soul, the nature of sin, all of
+
+270
+00:12:07,240 --> 00:12:10,960
+these imponderables, you know? And of
+
+271
+00:12:10,960 --> 00:12:12,640
+course, what you end up doing is you end
+
+272
+00:12:12,640 --> 00:12:19,360
+up reading scholars of mysticism.
+
+273
+00:12:19,360 --> 00:12:22,760
+And then I would read about what John of
+
+274
+00:12:22,760 --> 00:12:25,440
+the Cross or somebody else had got hold
+
+275
+00:12:25,440 --> 00:12:27,280
+of, and then I would try for it.
+
+276
+00:12:28,260 --> 00:12:33,020
+And I recall getting too far, but uh When
+
+277
+00:12:33,020 --> 00:12:34,980
+you were still Quite young.
+
+278
+00:12:34,980 --> 00:12:36,540
+Right. When you So were you still thinking
+
+279
+00:12:36,540 --> 00:12:39,740
+in the Catholic Yeah, because it was all
+
+280
+00:12:39,740 --> 00:12:42,620
+religious mysticism. There was no other
+
+281
+00:12:42,620 --> 00:12:47,900
+form of mysticism before I guess before
+
+282
+00:12:47,900 --> 00:12:50,500
+Huxley published his books. I mean, it was
+
+283
+00:12:50,500 --> 00:12:56,140
+somehow uh Well, for Catholics, there was
+
+284
+00:12:56,140 --> 00:12:57,620
+no other form of mysticism.
+
+285
+00:12:57,780 --> 00:13:02,300
+There was Anschpenski-itis and
+
+286
+00:13:02,300 --> 00:13:06,500
+Gurdjieffianism and all these peculiar But
+
+287
+00:13:06,500 --> 00:13:09,660
+none of that was quite kosher.
+
+288
+00:13:14,820 --> 00:13:17,580
+Did you Did you Did you have a uh a
+
+289
+00:13:17,580 --> 00:13:20,220
+break with Catholicism or did it just
+
+290
+00:13:20,220 --> 00:13:22,500
+mutate into all of your It sort of
+
+291
+00:13:22,500 --> 00:13:26,140
+mutated. I read Jung is what happened.
+
+292
+00:13:26,260 --> 00:13:30,380
+I read I first read Psychology and Alchemy
+
+293
+00:13:30,380 --> 00:13:35,100
+and that led me onto um the other one
+
+294
+00:13:35,100 --> 00:13:37,220
+which is deeper about all of that.
+
+295
+00:13:39,200 --> 00:13:41,340
+It's something about the nature of the
+
+296
+00:13:41,340 --> 00:13:45,820
+Christos and alchemy and And then I saw
+
+297
+00:13:45,820 --> 00:13:50,820
+what the how these geographically defined
+
+298
+00:13:50,820 --> 00:13:54,860
+religious impulses could be part of some
+
+299
+00:13:54,860 --> 00:13:57,380
+broader, deeper thing.
+
+300
+00:13:58,380 --> 00:14:01,940
+And alchemy, it was a revelation to me,
+
+301
+00:14:01,940 --> 00:14:06,300
+all that. I didn't get religious history
+
+302
+00:14:06,300 --> 00:14:10,100
+from the church the way I got it from Jung
+
+303
+00:14:10,100 --> 00:14:12,740
+because from Jung I realized it was books.
+
+304
+00:14:14,060 --> 00:14:16,500
+And so you could read these books.
+
+305
+00:14:16,500 --> 00:14:19,540
+I mean, it was torment torturous.
+
+306
+00:14:19,540 --> 00:14:22,580
+It was when I was first going to Cal, but
+
+307
+00:14:22,580 --> 00:14:25,100
+on the other hand, I had a library card
+
+308
+00:14:25,100 --> 00:14:29,060
+and I could actually get at this stuff in
+
+309
+00:14:29,060 --> 00:14:31,140
+whatever form it can ever be gotten at.
+
+310
+00:14:31,300 --> 00:14:33,780
+I mean, alchemy makes no sense at all if
+
+311
+00:14:33,780 --> 00:14:35,500
+you actually read the literature.
+
+312
+00:14:35,500 --> 00:14:37,940
+Right. So when you decided to start
+
+313
+00:14:37,940 --> 00:14:39,900
+speaking and doing these conferences and
+
+314
+00:14:39,900 --> 00:14:42,780
+speaking on the radio, did you have a
+
+315
+00:14:42,780 --> 00:14:44,380
+sense of your of a kind of mission?
+
+316
+00:14:45,020 --> 00:14:47,100
+Well, I always felt people should know
+
+317
+00:14:47,100 --> 00:14:49,420
+about psychedelics, that that was the
+
+318
+00:14:49,420 --> 00:14:54,100
+untold story, you know? That if there was
+
+319
+00:14:54,100 --> 00:14:56,860
+anything new to be said or brought into
+
+320
+00:14:56,860 --> 00:15:01,500
+the cultural dialogue, it was the news
+
+321
+00:15:01,500 --> 00:15:05,500
+that these psychedelics were not these
+
+322
+00:15:05,500 --> 00:15:10,020
+very tricky to manufacture drugs like LSD,
+
+323
+00:15:10,020 --> 00:15:12,460
+but that it was really about plants.
+
+324
+00:15:13,580 --> 00:15:15,420
+And I don't know if I would say I had
+
+325
+00:15:15,420 --> 00:15:18,060
+a sense of mission. I certainly thought it
+
+326
+00:15:18,060 --> 00:15:22,100
+was a fine idea that people realize.
+
+327
+00:15:22,100 --> 00:15:24,460
+And I was also interested in feedback.
+
+328
+00:15:25,440 --> 00:15:28,600
+You know, it wasn't that I wanted to
+
+329
+00:15:28,600 --> 00:15:30,600
+enlighten people. I wanted to hear what
+
+330
+00:15:30,600 --> 00:15:33,440
+people had to say about this stuff because
+
+331
+00:15:33,440 --> 00:15:36,760
+to me it was all so confounding, the
+
+332
+00:15:36,760 --> 00:15:38,840
+transformations of language, the
+
+333
+00:15:41,200 --> 00:15:43,080
+what it did to information.
+
+334
+00:15:43,080 --> 00:15:45,360
+I mean, that's still what psychedelics are
+
+335
+00:15:45,360 --> 00:15:48,520
+about, is what it does to information.
+
+336
+00:15:48,520 --> 00:15:49,840
+So, you know, talk talk about that a
+
+337
+00:15:49,840 --> 00:15:53,480
+little bit. How How do you Well, it seems
+
+338
+00:15:53,480 --> 00:15:58,840
+to show some kind of uh how would you put
+
+339
+00:15:58,840 --> 00:16:03,520
+it? Some kind of universality of source or
+
+340
+00:16:03,520 --> 00:16:03,680
+some
+
+341
+00:16:04,620 --> 00:16:09,740
+some uh language is not syntax, it's not
+
+342
+00:16:09,740 --> 00:16:12,460
+grammar, it's none of these things.
+
+343
+00:16:12,460 --> 00:16:18,580
+It's some kind of divine uh you could
+
+344
+00:16:18,580 --> 00:16:22,420
+almost call energy which flows out of
+
+345
+00:16:22,420 --> 00:16:26,580
+objects and situations. Everything wants
+
+346
+00:16:26,580 --> 00:16:30,220
+to communicate. And so then what the chain
+
+347
+00:16:30,220 --> 00:16:34,180
+of being is is somehow handing
+
+348
+00:16:34,180 --> 00:16:38,580
+connectivity on, you know, to the next
+
+349
+00:16:38,580 --> 00:16:41,780
+plant, animal, human being, work of art,
+
+350
+00:16:41,780 --> 00:16:42,660
+whatever it is.
+
+351
+00:16:43,600 --> 00:16:47,320
+And uh I'm I still grapple with what all
+
+352
+00:16:47,320 --> 00:16:49,440
+this means. And to me, it's the most
+
+353
+00:16:49,440 --> 00:16:52,520
+psychedelic part of the psychedelic
+
+354
+00:16:52,520 --> 00:16:55,200
+experience is when you get the
+
+355
+00:16:57,900 --> 00:17:01,120
+the logos coming out of the trees, the
+
+356
+00:17:01,120 --> 00:17:06,120
+rocks, the berries, the water, everything.
+
+357
+00:17:06,120 --> 00:17:09,760
+And it's the most Taoist part of it.
+
+358
+00:17:09,940 --> 00:17:13,300
+It's where nature becomes transparent to
+
+359
+00:17:13,300 --> 00:17:16,620
+its own intent to communicate or something
+
+360
+00:17:16,620 --> 00:17:18,660
+like that. Do Are you uh When you think
+
+361
+00:17:18,660 --> 00:17:20,780
+back of what you felt like you were
+
+362
+00:17:20,780 --> 00:17:23,340
+involved with in, you know, in the mid-70s
+
+363
+00:17:23,340 --> 00:17:25,220
+in terms of propagating the psychedelic
+
+364
+00:17:25,220 --> 00:17:27,380
+experience, and you sort of felt that this
+
+365
+00:17:27,380 --> 00:17:31,020
+is, you know, in a way you were being one
+
+366
+00:17:31,020 --> 00:17:32,900
+of a number of Johnny Appleseeds.
+
+367
+00:17:33,620 --> 00:17:33,720
+Uh
+
+368
+00:17:34,780 --> 00:17:39,540
+um When you look now at what happened, you
+
+369
+00:17:39,540 --> 00:17:42,420
+know, emerged from that, are you uh
+
+370
+00:17:42,420 --> 00:17:46,220
+disappointed in some ways? Or No, I don't
+
+371
+00:17:46,220 --> 00:17:48,840
+think so. Considering the fact that uh for
+
+372
+00:17:48,840 --> 00:17:52,400
+the past year or so, or maybe longer, it's
+
+373
+00:17:52,400 --> 00:17:55,480
+been legal to grow mushrooms in Holland
+
+374
+00:17:55,480 --> 00:18:00,280
+and purvey them, I would say all the goals
+
+375
+00:18:00,280 --> 00:18:04,720
+weren't met. The the thing was brought
+
+376
+00:18:04,720 --> 00:18:07,840
+into human cultivation. It'll never leave
+
+377
+00:18:07,840 --> 00:18:11,960
+it. You know, it's a very rare thing to be
+
+378
+00:18:11,960 --> 00:18:15,680
+able to bring an organism into the human
+
+379
+00:18:15,680 --> 00:18:18,360
+family like that. And when we found
+
+380
+00:18:18,360 --> 00:18:22,720
+Stropharia cubensis, it was standing waist
+
+381
+00:18:22,720 --> 00:18:28,520
+deep in cow shit. And now it's part of the
+
+382
+00:18:28,520 --> 00:18:32,280
+human family of agricultural production.
+
+383
+00:18:32,480 --> 00:18:35,040
+It'll never leave it. It'll always be part
+
+384
+00:18:35,040 --> 00:18:37,920
+of global culture now, so.
+
+385
+00:18:37,920 --> 00:18:39,680
+And do you think that do you get the
+
+386
+00:18:39,680 --> 00:18:41,240
+feeling that in some sense it will remain
+
+387
+00:18:41,240 --> 00:18:43,880
+at least for the foreseeable future a
+
+388
+00:18:43,880 --> 00:18:49,040
+somewhat marginal uh road, like a path
+
+389
+00:18:49,040 --> 00:18:52,840
+that a certain certain temperaments or uh
+
+390
+00:18:52,840 --> 00:18:55,120
+characters inside of the social matrix of
+
+391
+00:18:55,120 --> 00:18:58,520
+of reality have recourse to, but that
+
+392
+00:18:58,520 --> 00:19:01,160
+don't really dominate Sure, because if
+
+393
+00:19:01,160 --> 00:19:03,640
+they really wanted a lot of psilocybin,
+
+394
+00:19:03,640 --> 00:19:04,760
+you would do it differently.
+
+395
+00:19:05,320 --> 00:19:09,800
+You would grow it in enormous vats of
+
+396
+00:19:09,800 --> 00:19:13,880
+liquid that were the size of railroad cars
+
+397
+00:19:13,880 --> 00:19:17,920
+and you would produce millions of hits
+
+398
+00:19:17,920 --> 00:19:20,560
+within days of scaling up.
+
+399
+00:19:21,740 --> 00:19:25,420
+So uh No, what it is is it's a it's
+
+400
+00:19:25,420 --> 00:19:28,420
+a folk technology at the margin of
+
+401
+00:19:28,420 --> 00:19:31,940
+civilization and an underground technology
+
+402
+00:19:31,940 --> 00:19:35,400
+for the production of uh these drugs.
+
+403
+00:19:35,620 --> 00:19:38,140
+Like I understand you can make
+
+404
+00:19:38,140 --> 00:19:41,740
+methamphetamine out of Clorox and some
+
+405
+00:19:41,740 --> 00:19:44,720
+other shit. I have no idea, but it sounds
+
+406
+00:19:44,720 --> 00:19:50,080
+very similar, very simple. Well, so this
+
+407
+00:19:50,080 --> 00:19:53,080
+kind of at the edge of things, knowledge
+
+408
+00:19:53,080 --> 00:19:57,080
+is very critical to and that's where the
+
+409
+00:19:57,080 --> 00:20:01,760
+shamanism is in the culture is the tricks
+
+410
+00:20:01,760 --> 00:20:04,680
+of the trade. So the shamanism enters
+
+411
+00:20:04,680 --> 00:20:07,840
+because that's an inevitable Well, these
+
+412
+00:20:07,840 --> 00:20:10,800
+are esoteric secrets, how to make drugs.
+
+413
+00:20:10,800 --> 00:20:14,480
+And the drugs are change minds and make
+
+414
+00:20:14,480 --> 00:20:14,880
+money.
+
+415
+00:20:15,880 --> 00:20:18,800
+So inevitably it's going to be part of
+
+416
+00:20:18,800 --> 00:20:23,000
+where some kind of negotiation takes
+
+417
+00:20:23,000 --> 00:20:27,800
+place. Negotiations like that rearrange
+
+418
+00:20:27,800 --> 00:20:35,460
+the the morphology of the social or the
+
+419
+00:20:35,460 --> 00:20:37,440
+the mind space of the people there.
+
+420
+00:20:38,040 --> 00:20:41,960
+Well, what do you think constitutes a a
+
+421
+00:20:41,960 --> 00:20:44,800
+postmodern shaman? Someone who's
+
+422
+00:20:44,800 --> 00:20:48,480
+legitimately doing shamanic work and not
+
+423
+00:20:48,480 --> 00:20:51,040
+sort of acting out of fantasy or playing
+
+424
+00:20:51,040 --> 00:20:55,040
+some game of of like a identification with
+
+425
+00:20:55,040 --> 00:20:55,560
+the other.
+
+426
+00:20:56,480 --> 00:20:58,720
+Well, I think you have to be you have to
+
+427
+00:20:58,720 --> 00:21:02,960
+know your pharmacology and trust that you
+
+428
+00:21:02,960 --> 00:21:07,160
+know it and then be trust it sufficiently
+
+429
+00:21:07,160 --> 00:21:09,160
+that you're willing to lead people with
+
+430
+00:21:09,160 --> 00:21:10,840
+confidence through these places.
+
+431
+00:21:11,880 --> 00:21:17,160
+These ayahuasca psychiatrists are very
+
+432
+00:21:17,160 --> 00:21:21,000
+courageous to and have built up sets of
+
+433
+00:21:21,000 --> 00:21:24,160
+metaphors and assumptions that I think are
+
+434
+00:21:24,160 --> 00:21:26,840
+probably true or true enough.
+
+435
+00:21:28,000 --> 00:21:33,640
+Uh but it really takes balls to hold your
+
+436
+00:21:33,640 --> 00:21:37,880
+ground with this stuff, you know.
+
+437
+00:21:37,880 --> 00:21:39,320
+That must have been interesting to sense
+
+438
+00:21:39,320 --> 00:21:41,720
+that you were propagating the
+
+439
+00:21:43,120 --> 00:21:46,000
+the philosopher's stone to the to
+
+440
+00:21:46,000 --> 00:21:48,920
+brethren. And it was going many other
+
+441
+00:21:48,920 --> 00:21:51,480
+places. A lot of people were No, that's
+
+442
+00:21:51,480 --> 00:21:52,920
+what I meant. I mean through through the
+
+443
+00:21:52,920 --> 00:21:55,400
+whole sort of network of free
+
+444
+00:21:57,680 --> 00:22:00,840
+stores. Culture, yeah. Well, and it wasn't
+
+445
+00:22:00,840 --> 00:22:05,200
+so much the the mushroom, it was the
+
+446
+00:22:05,200 --> 00:22:07,600
+information. You know, the knowledge of
+
+447
+00:22:07,600 --> 00:22:08,360
+the technique.
+
+448
+00:22:09,400 --> 00:22:12,440
+It was like the atom bomb or something.
+
+449
+00:22:12,440 --> 00:22:14,400
+It was not whether you had it or not, it
+
+450
+00:22:14,400 --> 00:22:18,000
+was whether or not you knew how to do it.
+
+451
+00:22:18,000 --> 00:22:20,920
+And So it's interesting to see the way
+
+452
+00:22:20,920 --> 00:22:24,520
+that other plants now, I mean if that if
+
+453
+00:22:24,520 --> 00:22:29,200
+the mushroom the mushroom parasitized on
+
+454
+00:22:29,200 --> 00:22:30,760
+print pamphlet technology.
+
+455
+00:22:31,660 --> 00:22:35,340
+Now the more emerging plants that are
+
+456
+00:22:35,340 --> 00:22:39,140
+re-encountered have a different Well, so
+
+457
+00:22:39,140 --> 00:22:41,780
+the propagation device of of information
+
+458
+00:22:41,780 --> 00:22:42,700
+if that's the forward.
+
+459
+00:22:43,660 --> 00:22:48,180
+Yeah, in one case a Brazilian cults, in
+
+460
+00:22:48,180 --> 00:22:51,820
+another case almost landscaping like
+
+461
+00:22:51,820 --> 00:22:55,540
+salvia. I don't know if you've seen that
+
+462
+00:22:55,540 --> 00:22:57,460
+those clumps of salvia on the road, but
+
+463
+00:22:57,460 --> 00:22:59,420
+all the blue flowers and all that.
+
+464
+00:23:00,660 --> 00:23:07,660
+Uh yeah. The the mushroom is the most
+
+465
+00:23:07,660 --> 00:23:11,700
+insidious and amusing because it seems to
+
+466
+00:23:11,700 --> 00:23:15,980
+uh associate itself with human beings.
+
+467
+00:23:17,260 --> 00:23:19,460
+Like for instance, the one of the densest
+
+468
+00:23:19,460 --> 00:23:23,300
+psilocybin ecologies in the world is
+
+469
+00:23:23,300 --> 00:23:26,100
+Oregon and Western Washington. Well, one
+
+470
+00:23:26,100 --> 00:23:28,780
+of the main industries of those areas
+
+471
+00:23:28,780 --> 00:23:33,420
+where these mushrooms are so dense is um
+
+472
+00:23:33,420 --> 00:23:37,260
+the production of sod to be shipped all
+
+473
+00:23:37,260 --> 00:23:39,660
+over the country and world to
+
+474
+00:23:40,580 --> 00:23:45,700
+to be pushed into malls and hotel lawns
+
+475
+00:23:45,700 --> 00:23:47,980
+and golf courses to spread.
+
+476
+00:23:47,980 --> 00:23:50,540
+So it's essentially an enormous economic
+
+477
+00:23:50,540 --> 00:23:53,780
+engine for spreading psilocybin spores
+
+478
+00:23:53,780 --> 00:23:54,860
+throughout the planet.
+
+479
+00:23:56,820 --> 00:23:59,500
+What happens to people that lets them tune
+
+480
+00:23:59,500 --> 00:24:02,860
+in to a deeper level of intent that wakes
+
+481
+00:24:02,860 --> 00:24:06,060
+them up from the spell of of mere
+
+482
+00:24:06,060 --> 00:24:09,380
+consumerism and the kind of subjectivity
+
+483
+00:24:09,380 --> 00:24:14,420
+that is, you know, the manipulation of
+
+484
+00:24:14,420 --> 00:24:16,460
+images and desires that constitutes
+
+485
+00:24:16,460 --> 00:24:19,100
+consumerism and which dominates many
+
+486
+00:24:19,100 --> 00:24:19,780
+people's lives?
+
+487
+00:24:20,820 --> 00:24:23,780
+Well, then they probably head for deeper
+
+488
+00:24:23,780 --> 00:24:29,220
+values, either Buddhism, shamanism, their
+
+489
+00:24:29,220 --> 00:24:33,500
+own, you know, whatever lies in their own
+
+490
+00:24:33,500 --> 00:24:37,660
+ethnic background. Because in fact,
+
+491
+00:24:37,660 --> 00:24:41,500
+civilization is a carnival. I mean, it's a
+
+492
+00:24:41,500 --> 00:24:43,380
+cheap It's
+
+493
+00:24:44,680 --> 00:24:47,520
+it's a delusion of a solution.
+
+494
+00:24:47,520 --> 00:24:51,280
+So anybody who sees past the front door
+
+495
+00:24:51,280 --> 00:24:55,200
+probably wants really real structured
+
+496
+00:24:55,200 --> 00:24:59,080
+values. And so that's where all the
+
+497
+00:24:59,080 --> 00:25:05,280
+conservative resistance comes from. The
+
+498
+00:25:05,280 --> 00:25:09,400
+fundamentalist Christians, orthodox Jews,
+
+499
+00:25:09,400 --> 00:25:12,080
+Buddhists, all of these people are saying,
+
+500
+00:25:12,080 --> 00:25:13,240
+well, hey, wait a minute.
+
+501
+00:25:13,440 --> 00:25:18,000
+We we we don't want to go down this path
+
+502
+00:25:18,000 --> 00:25:23,240
+only so far. And that's probably a good
+
+503
+00:25:23,240 --> 00:25:25,160
+break. Otherwise we would create a
+
+504
+00:25:25,160 --> 00:25:28,120
+civilization that was essentially a mall.
+
+505
+00:25:29,080 --> 00:25:33,040
+And there's enough of that anyway.
+
+506
+00:25:33,040 --> 00:25:34,760
+So in that sense, that that turn towards
+
+507
+00:25:34,760 --> 00:25:37,000
+deeper values, even if sometimes they take
+
+508
+00:25:37,000 --> 00:25:39,840
+a conservative form, is ultimately a kind
+
+509
+00:25:39,840 --> 00:25:43,000
+of healthy balance to just the sheer
+
+510
+00:25:44,200 --> 00:25:48,400
+rush toward novelty. Yeah, I think so.
+
+511
+00:25:48,400 --> 00:25:50,400
+And do you see psychedelics playing a role
+
+512
+00:25:50,400 --> 00:25:54,200
+in in opening up that kind of It depends
+
+513
+00:25:54,200 --> 00:25:56,240
+on how it's presented. It depends on the
+
+514
+00:25:56,240 --> 00:26:01,800
+psychedelic. Uh if it comes along with
+
+515
+00:26:01,800 --> 00:26:06,960
+some wizened 90-year-old Indian from South
+
+516
+00:26:06,960 --> 00:26:09,040
+America, it's hard to see that we're
+
+517
+00:26:09,040 --> 00:26:10,600
+abandoning ourselves to the
+
+518
+00:26:11,540 --> 00:26:14,620
+the trivial and the concocted.
+
+519
+00:26:14,620 --> 00:26:22,660
+Uh and so it's a marketing and packaging
+
+520
+00:26:22,660 --> 00:26:25,660
+issue, basically. And and so what would
+
+521
+00:26:26,100 --> 00:26:28,140
+what would that look like then if you if
+
+522
+00:26:28,140 --> 00:26:30,060
+you were Well, I'd say the wrongly
+
+523
+00:26:30,060 --> 00:26:33,220
+packaged version would be some kind of
+
+524
+00:26:33,220 --> 00:26:36,660
+like Castanedaism, a formulaic cult.
+
+525
+00:26:36,980 --> 00:26:39,500
+Do these things, take these drugs, follow
+
+526
+00:26:39,500 --> 00:26:44,060
+these instructions and moral obligation
+
+527
+00:26:44,060 --> 00:26:47,580
+will flee from your ken.
+
+528
+00:26:47,580 --> 00:26:51,460
+Uh nobody can be that foolish, you know.
+
+529
+00:26:52,460 --> 00:26:55,140
+Uh if on the other hand, you know, you
+
+530
+00:26:55,140 --> 00:26:59,020
+sincerely pursue this stuff, grow the
+
+531
+00:26:59,020 --> 00:27:01,420
+plants, try to understand it, try to
+
+532
+00:27:01,420 --> 00:27:04,940
+revivify the rituals and figure out what
+
+533
+00:27:04,940 --> 00:27:08,300
+it's all about. Well, that's an authentic
+
+534
+00:27:08,300 --> 00:27:13,580
+push towards spirituality. A very
+
+535
+00:27:13,580 --> 00:27:17,580
+authentic push towards spirituality and
+
+536
+00:27:17,580 --> 00:27:18,780
+probably fruitful.
+
+537
+00:27:20,180 --> 00:27:22,780
+Do you think in that process the the
+
+538
+00:27:22,780 --> 00:27:25,620
+actual handling of the plants, growing
+
+539
+00:27:25,620 --> 00:27:30,660
+them, getting to know their cycles is uh
+
+540
+00:27:30,660 --> 00:27:31,180
+necessary?
+
+541
+00:27:32,320 --> 00:27:35,280
+Yeah, because that's the level, that's the
+
+542
+00:27:35,280 --> 00:27:41,600
+speed, that's the Well, that's the speed
+
+543
+00:27:41,600 --> 00:27:44,280
+on which nature makes this stuff, you
+
+544
+00:27:44,280 --> 00:27:47,160
+know, brings it to the surface and invites
+
+545
+00:27:47,160 --> 00:27:48,240
+its contemplation.
+
+546
+00:27:49,200 --> 00:27:51,320
+And it's also probably the right speed at
+
+547
+00:27:51,320 --> 00:27:54,080
+which to assimilate this stuff, to come to
+
+548
+00:27:54,080 --> 00:27:57,000
+terms with it. So in that sense, part of
+
+549
+00:27:57,000 --> 00:28:00,120
+the problem with synthetic psychedelics is
+
+550
+00:28:00,120 --> 00:28:02,600
+that they fit too easily into a kind of
+
+551
+00:28:02,600 --> 00:28:03,280
+consumerist
+
+552
+00:28:04,400 --> 00:28:07,960
+model. Right, right. That It's not a
+
+553
+00:28:07,960 --> 00:28:10,600
+product, you know. It's not something you
+
+554
+00:28:10,600 --> 00:28:13,360
+get the drug of the month or something.
+
+555
+00:28:15,640 --> 00:28:17,120
+Um although all these things have been
+
+556
+00:28:17,120 --> 00:28:21,040
+proposed and some have been tried, um it
+
+557
+00:28:21,040 --> 00:28:24,480
+seems to me the the shamanic drug of the
+
+558
+00:28:24,480 --> 00:28:27,840
+month is not a very appealing idea.
+
+559
+00:28:28,700 --> 00:28:32,960
+What are the emotional, psychological,
+
+560
+00:28:32,960 --> 00:28:37,840
+ethical expressions of really kind of
+
+561
+00:28:37,840 --> 00:28:40,660
+genuinely long-term good psychedelic
+
+562
+00:28:40,660 --> 00:28:40,760
+people?
+
+563
+00:28:42,200 --> 00:28:48,080
+What is the long-term ethical expression
+
+564
+00:28:48,080 --> 00:28:50,560
+of the good of psychedelic people?
+
+565
+00:28:50,560 --> 00:28:53,360
+Yeah. Well, it's some kind of
+
+566
+00:28:54,800 --> 00:28:57,520
+it's some kind of effort to separate shit
+
+567
+00:28:57,520 --> 00:29:00,960
+from Shinola. In other words, it's some
+
+568
+00:29:00,960 --> 00:29:02,760
+kind of effort to uh
+
+569
+00:29:06,760 --> 00:29:15,240
+distill uh a a truth from the blooming
+
+570
+00:29:15,240 --> 00:29:18,600
+buzzing confusion of the universe.
+
+571
+00:29:18,600 --> 00:29:22,360
+So it's a branch of I don't know what you
+
+572
+00:29:22,360 --> 00:29:24,960
+would say, cognitive science or something
+
+573
+00:29:24,960 --> 00:29:29,000
+like that. It's a an effort to define the
+
+574
+00:29:29,000 --> 00:29:37,360
+human essence away from its content or
+
+575
+00:29:37,360 --> 00:29:40,600
+something like that. And you see what I
+
+576
+00:29:40,600 --> 00:29:42,200
+mean? Explain a little more.
+
+577
+00:29:42,880 --> 00:29:46,440
+Well, it's a it's a branch of psychology.
+
+578
+00:29:46,440 --> 00:29:49,840
+It's a self-study in psychology.
+
+579
+00:29:49,840 --> 00:29:52,960
+So anybody who's taking psychedelics is, I
+
+580
+00:29:52,960 --> 00:29:56,720
+assume, trying to present a truer image of
+
+581
+00:29:56,720 --> 00:30:01,120
+themselves to other people and the world
+
+582
+00:30:01,120 --> 00:30:06,400
+through this process of um distillation of
+
+583
+00:30:06,400 --> 00:30:08,640
+understanding. And that's where the
+
+584
+00:30:08,640 --> 00:30:11,640
+connection to alchemy and all that comes
+
+585
+00:30:11,640 --> 00:30:16,600
+in. This distillation of essence away from
+
+586
+00:30:16,600 --> 00:30:21,240
+the dross, confusion, and gnostic muck of
+
+587
+00:30:21,240 --> 00:30:27,520
+the world is a kind of uh like a Jungian
+
+588
+00:30:27,520 --> 00:30:30,240
+individuation process or something like
+
+589
+00:30:30,240 --> 00:30:30,340
+that.
+
+590
+00:30:31,200 --> 00:30:33,320
+And that and that manifests in the the
+
+591
+00:30:33,320 --> 00:30:37,760
+call even in normal life to present
+
+592
+00:30:37,760 --> 00:30:40,280
+yourself, articulate yourself, oneself
+
+593
+00:30:40,280 --> 00:30:43,720
+differently. I think so. Yeah.
+
+594
+00:30:43,720 --> 00:30:46,880
+And causes people to be willing to take
+
+595
+00:30:46,880 --> 00:30:51,040
+chances, uh both pharmacological and
+
+596
+00:30:51,040 --> 00:30:54,240
+sociological, by being involved in
+
+597
+00:30:54,240 --> 00:30:56,160
+something so marginal.
+
+598
+00:30:57,740 --> 00:31:00,220
+You know? Because in the
+
+599
+00:31:01,060 --> 00:31:03,940
+in the big civilizations, this kind of
+
+600
+00:31:03,940 --> 00:31:07,580
+shamanic stuff is definitely very
+
+601
+00:31:07,580 --> 00:31:11,780
+marginal. Most people just don't do it.
+
+602
+00:31:11,780 --> 00:31:14,620
+Do you feel that that characterizes the
+
+603
+00:31:14,620 --> 00:31:18,100
+overall or in some significant way the
+
+604
+00:31:18,100 --> 00:31:19,740
+kind of people that you've met for the
+
+605
+00:31:19,740 --> 00:31:22,500
+last It depends on how often they do it.
+
+606
+00:31:23,800 --> 00:31:25,380
+You know, some people are doing it because
+
+607
+00:31:25,380 --> 00:31:26,660
+their friends are doing it.
+
+608
+00:31:26,660 --> 00:31:31,700
+Some people are doing it because some I
+
+609
+00:31:31,700 --> 00:31:33,580
+don't know, they're feeling some kind of
+
+610
+00:31:33,580 --> 00:31:34,380
+social pressure.
+
+611
+00:31:35,220 --> 00:31:37,420
+But the people who are really called to do
+
+612
+00:31:37,420 --> 00:31:41,060
+it are rare. You know, the people who say,
+
+613
+00:31:41,060 --> 00:31:44,940
+well, I get loaded 10 times a year on high
+
+614
+00:31:44,940 --> 00:31:47,660
+dose psychedelics or six times a year.
+
+615
+00:31:48,460 --> 00:31:51,140
+That's a lot. I mean, that means your
+
+616
+00:31:51,140 --> 00:31:54,340
+lifestyle is pretty much defined by
+
+617
+00:31:55,500 --> 00:31:59,500
+by all that stuff. Yeah, well, I would
+
+618
+00:31:59,500 --> 00:32:02,540
+love to know what the real numbers are.
+
+619
+00:32:02,540 --> 00:32:08,140
+How many people a year get really loaded
+
+620
+00:32:08,140 --> 00:32:12,340
+once you get the Amazon Indians out and,
+
+621
+00:32:12,340 --> 00:32:14,660
+you know, the Mexicans out and a few of
+
+622
+00:32:14,660 --> 00:32:15,460
+these people out.
+
+623
+00:32:16,380 --> 00:32:17,900
+It's hard to even know how you begin to
+
+624
+00:32:17,900 --> 00:32:21,860
+make an estimate, you know.
+
+625
+00:32:21,860 --> 00:32:24,060
+Um before your sickness, did how often did
+
+626
+00:32:24,060 --> 00:32:26,540
+you do large large journeys?
+
+627
+00:32:28,260 --> 00:32:31,060
+Less and less often. I mean, I noticed
+
+628
+00:32:31,060 --> 00:32:35,220
+that through the '90s that uh but maybe
+
+629
+00:32:35,220 --> 00:32:40,020
+four or five times a year get But I always
+
+630
+00:32:40,020 --> 00:32:41,820
+felt never enough, you know.
+
+631
+00:32:43,820 --> 00:32:46,540
+Never enough. So do you have the sense
+
+632
+00:32:46,540 --> 00:32:49,620
+that the the tripping you on some level
+
+633
+00:32:49,620 --> 00:32:50,100
+are getting
+
+634
+00:32:51,480 --> 00:32:54,920
+getting something done? The tripping is
+
+635
+00:32:54,920 --> 00:32:56,240
+getting something done. Yes, that you that
+
+636
+00:32:56,240 --> 00:32:59,000
+there's something being worked out like
+
+637
+00:32:59,000 --> 00:33:02,640
+continuously and progressively? Yeah, I
+
+638
+00:33:02,640 --> 00:33:05,720
+assume that basically the download called
+
+639
+00:33:05,720 --> 00:33:08,800
+history, meaning all the technology,
+
+640
+00:33:08,800 --> 00:33:11,320
+social innovation, philosophy, art,
+
+641
+00:33:11,320 --> 00:33:14,880
+fashion, architecture, is some kind of
+
+642
+00:33:14,880 --> 00:33:16,160
+dialogue with this
+
+643
+00:33:19,240 --> 00:33:21,880
+well, higher mind is I'm not entirely
+
+644
+00:33:21,880 --> 00:33:24,080
+comfortable with that, but this higher
+
+645
+00:33:24,080 --> 00:33:27,800
+mind that keeps showing these different
+
+646
+00:33:27,800 --> 00:33:30,280
+facets through the mist.
+
+647
+00:33:32,040 --> 00:33:35,040
+I mean, that science and and psychedelic
+
+648
+00:33:35,040 --> 00:33:40,080
+and all this is a dialogue with the
+
+649
+00:33:40,080 --> 00:33:42,240
+mathematical deep structure of nature.
+
+650
+00:33:43,120 --> 00:33:46,160
+And that somehow as you get that out,
+
+651
+00:33:46,160 --> 00:33:48,320
+there's this sense of progress.
+
+652
+00:33:48,320 --> 00:33:52,080
+More than a sense of progress, progress.
+
+653
+00:33:52,080 --> 00:33:53,000
+And I don't
+
+654
+00:33:55,400 --> 00:33:57,800
+And, you know, in terms of what is it all
+
+655
+00:33:57,800 --> 00:34:00,000
+leading toward or what it's about, it it
+
+656
+00:34:00,000 --> 00:34:02,960
+must be something about like the
+
+657
+00:34:02,960 --> 00:34:08,280
+spiritualization of matter, that matter is
+
+658
+00:34:08,280 --> 00:34:13,640
+evolving toward quintessence or essence or
+
+659
+00:34:13,640 --> 00:34:14,880
+something like that.
+
+660
+00:34:15,820 --> 00:34:19,020
+And, you know, we're the startled
+
+661
+00:34:19,020 --> 00:34:24,420
+witnesses to this thing because we're part
+
+662
+00:34:24,420 --> 00:34:28,660
+of this stuff that I called emergent
+
+663
+00:34:28,660 --> 00:34:30,460
+properties or, you know, the
+
+664
+00:34:31,620 --> 00:34:35,620
+the side effects, you could almost say, of
+
+665
+00:34:35,620 --> 00:34:39,620
+the universal emergence of matter into
+
+666
+00:34:39,620 --> 00:34:42,820
+spirit. Because that's what biology is.
+
+667
+00:34:43,020 --> 00:34:48,460
+I mean, I think biology is uh the quantum
+
+668
+00:34:48,460 --> 00:34:55,100
+mechanical uh magnification of uncertainty
+
+669
+00:34:55,100 --> 00:34:57,500
+into macrophysical space.
+
+670
+00:34:58,300 --> 00:35:01,380
+So that essentially we're chemical systems
+
+671
+00:35:01,380 --> 00:35:06,340
+that by some means yet to be understood
+
+672
+00:35:06,340 --> 00:35:09,700
+amplify quantum mechanical uncertainty
+
+673
+00:35:09,700 --> 00:35:13,460
+into dimensions such as we see.
+
+674
+00:35:14,500 --> 00:35:14,600
+And that permits um these emergent
+
+675
+00:35:14,544 --> 00:35:14,644
+properties and systems and morphologies to
+
+676
+00:35:17,900 --> 00:35:18,060
+to show themselves. And
+
+677
+00:35:28,100 --> 00:35:31,220
+and that's the trick. Or that's the trick
+
+678
+00:35:31,220 --> 00:35:34,100
+explained on one level. You know, it's
+
+679
+00:35:34,100 --> 00:35:38,420
+funny when in your wraps you you stay away
+
+680
+00:35:38,420 --> 00:35:43,380
+from uh what to a lot of people would be
+
+681
+00:35:43,380 --> 00:35:44,620
+would consider spirituality.
+
+682
+00:35:47,120 --> 00:35:49,400
+In a in a way, like uh the way that
+
+683
+00:35:49,400 --> 00:35:53,760
+somebody would present their, you know,
+
+684
+00:35:53,760 --> 00:35:56,120
+Jewish spirituality or kind of Buddhist
+
+685
+00:35:56,120 --> 00:35:58,320
+practice or whatever. You don't talk In
+
+686
+00:35:58,320 --> 00:36:01,360
+fact, often you sort of like you slag the
+
+687
+00:36:01,360 --> 00:36:02,080
+the guru model.
+
+688
+00:36:03,360 --> 00:36:05,120
+And you kind of separate yourself from
+
+689
+00:36:05,120 --> 00:36:07,640
+that and you really have a kind of like
+
+690
+00:36:07,640 --> 00:36:09,640
+you've maintained the sort of I don't
+
+691
+00:36:09,640 --> 00:36:11,200
+know, I don't want to quite characterize
+
+692
+00:36:11,200 --> 00:36:13,960
+it right now, but um and yet at points
+
+693
+00:36:13,960 --> 00:36:15,640
+obviously you you are motivated by
+
+694
+00:36:15,640 --> 00:36:17,240
+something that in your own language you
+
+695
+00:36:17,240 --> 00:36:18,700
+might you would call spiritual.
+
+696
+00:36:20,400 --> 00:36:23,560
+Well, What what is What comes up around
+
+697
+00:36:23,560 --> 00:36:28,960
+that word? I guess I believe I'm some form
+
+698
+00:36:28,960 --> 00:36:32,840
+of progressive history, that history is
+
+699
+00:36:32,840 --> 00:36:33,480
+progressive.
+
+700
+00:36:34,300 --> 00:36:39,700
+So then the story of evolution and biology
+
+701
+00:36:39,700 --> 00:36:42,420
+and human culture and all this is assumed
+
+702
+00:36:42,420 --> 00:36:45,500
+to be a story with a happy ending.
+
+703
+00:36:46,460 --> 00:36:52,020
+So in a way this belief in telos, which is
+
+704
+00:36:52,020 --> 00:36:55,340
+not philosophically sanctioned or or this
+
+705
+00:36:55,340 --> 00:37:00,300
+eschatological vein in my personality is
+
+706
+00:37:00,300 --> 00:37:02,300
+what gives it a spiritual impulse.
+
+707
+00:37:02,420 --> 00:37:04,660
+But it's the idea that time It's an
+
+708
+00:37:04,660 --> 00:37:07,120
+alchemical idea, actually. It's the idea
+
+709
+00:37:07,120 --> 00:37:11,400
+that time will perfect matter.
+
+710
+00:37:11,400 --> 00:37:15,760
+And uh I think it probably will perfect
+
+711
+00:37:15,760 --> 00:37:19,160
+matter. What do you think about Do you
+
+712
+00:37:19,160 --> 00:37:21,400
+think that like postmodern spirituality is
+
+713
+00:37:21,400 --> 00:37:23,800
+a sort of legitimate term or or project?
+
+714
+00:37:25,200 --> 00:37:30,520
+You mean to believe or involve yourself in
+
+715
+00:37:30,520 --> 00:37:33,000
+or Believe. It's not really about belief.
+
+716
+00:37:33,000 --> 00:37:36,480
+I I I I mean that whatever the kind I
+
+717
+00:37:36,480 --> 00:37:38,000
+mean, there's a lot of people now who are
+
+718
+00:37:38,000 --> 00:37:39,880
+developing relationship with all different
+
+719
+00:37:39,880 --> 00:37:41,760
+kinds of spiritual practice, and they're
+
+720
+00:37:41,760 --> 00:37:43,960
+not really doing it even in the way that
+
+721
+00:37:43,960 --> 00:37:46,800
+people did in the '70s where there was so
+
+722
+00:37:46,800 --> 00:37:48,120
+many so much more true believing.
+
+723
+00:37:48,320 --> 00:37:49,460
+It's it's a different kind of
+
+724
+00:37:49,460 --> 00:37:52,180
+relationship. It's probably on a short
+
+725
+00:37:52,180 --> 00:37:55,900
+spin, a short cycle that a lot of
+
+726
+00:37:55,900 --> 00:38:00,180
+empiricists are taking up zogchen.
+
+727
+00:38:00,180 --> 00:38:02,100
+And that how long can that go on?
+
+728
+00:38:04,260 --> 00:38:07,420
+So then there'll be a lot of revisionism
+
+729
+00:38:07,420 --> 00:38:10,780
+and rethinking and recasting of all this,
+
+730
+00:38:10,780 --> 00:38:13,100
+which is the very best thing for it.
+
+731
+00:38:13,100 --> 00:38:13,580
+Yes, it is.
+
+732
+00:38:15,000 --> 00:38:16,500
+So were you ever very interested in
+
+733
+00:38:16,500 --> 00:38:20,180
+meditation or yoga? Oh, when I was in
+
+734
+00:38:20,180 --> 00:38:22,460
+India and immediately before I went to
+
+735
+00:38:22,460 --> 00:38:25,540
+India, when I was in the Seychelles the
+
+736
+00:38:25,540 --> 00:38:28,260
+first time, I I was because
+
+737
+00:38:30,340 --> 00:38:33,580
+when I was in Mombasa, Kenya, I came upon
+
+738
+00:38:33,580 --> 00:38:37,500
+this place called the I can't remember.
+
+739
+00:38:37,500 --> 00:38:39,980
+Anyway, it was a library that was
+
+740
+00:38:39,980 --> 00:38:42,300
+basically having a bargain sale in
+
+741
+00:38:42,300 --> 00:38:45,340
+theosophical literature. So I took about
+
+742
+00:38:45,340 --> 00:38:52,300
+50 kilos of uh of uh yogic Arthur Avalon
+
+743
+00:38:52,300 --> 00:38:54,340
+theosophical literature with me to the
+
+744
+00:38:54,340 --> 00:38:57,580
+Seychelles. And that was what I read and
+
+745
+00:38:57,580 --> 00:38:59,620
+worked through when I was out there.
+
+746
+00:39:00,660 --> 00:39:04,100
+How is it that you relate to mysticism, to
+
+747
+00:39:04,100 --> 00:39:06,620
+mystical experience? Oh, you mean as a
+
+748
+00:39:06,620 --> 00:39:10,780
+source of valid data about what's going
+
+749
+00:39:10,780 --> 00:39:11,960
+on? Not even that far.
+
+750
+00:39:11,960 --> 00:39:14,120
+I mean, that's that's one way of saying of
+
+751
+00:39:14,120 --> 00:39:15,640
+of judging it in one way or another, and
+
+752
+00:39:15,640 --> 00:39:18,480
+it's it doesn't necessarily be valid data.
+
+753
+00:39:18,480 --> 00:39:20,280
+It's just I mean, it's been interesting.
+
+754
+00:39:20,280 --> 00:39:22,440
+I mean, this library, obviously mysticism
+
+755
+00:39:22,440 --> 00:39:23,880
+is completely surrounding us.
+
+756
+00:39:24,720 --> 00:39:26,520
+Well, I guess I would say the more
+
+757
+00:39:26,520 --> 00:39:30,240
+personal the mystical indicator is,
+
+758
+00:39:30,240 --> 00:39:32,760
+probably the more likely I am to take it
+
+759
+00:39:32,760 --> 00:39:36,320
+seriously. In other words, it seems to me
+
+760
+00:39:36,320 --> 00:39:40,720
+if you extrapolate your mystical insight
+
+761
+00:39:40,720 --> 00:39:44,160
+beyond the personal, you probably enter
+
+762
+00:39:44,160 --> 00:39:48,120
+into the domain of inflation of some some
+
+763
+00:39:48,120 --> 00:39:53,560
+kind of psychological inflation and So was
+
+764
+00:39:53,560 --> 00:39:54,360
+Plato inflated?
+
+765
+00:39:55,700 --> 00:40:01,960
+Was Plato inflated? No, probably not, but
+
+766
+00:40:01,960 --> 00:40:06,280
+he probably gets a pass as some kind of
+
+767
+00:40:06,280 --> 00:40:06,960
+pioneer.
+
+768
+00:40:11,680 --> 00:40:12,840
+You could just start out you could start
+
+769
+00:40:12,840 --> 00:40:14,640
+out by talking about the the relationship
+
+770
+00:40:14,640 --> 00:40:19,640
+between technology and and shamanism.
+
+771
+00:40:19,640 --> 00:40:24,400
+Well, you remember the Eliade's basic
+
+772
+00:40:24,400 --> 00:40:28,280
+book, which is Shamanism: Archaic
+
+773
+00:40:28,280 --> 00:40:29,600
+Techniques of Ecstasy.
+
+774
+00:40:30,920 --> 00:40:33,000
+That book was originally written in
+
+775
+00:40:33,000 --> 00:40:37,080
+French, and in French, as I don't have to
+
+776
+00:40:37,080 --> 00:40:41,040
+tell you, the word technique has this dual
+
+777
+00:40:41,040 --> 00:40:43,440
+meaning of both a way to do something and
+
+778
+00:40:43,440 --> 00:40:44,280
+a technology.
+
+779
+00:40:45,440 --> 00:40:49,920
+So, uh from Eliade's point of view,
+
+780
+00:40:49,920 --> 00:40:52,680
+shamanism was always about using
+
+781
+00:40:52,680 --> 00:40:57,600
+techniques uh to achieve these what he
+
+782
+00:40:57,600 --> 00:40:59,560
+called ruptures of plane.
+
+783
+00:41:00,780 --> 00:41:03,620
+And these ruptures of plane were these
+
+784
+00:41:03,620 --> 00:41:07,100
+breakthroughs into these healing spaces.
+
+785
+00:41:07,100 --> 00:41:14,580
+And for him, it was always drugs, yoga, or
+
+786
+00:41:14,580 --> 00:41:18,300
+ordeal, or maybe yoga slash ordeal.
+
+787
+00:41:19,460 --> 00:41:25,820
+So, uh in a way, pushing on the frontier
+
+788
+00:41:25,820 --> 00:41:29,180
+of language and pushing on the frontier of
+
+789
+00:41:29,180 --> 00:41:35,540
+of technique always brought some form of
+
+790
+00:41:35,540 --> 00:41:38,100
+breakthrough. And I suppose the perfect
+
+791
+00:41:38,100 --> 00:41:41,780
+example would be fire, where fire must
+
+792
+00:41:41,780 --> 00:41:44,740
+have been something We talked about the
+
+793
+00:41:44,740 --> 00:41:50,020
+smith thing yesterday. But so fire
+
+794
+00:41:50,020 --> 00:41:52,300
+technology, the transformation, the
+
+795
+00:41:52,300 --> 00:41:54,620
+visible transformation of materials
+
+796
+00:41:54,620 --> 00:41:58,180
+through heat, and all of that leads
+
+797
+00:41:58,180 --> 00:42:03,140
+straight into better weapons, stronger
+
+798
+00:42:03,140 --> 00:42:06,800
+building materials, and so forth.
+
+799
+00:42:09,300 --> 00:42:12,220
+So, uh I mean, can you do you see then
+
+800
+00:42:12,220 --> 00:42:14,020
+that even though the West turns away from
+
+801
+00:42:14,020 --> 00:42:20,140
+the worldview of of pre-modern enchanted
+
+802
+00:42:20,140 --> 00:42:22,620
+the enchanted universe, is that there's
+
+803
+00:42:22,620 --> 00:42:25,060
+still something in that process of
+
+804
+00:42:25,060 --> 00:42:27,780
+technological development which has which
+
+805
+00:42:27,780 --> 00:42:29,580
+is linked to those older technologies?
+
+806
+00:42:30,980 --> 00:42:33,980
+Well, the way chips are made and the way
+
+807
+00:42:33,980 --> 00:42:37,740
+solid state objects are assembled often is
+
+808
+00:42:37,740 --> 00:42:43,460
+just a matter of bringing a a mix of
+
+809
+00:42:43,460 --> 00:42:46,860
+materials to a certain temperature and a
+
+810
+00:42:46,860 --> 00:42:50,500
+certain uh proportion of materials and
+
+811
+00:42:50,500 --> 00:42:52,700
+then standing back and letting the laws of
+
+812
+00:42:52,700 --> 00:42:56,220
+physics rearrange the atoms so that
+
+813
+00:42:56,220 --> 00:42:58,660
+electricity or information or something
+
+814
+00:42:58,660 --> 00:43:01,940
+flows through this in an unexpected way.
+
+815
+00:43:02,260 --> 00:43:05,180
+So I think we're still involved in
+
+816
+00:43:05,180 --> 00:43:08,860
+discovering what can be coaxed from the
+
+817
+00:43:11,720 --> 00:43:14,520
+from the physical world just by letting
+
+818
+00:43:14,520 --> 00:43:17,960
+physical laws unravel themselves. And that
+
+819
+00:43:17,960 --> 00:43:20,120
+seems to you connected with an old the the
+
+820
+00:43:20,700 --> 00:43:20,800
+the
+
+821
+00:43:22,560 --> 00:43:24,680
+operation of doing it goes farther back
+
+822
+00:43:24,680 --> 00:43:29,920
+than just modern science. Yeah, at low
+
+823
+00:43:29,920 --> 00:43:33,760
+temperatures, it's about psychoactive
+
+824
+00:43:33,760 --> 00:43:37,520
+drugs and brewing and combining biological
+
+825
+00:43:37,520 --> 00:43:39,440
+materials. And then at higher
+
+826
+00:43:39,440 --> 00:43:42,400
+temperatures, it becomes about this other
+
+827
+00:43:42,400 --> 00:43:46,200
+thing. And one of my alchemical readings
+
+828
+00:43:46,200 --> 00:43:50,440
+of modernity is that electricity is a kind
+
+829
+00:43:50,440 --> 00:43:54,520
+of element in the old sense of element,
+
+830
+00:43:54,520 --> 00:43:56,560
+and that it has certain properties that
+
+831
+00:43:56,560 --> 00:43:59,080
+evolve as you develop almost a shamanic
+
+832
+00:43:59,080 --> 00:44:01,200
+relationship with it in the sense of using
+
+833
+00:44:01,200 --> 00:44:03,400
+it and developing a relationship with
+
+834
+00:44:03,400 --> 00:44:06,360
+electrical potentials. Uh-huh. And that
+
+835
+00:44:06,360 --> 00:44:08,880
+that sets up a kind of that interjects a
+
+836
+00:44:08,880 --> 00:44:11,040
+kind of life into the human organism that
+
+837
+00:44:11,040 --> 00:44:13,400
+fundamentally changes it because it's
+
+838
+00:44:13,400 --> 00:44:16,160
+introducing this element of electricity
+
+839
+00:44:16,160 --> 00:44:17,480
+which has certain properties of
+
+840
+00:44:17,480 --> 00:44:19,360
+communication. I mean, electricity is very
+
+841
+00:44:19,360 --> 00:44:21,760
+strange. It's pretty far out stuff.
+
+842
+00:44:21,760 --> 00:44:24,800
+You just laid out like electricity to
+
+843
+00:44:24,800 --> 00:44:26,480
+somebody and you just kind of said, these
+
+844
+00:44:26,480 --> 00:44:28,640
+are how these fields work and they're not
+
+845
+00:44:28,640 --> 00:44:30,920
+actually It's like total science fiction.
+
+846
+00:44:31,120 --> 00:44:33,120
+We're just sort of used to that story.
+
+847
+00:44:33,120 --> 00:44:36,280
+It's an amazing thing. And that those
+
+848
+00:44:36,280 --> 00:44:38,160
+potentials are being then introduced into
+
+849
+00:44:38,160 --> 00:44:40,880
+human communication. So that fundamentally
+
+850
+00:44:40,880 --> 00:44:42,800
+changes them, and I think spiritualism is
+
+851
+00:44:42,800 --> 00:44:45,760
+like a reflection in the archetypal
+
+852
+00:44:45,760 --> 00:44:48,600
+imagination of modernity about the kind of
+
+853
+00:44:48,600 --> 00:44:51,760
+communication that is introduced by
+
+854
+00:44:51,760 --> 00:44:52,360
+electricity.
+
+855
+00:44:53,760 --> 00:44:57,360
+Interesting. It's sort of, you know,
+
+856
+00:44:57,360 --> 00:45:00,800
+McLuhan had this idea about the third
+
+857
+00:45:00,800 --> 00:45:04,720
+person of the Trinity, the Holy Ghost, was
+
+858
+00:45:04,720 --> 00:45:09,280
+electricity and the the covering of the
+
+859
+00:45:09,280 --> 00:45:13,400
+earth by the matrix of the Holy Ghost had
+
+860
+00:45:13,400 --> 00:45:16,600
+initiated the third world age and all
+
+861
+00:45:16,600 --> 00:45:18,920
+this. Right. And that picks up a line of
+
+862
+00:45:18,920 --> 00:45:20,360
+thought that's been carried through since
+
+863
+00:45:20,360 --> 00:45:22,040
+the since it first starts.
+
+864
+00:45:22,040 --> 00:45:25,240
+I mean, the the idea of electricity is
+
+865
+00:45:25,240 --> 00:45:27,640
+born in an in an alchemical imagination.
+
+866
+00:45:27,640 --> 00:45:31,920
+It's born at a at a pre uh point to
+
+867
+00:45:31,920 --> 00:45:34,320
+the sort of Royal Society break or
+
+868
+00:45:34,320 --> 00:45:36,640
+whatever you want to call the the genuine
+
+869
+00:45:36,640 --> 00:45:39,840
+scientific uh chip transformation that
+
+870
+00:45:39,840 --> 00:45:41,880
+split alchemy into the shadow realm of
+
+871
+00:45:41,880 --> 00:45:46,280
+culture. But uh In uh It comes up in that
+
+872
+00:45:46,280 --> 00:45:50,520
+alchemical matrix. In Mason Dixon, there's
+
+873
+00:45:50,520 --> 00:45:55,640
+scenes in Philadelphia in the 1770s in in
+
+874
+00:45:55,640 --> 00:46:00,160
+coffee houses where uh electricity is
+
+875
+00:46:00,160 --> 00:46:01,400
+being sold as a drug.
+
+876
+00:46:02,640 --> 00:46:06,320
+You pay your money and then you grab onto
+
+877
+00:46:06,320 --> 00:46:08,560
+this thing and they rip this thing around
+
+878
+00:46:08,560 --> 00:46:11,080
+until it throws you off.
+
+879
+00:46:11,080 --> 00:46:13,440
+And you pick yourself up off the floor and
+
+880
+00:46:13,440 --> 00:46:16,280
+then go back and pay again and get more.
+
+881
+00:46:16,880 --> 00:46:22,960
+Just this insane scene. It's funny to say
+
+882
+00:46:22,960 --> 00:46:25,520
+it, but you look at 20th century science
+
+883
+00:46:25,520 --> 00:46:28,840
+and it and even though its its story has
+
+884
+00:46:28,840 --> 00:46:32,880
+nothing to do with alchemy, that it really
+
+885
+00:46:32,880 --> 00:46:37,120
+is this kind of fulfilling of visionary
+
+886
+00:46:37,120 --> 00:46:39,240
+notions about the way that matter and
+
+887
+00:46:39,240 --> 00:46:41,560
+energy and mind could be stitched
+
+888
+00:46:41,560 --> 00:46:41,840
+together.
+
+889
+00:46:42,960 --> 00:46:44,800
+Well, and it turns out it's all true.
+
+890
+00:46:44,800 --> 00:46:48,040
+I mean, what 20th century science proved
+
+891
+00:46:48,040 --> 00:46:51,680
+is you can actually do almost anything.
+
+892
+00:46:51,680 --> 00:46:53,800
+And so, you know, you want to change lead
+
+893
+00:46:53,800 --> 00:46:57,160
+to gold, you want to create life, you want
+
+894
+00:46:57,160 --> 00:46:59,880
+to store information in crystals, all
+
+895
+00:46:59,880 --> 00:47:03,080
+these things, it's now come to pass and
+
+896
+00:47:03,080 --> 00:47:04,680
+much, much more besides.
+
+897
+00:47:05,560 --> 00:47:11,240
+Uh proving that matter is really magical
+
+898
+00:47:11,240 --> 00:47:15,240
+material that you can pull off all these
+
+899
+00:47:15,240 --> 00:47:15,840
+tricks with.
+
+900
+00:47:18,080 --> 00:47:19,440
+So what is it about the alchemy that
+
+901
+00:47:19,440 --> 00:47:22,480
+really kind of got you?
+
+902
+00:47:22,480 --> 00:47:26,560
+The surrealism of it, the the shifting
+
+903
+00:47:26,560 --> 00:47:31,560
+imagery, the associational uh yeah, the
+
+904
+00:47:31,560 --> 00:47:35,800
+associational schemas are very attractive.
+
+905
+00:47:36,200 --> 00:47:37,400
+They are. What is What do you think's
+
+906
+00:47:37,400 --> 00:47:41,640
+behind them? Well, you know, the basic
+
+907
+00:47:41,640 --> 00:47:45,240
+concept is that somehow intuition and
+
+908
+00:47:45,240 --> 00:47:48,760
+nature are reflective of each other.
+
+909
+00:47:50,120 --> 00:47:52,880
+Until that hypothesis fails, we should
+
+910
+00:47:52,880 --> 00:47:57,240
+probably hang on to it uh because look how
+
+911
+00:47:57,240 --> 00:47:59,760
+far we've gotten. I mean, it is really
+
+912
+00:47:59,760 --> 00:48:02,840
+bizarre how much of nature the human mind
+
+913
+00:48:02,840 --> 00:48:04,080
+seems to be able to understand.
+
+914
+00:48:05,100 --> 00:48:08,240
+I mean, my god, instruments are circling
+
+915
+00:48:08,240 --> 00:48:13,280
+around Ganymede based on some guy in a
+
+916
+00:48:13,280 --> 00:48:17,320
+powdered wig looking out his crenelated
+
+917
+00:48:17,320 --> 00:48:20,280
+window, you know, figuring out this shit.
+
+918
+00:48:21,000 --> 00:48:26,280
+How did they pull that trick off?
+
+919
+00:48:26,280 --> 00:48:27,760
+Well, I mean that I mean that gets that
+
+920
+00:48:27,760 --> 00:48:31,960
+whole thing about the the sort of destiny
+
+921
+00:48:31,960 --> 00:48:34,720
+of of technology or the way that it I
+
+922
+00:48:34,720 --> 00:48:35,080
+mean, it's
+
+923
+00:48:37,000 --> 00:48:39,800
+Yeah, it's like a white cane and you just
+
+924
+00:48:39,800 --> 00:48:42,840
+feeling forward into the universe, you
+
+925
+00:48:42,840 --> 00:48:47,400
+know. And uh you know, what is it all
+
+926
+00:48:47,400 --> 00:48:50,520
+leading toward? How do you uh in your own
+
+927
+00:48:50,520 --> 00:48:54,680
+head have come to let's say reconcile
+
+928
+00:48:54,680 --> 00:48:56,840
+those two sides? The
+
+929
+00:48:57,900 --> 00:49:03,320
+the side that's uh mystical or fascinated
+
+930
+00:49:03,320 --> 00:49:06,320
+by these questions of the soul or or the
+
+931
+00:49:06,320 --> 00:49:08,800
+the things that are beyond reason and the
+
+932
+00:49:08,800 --> 00:49:09,320
+intuition.
+
+933
+00:49:11,240 --> 00:49:15,400
+And and the the the way that you relate to
+
+934
+00:49:15,400 --> 00:49:17,840
+reason at least as it's it it it sort of
+
+935
+00:49:17,840 --> 00:49:19,120
+expressed through a certain kind of
+
+936
+00:49:19,120 --> 00:49:22,960
+skepticism and a certain kind of uh uh
+
+937
+00:49:22,960 --> 00:49:24,040
+love of science.
+
+938
+00:49:25,400 --> 00:49:27,760
+Well, I think I still believe what the
+
+939
+00:49:27,760 --> 00:49:30,640
+angel told Descartes, which is, you know,
+
+940
+00:49:30,640 --> 00:49:32,480
+nature is understood through the
+
+941
+00:49:32,480 --> 00:49:37,080
+coordination of uh measurement and
+
+942
+00:49:37,080 --> 00:49:37,880
+proportion.
+
+943
+00:49:38,960 --> 00:49:43,160
+So really nature is the study of uh
+
+944
+00:49:43,160 --> 00:49:48,080
+proportion and the making of measurement.
+
+945
+00:49:48,080 --> 00:49:50,520
+And there doesn't seem to be any problem
+
+946
+00:49:50,520 --> 00:49:54,160
+in any We have very powerful instruments
+
+947
+00:49:54,160 --> 00:49:57,000
+for taking measurements and very powerful
+
+948
+00:49:57,000 --> 00:49:59,720
+instruments now for modeling and
+
+949
+00:49:59,720 --> 00:50:02,080
+constraining the data.
+
+950
+00:50:03,040 --> 00:50:06,280
+And we're making progress. I mean, I I
+
+951
+00:50:06,280 --> 00:50:10,680
+think uh you know, in terms of stuff like
+
+952
+00:50:10,680 --> 00:50:14,080
+the internet, human longevity, recovery of
+
+953
+00:50:14,080 --> 00:50:16,200
+energy sources, and all this sort of
+
+954
+00:50:16,200 --> 00:50:18,560
+thing, that we're that humanity is
+
+955
+00:50:18,560 --> 00:50:22,200
+probably in great shape for the next 100
+
+956
+00:50:22,200 --> 00:50:26,120
+years if anybody gives a shit, but uh that
+
+957
+00:50:26,120 --> 00:50:27,680
+kind of time scale.
+
+958
+00:50:29,540 --> 00:50:32,100
+So you're not uh as sort of overwhelmed
+
+959
+00:50:32,100 --> 00:50:33,940
+with a kind of dystopian scenario?
+
+960
+00:50:33,940 --> 00:50:35,540
+It's just an obviously easy thing to do
+
+961
+00:50:35,540 --> 00:50:38,020
+when contemplating the future. Yeah, I
+
+962
+00:50:38,020 --> 00:50:41,500
+think the dystopian in the sense of losing
+
+963
+00:50:41,500 --> 00:50:45,740
+control of uh primary processes inside
+
+964
+00:50:45,740 --> 00:50:49,060
+civilization and so having like disease,
+
+965
+00:50:49,060 --> 00:50:52,420
+fascism, economic breakdown, problems like
+
+966
+00:50:52,420 --> 00:50:57,740
+that. Yeah. No, I am I'm pretty high faith
+
+967
+00:50:57,740 --> 00:51:01,900
+in systemics. Do you see the internet as
+
+968
+00:51:01,900 --> 00:51:05,260
+being both Is that Is that more of a
+
+969
+00:51:05,260 --> 00:51:07,060
+hopeful direction or can you see it also
+
+970
+00:51:07,060 --> 00:51:09,800
+exacerbating the the problem? No, I think
+
+971
+00:51:09,800 --> 00:51:12,400
+it's more of a hopeful direction.
+
+972
+00:51:12,400 --> 00:51:16,160
+My My The happy story I like to tell
+
+973
+00:51:16,160 --> 00:51:20,000
+myself about the internet is someone, some
+
+974
+00:51:20,000 --> 00:51:24,680
+tiny village up in Ontario or in Kenya or
+
+975
+00:51:24,680 --> 00:51:28,560
+in Brazil somewhere, who gets next to the
+
+976
+00:51:28,560 --> 00:51:31,800
+internet and realizes, you know, I can get
+
+977
+00:51:31,800 --> 00:51:35,680
+out of this preposterous scene by simply
+
+978
+00:51:35,680 --> 00:51:39,560
+If I'm ambitious, if I just unleash my own
+
+979
+00:51:39,560 --> 00:51:43,000
+ambition and the educational power of
+
+980
+00:51:43,000 --> 00:51:46,960
+this, then I can go to the large city and
+
+981
+00:51:46,960 --> 00:51:50,040
+conquer, go to the capital and export
+
+982
+00:51:50,040 --> 00:51:51,680
+myself to somewhere else.
+
+983
+00:51:53,920 --> 00:51:56,040
+And And I assume this is happening
+
+984
+00:51:56,040 --> 00:51:58,360
+because, you know, you meet in the third
+
+985
+00:51:58,360 --> 00:52:01,760
+world incredibly ambitious people who only
+
+986
+00:52:01,760 --> 00:52:04,200
+by their circumstance are confined.
+
+987
+00:52:04,520 --> 00:52:06,760
+Well, if you rearrange their their
+
+988
+00:52:06,760 --> 00:52:09,160
+circumstance, so if they want a degree in
+
+989
+00:52:09,160 --> 00:52:11,160
+electrical engineering, all they have to
+
+990
+00:52:11,160 --> 00:52:14,360
+do is be online night after night after
+
+991
+00:52:14,360 --> 00:52:14,520
+night.
+
+992
+00:52:15,560 --> 00:52:20,080
+Um, that's pretty exciting. So how do how
+
+993
+00:52:20,080 --> 00:52:22,240
+do you see that changing the kind of the
+
+994
+00:52:22,240 --> 00:52:27,200
+cultural matrix or the the emerging global
+
+995
+00:52:27,200 --> 00:52:27,560
+culture?
+
+996
+00:52:28,920 --> 00:52:30,680
+Well, hopefully it gives it a more
+
+997
+00:52:30,680 --> 00:52:34,360
+international flavor and people realize
+
+998
+00:52:34,360 --> 00:52:38,360
+that there is an I don't want to use words
+
+999
+00:52:38,360 --> 00:52:41,680
+like an a natural elite of native
+
+1000
+00:52:41,680 --> 00:52:43,520
+intelligence or something like that.
+
+1001
+00:52:44,160 --> 00:52:46,000
+But in fact, there is something like that.
+
+1002
+00:52:46,000 --> 00:52:49,720
+I mean, smart people would be a fine thing
+
+1003
+00:52:49,720 --> 00:52:52,840
+to put them in charge for a while and see
+
+1004
+00:52:52,840 --> 00:52:54,160
+if that does any good.
+
+1005
+00:52:55,440 --> 00:52:57,240
+I mean, they're taking charge where the
+
+1006
+00:52:57,240 --> 00:53:00,480
+money is, but that's not a very deep
+
+1007
+00:53:00,480 --> 00:53:04,720
+value. Uh, what if they took charge where
+
+1008
+00:53:04,720 --> 00:53:11,320
+power and the and the actual uh Well, the
+
+1009
+00:53:11,320 --> 00:53:16,880
+the morphogenetic intent was coming from,
+
+1010
+00:53:16,880 --> 00:53:20,040
+the design process. This is what But do
+
+1011
+00:53:20,040 --> 00:53:21,480
+you see that happening? I mean, are are
+
+1012
+00:53:21,480 --> 00:53:23,200
+you I mean, if that's sort of your vision,
+
+1013
+00:53:23,200 --> 00:53:25,480
+you must be a little concerned about the
+
+1014
+00:53:25,480 --> 00:53:29,040
+uh evident power of money and pure greed
+
+1015
+00:53:29,040 --> 00:53:32,560
+to drive largely drive development rather
+
+1016
+00:53:32,560 --> 00:53:35,120
+than design principles with an eye towards
+
+1017
+00:53:35,120 --> 00:53:38,280
+the future and social equity and, you
+
+1018
+00:53:38,280 --> 00:53:40,560
+know, ecological improvement.
+
+1019
+00:53:43,700 --> 00:53:47,100
+Yes, except to some degree, except that it
+
+1020
+00:53:47,100 --> 00:53:55,220
+is a uh People who, you know, Mao said or
+
+1021
+00:53:55,220 --> 00:53:57,780
+somebody said, to get rich is glorious.
+
+1022
+00:53:58,700 --> 00:54:04,140
+I'd say to get rich is modestly uh
+
+1023
+00:54:04,140 --> 00:54:08,860
+affirmable. Something like that. There's
+
+1024
+00:54:08,860 --> 00:54:13,220
+no sin in getting rich uh as long as what
+
+1025
+00:54:13,220 --> 00:54:16,460
+you're doing is not, you know, making
+
+1026
+00:54:16,460 --> 00:54:19,220
+people into lampshades or something like
+
+1027
+00:54:19,220 --> 00:54:19,860
+that. Uh
+
+1028
+00:54:21,240 --> 00:54:25,920
+uh It's better than a collectivist goal of
+
+1029
+00:54:25,920 --> 00:54:29,280
+some sort, it seems to me.
+
+1030
+00:54:29,280 --> 00:54:31,240
+So how do you feel about that conjunction
+
+1031
+00:54:31,240 --> 00:54:33,640
+of media manipulation, money, and
+
+1032
+00:54:33,640 --> 00:54:36,080
+celebrity that's so dominant now?
+
+1033
+00:54:38,120 --> 00:54:40,600
+Well, you have to have something to sell.
+
+1034
+00:54:40,600 --> 00:54:41,920
+You know, you have to have something
+
+1035
+00:54:41,920 --> 00:54:44,480
+people actually want. I mean, if you're
+
+1036
+00:54:44,480 --> 00:54:46,400
+selling the Rolling Stones or you're
+
+1037
+00:54:46,400 --> 00:54:48,560
+selling Charles Manson or you're selling
+
+1038
+00:54:48,560 --> 00:54:50,560
+something like that, you might get
+
+1039
+00:54:50,560 --> 00:54:55,120
+somewhere. But inherently, you can't sell
+
+1040
+00:54:55,120 --> 00:55:00,240
+that which is a turn off or it becomes
+
+1041
+00:55:00,240 --> 00:55:05,720
+turns against itself. So uh And that's
+
+1042
+00:55:05,720 --> 00:55:09,700
+what defeated fascism. Nobody wanted it.
+
+1043
+00:55:09,700 --> 00:55:12,860
+It was ugly ultimately. It's probably what
+
+1044
+00:55:12,860 --> 00:55:18,340
+defeated socialism, cinder block housing
+
+1045
+00:55:18,340 --> 00:55:21,460
+facilities, you know, all this rhetoric
+
+1046
+00:55:21,460 --> 00:55:24,580
+out of the I don't know, social planning
+
+1047
+00:55:24,580 --> 00:55:27,460
+ran off the cliff in the 20th century.
+
+1048
+00:55:27,820 --> 00:55:30,380
+Maybe because there were too many people
+
+1049
+00:55:30,380 --> 00:55:33,620
+or too much money or not enough money, but
+
+1050
+00:55:33,620 --> 00:55:41,020
+uh something defeated all these um utopian
+
+1051
+00:55:41,020 --> 00:55:43,180
+visions of how people's lives would live.
+
+1052
+00:55:43,480 --> 00:55:45,840
+That's what I'm hoping doesn't happen in
+
+1053
+00:55:45,840 --> 00:55:48,600
+the next 25 years. What What doesn't
+
+1054
+00:55:48,600 --> 00:55:52,480
+happen? That some lack of resource or
+
+1055
+00:55:52,480 --> 00:55:56,800
+vision doesn't reveal that uh we can't
+
+1056
+00:55:56,800 --> 00:56:00,900
+give enough people uh a bearable life.
+
+1057
+00:56:01,640 --> 00:56:06,360
+So we have to live forward into an age of
+
+1058
+00:56:06,360 --> 00:56:11,040
+revolution, social turmoil, and uh and and
+
+1059
+00:56:11,040 --> 00:56:14,760
+struggle for resources. It doesn't have to
+
+1060
+00:56:14,760 --> 00:56:15,480
+be this way.
+
+1061
+00:56:18,240 --> 00:56:21,800
+Do you see it going in that direction?
+
+1062
+00:56:21,800 --> 00:56:23,720
+Toward that kind of a struggle?
+
+1063
+00:56:23,720 --> 00:56:28,240
+That's my concern, that uh people and
+
+1064
+00:56:28,240 --> 00:56:30,760
+institutions not respond to need.
+
+1065
+00:56:31,880 --> 00:56:36,520
+And uh and then what you get is a have
+
+1066
+00:56:36,520 --> 00:56:41,000
+have-not situation. I mean, you wouldn't
+
+1067
+00:56:41,000 --> 00:56:43,560
+want the first half of the 21st century to
+
+1068
+00:56:43,560 --> 00:56:46,360
+look like the first half of the 20th
+
+1069
+00:56:46,360 --> 00:56:50,000
+century, you know, the equivalent of a
+
+1070
+00:56:50,000 --> 00:56:56,400
+Bolshevik dialogue, the equivalent of uh
+
+1071
+00:56:56,400 --> 00:57:00,600
+whatever soft leftism turned out to mean
+
+1072
+00:57:00,600 --> 00:57:01,000
+and be.
+
+1073
+00:57:03,040 --> 00:57:06,080
+Because it turned out to mean and be not
+
+1074
+00:57:06,080 --> 00:57:08,400
+bloody much, as far as I can tell.
+
+1075
+00:57:08,400 --> 00:57:12,160
+And there's a lot of labor unrest, some
+
+1076
+00:57:12,160 --> 00:57:18,280
+amelioration of some people's uh, you
+
+1077
+00:57:18,280 --> 00:57:20,280
+know, dilemma in the system.
+
+1078
+00:57:21,920 --> 00:57:22,020
+But
+
+1079
+00:57:24,520 --> 00:57:27,640
+the world is far richer than it appears to
+
+1080
+00:57:27,640 --> 00:57:31,720
+be, and that wealth is not being uh is not
+
+1081
+00:57:31,720 --> 00:57:34,920
+trickling down or flowing down or making
+
+1082
+00:57:34,920 --> 00:57:37,160
+nearly as many people's lives as good as
+
+1083
+00:57:37,160 --> 00:57:39,520
+it could be. So far it doesn't seem to
+
+1084
+00:57:39,520 --> 00:57:40,960
+have gotten out of hand.
+
+1085
+00:57:40,960 --> 00:57:42,760
+I mean, most people, if you give them a
+
+1086
+00:57:42,760 --> 00:57:47,040
+lot of money, they buy second homes and
+
+1087
+00:57:47,040 --> 00:57:50,040
+collect art. Well, this is not exactly
+
+1088
+00:57:50,040 --> 00:57:53,720
+like hunting down Serbs with your shotgun
+
+1089
+00:57:53,720 --> 00:57:54,080
+or something.
+
+1090
+00:57:55,520 --> 00:57:57,720
+These entrepreneurial capitalists, this is
+
+1091
+00:57:57,720 --> 00:57:59,120
+what they're doing. I mean, they're
+
+1092
+00:57:59,120 --> 00:58:04,120
+building uh vast wealth downstream for
+
+1093
+00:58:04,120 --> 00:58:06,960
+their children. It's probably, you know,
+
+1094
+00:58:06,960 --> 00:58:10,600
+sort of like the invention of very large
+
+1095
+00:58:10,600 --> 00:58:16,040
+and stable sailing vessels whenever that
+
+1096
+00:58:16,040 --> 00:58:20,040
+happened, 200 or 100 250 years ago, where
+
+1097
+00:58:20,040 --> 00:58:22,480
+suddenly a whole bunch of people realized,
+
+1098
+00:58:22,480 --> 00:58:26,960
+you know, all we need is some money, not
+
+1099
+00:58:26,960 --> 00:58:29,880
+too much money. If we buy a ship and send
+
+1100
+00:58:29,880 --> 00:58:32,360
+it out to Indonesia and bring back a load
+
+1101
+00:58:32,360 --> 00:58:35,560
+of nutmeg, our children's children's
+
+1102
+00:58:35,560 --> 00:58:37,760
+children will never work again.
+
+1103
+00:58:38,120 --> 00:58:41,400
+We need one load of this shit.
+
+1104
+00:58:41,400 --> 00:58:45,880
+And uh And they have to work, of course.
+
+1105
+00:58:45,880 --> 00:58:48,120
+And then they get a certain lifestyle and
+
+1106
+00:58:48,120 --> 00:58:50,360
+a certain amount of social respect out of
+
+1107
+00:58:50,360 --> 00:58:52,320
+it. But I think what they really get out
+
+1108
+00:58:52,320 --> 00:58:54,880
+of it is the satisfaction of knowing that
+
+1109
+00:58:54,880 --> 00:59:00,040
+they've secured for their heirs uh a
+
+1110
+00:59:00,040 --> 00:59:03,520
+comfortable existence unto the ninth
+
+1111
+00:59:03,520 --> 00:59:06,400
+generation or something. Well, it's
+
+1112
+00:59:06,400 --> 00:59:08,320
+interesting about that because that ties
+
+1113
+00:59:08,320 --> 00:59:11,480
+in with the genetics. If you if you buy
+
+1114
+00:59:11,480 --> 00:59:14,200
+into some evolutionary psychology,
+
+1115
+00:59:14,200 --> 00:59:16,000
+certainly at this stage of the game, one
+
+1116
+00:59:16,000 --> 00:59:18,720
+of the forms that that would take is not
+
+1117
+00:59:18,720 --> 00:59:21,560
+merely like the logic that guides your how
+
+1118
+00:59:21,560 --> 00:59:24,080
+you choose a mate and the fact that your
+
+1119
+00:59:24,080 --> 00:59:25,840
+status and money might, you know, if
+
+1120
+00:59:25,840 --> 00:59:28,400
+you're a male, bring you a a foxy or
+
+1121
+00:59:28,400 --> 00:59:31,000
+younger babe than the the schmo who's, you
+
+1122
+00:59:31,000 --> 00:59:34,800
+know, shoveling shit. Um, that one form
+
+1123
+00:59:34,800 --> 00:59:37,240
+that that would take would of course be to
+
+1124
+00:59:37,240 --> 00:59:40,680
+maintain your your genetic line in as, you
+
+1125
+00:59:40,680 --> 00:59:43,680
+know, you know, greatest situation as
+
+1126
+00:59:43,680 --> 00:59:44,000
+possible.
+
+1127
+00:59:44,880 --> 00:59:47,400
+Well, and now people understand that this
+
+1128
+00:59:47,400 --> 00:59:51,200
+is what your genetic line is about, that
+
+1129
+00:59:51,200 --> 00:59:56,040
+to cope or to be in a Darwinian position
+
+1130
+00:59:56,040 --> 00:59:58,480
+of competition in this society means to
+
+1131
+00:59:58,480 --> 00:59:59,000
+have money.
+
+1132
+00:59:59,960 --> 01:00:04,200
+And not a little, not sufficient, but
+
+1133
+01:00:04,200 --> 01:00:07,960
+plenty so that when you need to arrive and
+
+1134
+01:00:07,960 --> 01:00:13,280
+be met by Rolls-Royce limousines or
+
+1135
+01:00:13,280 --> 01:00:15,960
+whatever, that it's not an issue and this
+
+1136
+01:00:15,960 --> 01:00:16,880
+all comes down.
+
+1137
+01:00:19,200 --> 01:00:21,100
+But do you do you see that there's also a
+
+1138
+01:00:21,100 --> 01:00:23,300
+kind of madness to that?
+
+1139
+01:00:23,300 --> 01:00:25,460
+To that Yeah, I'm not motivated.
+
+1140
+01:00:25,460 --> 01:00:27,860
+I mean, as you see, I need a place to
+
+1141
+01:00:27,860 --> 01:00:31,460
+keep some books dry. Having achieved that,
+
+1142
+01:00:31,460 --> 01:00:35,460
+my motivation falls to pieces.
+
+1143
+01:00:36,100 --> 01:00:38,260
+And it's, all right, what else do we need
+
+1144
+01:00:38,260 --> 01:00:41,860
+to keep dry? Some firewood, okay, a truck,
+
+1145
+01:00:41,860 --> 01:00:47,740
+okay. That's about as far as I can go.
+
+1146
+01:00:47,740 --> 01:00:50,020
+You know, the way that technology, that
+
+1147
+01:00:50,020 --> 01:00:53,300
+the internet would allow you to build a
+
+1148
+01:00:53,300 --> 01:00:55,780
+different kind of career because you don't
+
+1149
+01:00:55,780 --> 01:01:00,620
+like traveling. And what were you working
+
+1150
+01:01:00,620 --> 01:01:02,100
+What are you working towards?
+
+1151
+01:01:02,100 --> 01:01:04,780
+Well, essentially the philosopher's stone
+
+1152
+01:01:04,780 --> 01:01:06,980
+without any dross.
+
+1153
+01:01:08,080 --> 01:01:11,280
+In other words, everything I require of
+
+1154
+01:01:11,280 --> 01:01:13,840
+the alchemical quintessence, the internet
+
+1155
+01:01:13,840 --> 01:01:16,920
+provides except physicality, which I
+
+1156
+01:01:16,920 --> 01:01:17,960
+didn't require.
+
+1157
+01:01:18,760 --> 01:01:20,800
+So that's what I meant.
+
+1158
+01:01:20,800 --> 01:01:22,920
+I think I said to you yesterday or the day
+
+1159
+01:01:22,920 --> 01:01:25,960
+before that at times these technological
+
+1160
+01:01:25,960 --> 01:01:28,280
+developments have taken place that seem to
+
+1161
+01:01:28,280 --> 01:01:32,280
+me designed uniquely for my own
+
+1162
+01:01:32,280 --> 01:01:33,000
+satisfaction.
+
+1163
+01:01:34,300 --> 01:01:38,720
+Sputnik couldn't have worked better for
+
+1164
+01:01:38,720 --> 01:01:42,920
+me. Acid, rock and roll.
+
+1165
+01:01:42,920 --> 01:01:47,760
+Um, small computers, large computers, the
+
+1166
+01:01:47,760 --> 01:01:48,280
+internet.
+
+1167
+01:01:49,220 --> 01:01:54,260
+Uh, so in my internal story about what's
+
+1168
+01:01:54,260 --> 01:01:56,020
+supposed to happen, everything is
+
+1169
+01:01:56,020 --> 01:01:58,020
+happening right on time, right on
+
+1170
+01:01:58,020 --> 01:02:01,380
+schedule. I mean, this is the thing that
+
+1171
+01:02:01,380 --> 01:02:04,300
+if you believe knowledge is power, which I
+
+1172
+01:02:04,300 --> 01:02:08,100
+certainly do, then the internet is the
+
+1173
+01:02:08,100 --> 01:02:11,460
+dispensation, you know. The angels have
+
+1174
+01:02:11,460 --> 01:02:16,060
+landed. The aliens have unfurled their
+
+1175
+01:02:16,060 --> 01:02:20,340
+banner on this planet. And uh now let's
+
+1176
+01:02:20,340 --> 01:02:23,100
+see if information can liberate.
+
+1177
+01:02:24,200 --> 01:03:55,257
+That's why I don't want to do something
+
+1178
+01:03:55,257 --> 01:05:20,244
+stupid like die and miss the whole
+
+1179
+01:05:20,244 --> 01:06:54,336
+unfoldment of this proposition that
+
+1180
+01:06:54,336 --> 01:07:44,220
+knowledge is power. Information will
+
+1181
+01:07:44,220 --> 01:07:46,460
+liberate. And it will be settled in the
+
+1182
+01:07:46,460 --> 01:07:48,340
+next 10 or 15 years.
+
+1183
+01:07:48,340 --> 01:07:50,380
+Either they'll get a handle on it, whoever
+
+1184
+01:07:50,380 --> 01:07:53,420
+they are and whatever a handle means, or
+
+1185
+01:07:53,420 --> 01:07:55,660
+it will slip from their control and it
+
+1186
+01:07:55,660 --> 01:07:57,660
+will be clear that some kind of dialogue
+
+1187
+01:07:57,660 --> 01:08:00,260
+is now going on between individual human
+
+1188
+01:08:00,260 --> 01:08:02,060
+beings and the sum total of human
+
+1189
+01:08:02,060 --> 01:08:04,660
+knowledge and that nothing can stop it,
+
+1190
+01:08:04,660 --> 01:08:06,540
+that some kind of renaissance, some kind
+
+1191
+01:08:06,540 --> 01:08:09,420
+of total new relationship to knowledge and
+
+1192
+01:08:09,420 --> 01:08:11,260
+possibility is put in place.
+
+1193
+01:08:13,100 --> 01:08:15,220
+And uh you know, it's now been over 11
+
+1194
+01:08:15,220 --> 01:08:17,460
+years since he said that, which means that
+
+1195
+01:08:17,460 --> 01:08:19,660
+if his prediction is to be considered,
+
+1196
+01:08:19,660 --> 01:08:22,100
+then we have to uh keep up the pressure on
+
+1197
+01:08:22,100 --> 01:08:24,060
+all fronts and in every country to keep
+
+1198
+01:08:24,060 --> 01:08:26,700
+internet access inexpensive and widely
+
+1199
+01:08:26,700 --> 01:08:28,100
+available to every person on the planet.
+
+1200
+01:08:29,320 --> 01:08:31,600
+By the way, uh early in this uh interview,
+
+1201
+01:08:31,600 --> 01:08:33,840
+you just heard uh Terence mention the
+
+1202
+01:08:33,840 --> 01:08:36,200
+mescaline experiments of Dr. Havelock
+
+1203
+01:08:36,200 --> 01:08:38,760
+Ellis. And if you're interested, I've
+
+1204
+01:08:38,760 --> 01:08:41,760
+located an 1898 essay written by Ellis
+
+1205
+01:08:41,760 --> 01:08:44,720
+that is titled Mescal: A New Artificial
+
+1206
+01:08:44,720 --> 01:08:45,160
+Paradise.
+
+1207
+01:08:46,000 --> 01:08:47,600
+And uh I've linked to it in the program
+
+1208
+01:08:47,600 --> 01:08:50,240
+notes for this podcast. It's a truly
+
+1209
+01:08:50,240 --> 01:08:52,120
+interesting essay in which he documents
+
+1210
+01:08:52,120 --> 01:08:54,480
+the first time he tried mescaline, which
+
+1211
+01:08:54,480 --> 01:08:57,840
+was on Good Friday in 1897.
+
+1212
+01:08:57,840 --> 01:08:59,720
+And this actually may have been the first
+
+1213
+01:08:59,720 --> 01:09:01,400
+use of that substance outside of the
+
+1214
+01:09:01,400 --> 01:09:04,240
+Americas. In fact, this well may be the
+
+1215
+01:09:04,240 --> 01:09:06,120
+world's first trip report written in
+
+1216
+01:09:06,120 --> 01:09:08,600
+English. So, you may find it worth your
+
+1217
+01:09:08,600 --> 01:09:10,400
+time to read if things like that interest
+
+1218
+01:09:10,400 --> 01:09:13,560
+you. And as for their discussion about the
+
+1219
+01:09:13,560 --> 01:09:16,000
+virtue of online conferences versus
+
+1220
+01:09:16,000 --> 01:09:18,920
+in-person conferences, well, I have to
+
+1221
+01:09:18,920 --> 01:09:20,800
+admit to being on both sides of that
+
+1222
+01:09:20,800 --> 01:09:23,040
+issue. When I was working in the corporate
+
+1223
+01:09:23,040 --> 01:09:24,920
+world and earning a nice living, I could
+
+1224
+01:09:24,920 --> 01:09:27,040
+afford to go to quite a few workshops and
+
+1225
+01:09:27,040 --> 01:09:29,520
+conferences, and had I not attended these
+
+1226
+01:09:29,520 --> 01:09:32,000
+events, I seriously doubt if I would even
+
+1227
+01:09:32,000 --> 01:09:34,080
+know some of the people who are now my
+
+1228
+01:09:34,080 --> 01:09:34,880
+closest friends.
+
+1229
+01:09:35,740 --> 01:09:37,300
+For example, it was at the All Chemical
+
+1230
+01:09:37,300 --> 01:09:39,340
+Arts Conference in Hawaii in September of
+
+1231
+01:09:39,340 --> 01:09:42,980
+1999 that I first met Bruce Damer, Galen
+
+1232
+01:09:42,980 --> 01:09:45,420
+Brandt, John Hanna, and many others.
+
+1233
+01:09:45,420 --> 01:09:47,700
+And it was at the Palenque conferences
+
+1234
+01:09:47,700 --> 01:09:49,340
+before that even that I met Daniel
+
+1235
+01:09:49,340 --> 01:09:51,300
+Pinchbeck, the Shulgins, and most
+
+1236
+01:09:51,300 --> 01:09:53,580
+importantly, my wife, just to drop a few
+
+1237
+01:09:53,580 --> 01:09:55,820
+names. So you can see how important these
+
+1238
+01:09:55,820 --> 01:09:58,620
+physical gatherings have been in my life.
+
+1239
+01:09:58,620 --> 01:10:00,860
+Yet, the problem with them is that they're
+
+1240
+01:10:00,860 --> 01:10:03,100
+quite expensive to attend, particularly if
+
+1241
+01:10:03,100 --> 01:10:05,660
+you are unemployed, and even if you are
+
+1242
+01:10:05,660 --> 01:10:07,300
+employed but have to travel to get to
+
+1243
+01:10:07,300 --> 01:10:07,400
+them.
+
+1244
+01:10:08,220 --> 01:10:10,020
+And that's not the fault of the conference
+
+1245
+01:10:10,020 --> 01:10:12,060
+organizers, by the way. These things are
+
+1246
+01:10:12,060 --> 01:10:14,700
+just plain expensive to produce, and more
+
+1247
+01:10:14,700 --> 01:10:16,660
+often than not, they lose money that their
+
+1248
+01:10:16,660 --> 01:10:18,260
+organizers have to come up with on their
+
+1249
+01:10:18,260 --> 01:10:18,380
+own.
+
+1250
+01:10:19,260 --> 01:10:21,460
+So, the concept of online virtual
+
+1251
+01:10:21,460 --> 01:10:23,580
+conferences holds great appeal for me as
+
+1252
+01:10:23,580 --> 01:10:25,980
+well. And I hope that some of them will
+
+1253
+01:10:25,980 --> 01:10:27,980
+begin to pop up on the same scale as the
+
+1254
+01:10:27,980 --> 01:10:30,700
+in-person conferences. I've made virtual
+
+1255
+01:10:30,700 --> 01:10:32,300
+appearances at a few of them over the
+
+1256
+01:10:32,300 --> 01:10:34,620
+years, and I'm sure that many, if not most
+
+1257
+01:10:34,620 --> 01:10:35,940
+of the speakers on the psychedelic
+
+1258
+01:10:35,940 --> 01:10:39,100
+circuit, if there is such a thing, would
+
+1259
+01:10:39,100 --> 01:10:40,980
+participate without charging a speaker's
+
+1260
+01:10:40,980 --> 01:10:43,940
+fee for large, properly organized online
+
+1261
+01:10:43,940 --> 01:10:44,180
+events.
+
+1262
+01:10:45,020 --> 01:10:47,500
+So, put your thinking cap on if the idea
+
+1263
+01:10:47,500 --> 01:10:49,380
+excites you, and maybe go out on
+
+1264
+01:10:49,380 --> 01:10:52,340
+thegrowreport.com's forums and find some
+
+1265
+01:10:52,340 --> 01:10:54,260
+others to work with you and put some of
+
+1266
+01:10:54,260 --> 01:10:56,740
+these online events together to see if a
+
+1267
+01:10:56,740 --> 01:10:58,060
+workable format can be found.
+
+1268
+01:10:58,960 --> 01:11:01,040
+But speaking of in-person conferences,
+
+1269
+01:11:01,040 --> 01:11:03,240
+there is one that is being held this
+
+1270
+01:11:03,240 --> 01:11:05,680
+coming October 14th to the 16th to be
+
+1271
+01:11:05,680 --> 01:11:09,520
+exact, and it's in New York City, which is
+
+1272
+01:11:09,520 --> 01:11:11,280
+close enough to a large number of people
+
+1273
+01:11:11,280 --> 01:11:12,960
+that it should be an excellent place to
+
+1274
+01:11:12,960 --> 01:11:14,480
+find many of the others in your area.
+
+1275
+01:11:15,320 --> 01:11:17,160
+As you might have guessed, it's the
+
+1276
+01:11:17,160 --> 01:11:19,440
+Horizons Perspectives on Psychedelics
+
+1277
+01:11:19,440 --> 01:11:21,880
+conference, which is this year celebrating
+
+1278
+01:11:21,880 --> 01:11:25,240
+its fifth year. And big congratulations go
+
+1279
+01:11:25,240 --> 01:11:26,720
+out to all the people who work on that
+
+1280
+01:11:26,720 --> 01:11:29,160
+important conference for keeping the flame
+
+1281
+01:11:29,160 --> 01:11:30,960
+burning in the Big Apple for all those
+
+1282
+01:11:30,960 --> 01:11:31,240
+years.
+
+1283
+01:11:32,200 --> 01:11:33,920
+I'll have more to say about that as the
+
+1284
+01:11:33,920 --> 01:11:36,080
+date gets closer, but you can keep up with
+
+1285
+01:11:36,080 --> 01:11:37,520
+their listing of speakers at their
+
+1286
+01:11:37,520 --> 01:11:39,080
+website, which you'll find at
+
+1287
+01:11:39,080 --> 01:11:43,480
+horizonsnyc.com, that's h o r i z o n s
+
+1288
+01:11:43,480 --> 01:11:45,160
+n y c .org.
+
+1289
+01:11:46,780 --> 01:11:48,580
+Well, that's going to do it for today, but
+
+1290
+01:11:48,580 --> 01:11:50,380
+my plan is that tomorrow I'll get the
+
+1291
+01:11:50,380 --> 01:11:52,020
+second part of this interview out to you
+
+1292
+01:11:52,020 --> 01:11:53,980
+and not keep you waiting a week to hear
+
+1293
+01:11:53,980 --> 01:11:55,940
+the rest of it. And I'll be mentioning
+
+1294
+01:11:55,940 --> 01:11:57,700
+this again in more detail in my next
+
+1295
+01:11:57,700 --> 01:12:00,220
+podcast, but I want to remind you that
+
+1296
+01:12:00,220 --> 01:12:02,020
+there is still time to make a pledge to
+
+1297
+01:12:02,020 --> 01:12:05,140
+Dennis McKenna's Kickstarter campaign, in
+
+1298
+01:12:05,140 --> 01:12:07,420
+which he hopes to raise funds necessary to
+
+1299
+01:12:07,420 --> 01:12:10,140
+write and publish a definitive biography
+
+1300
+01:12:10,140 --> 01:12:12,980
+of his brother Terence. And I'll again put
+
+1301
+01:12:12,980 --> 01:12:14,580
+the link to that campaign along with the
+
+1302
+01:12:14,580 --> 01:12:16,860
+program notes for this podcast, which you
+
+1303
+01:12:16,860 --> 01:12:20,580
+can find via psychedelicsalon.us. And if
+
+1304
+01:12:20,580 --> 01:12:22,180
+you're interested in the philosophy behind
+
+1305
+01:12:22,180 --> 01:12:24,260
+the salon, you can hear something about it
+
+1306
+01:12:24,260 --> 01:12:27,060
+in my novel, The Genesis Generation, which
+
+1307
+01:12:27,060 --> 01:12:28,740
+is available as a pay-what-you-can
+
+1308
+01:12:28,740 --> 01:12:30,580
+audiobook that you can download at
+
+1309
+01:12:30,580 --> 01:12:33,220
+genesisgeneration.us. And if you can't
+
+1310
+01:12:33,220 --> 01:12:34,980
+afford to pay anything, it's available
+
+1311
+01:12:34,980 --> 01:12:36,820
+there for you for free.
+
+1312
+01:12:36,820 --> 01:12:39,420
+And for now, this is Lorenzo signing off
+
+1313
+01:12:39,420 --> 01:12:42,100
+from psychedelic space. Be well, my
+
+1314
+01:12:42,100 --> 01:12:42,380
+friends.

@@ -1,0 +1,40 @@
+# Heavy media & renders (keep out of Git history; link via meta.json / Drive / cloud storage)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.psd
+*.aep
+*.prproj
+*.drp
+
+# Local 8K/high-res generated image staging & exports
+**/media/
+**/renders/
+**/exports/
+**/assets_raw/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tiff
+!docs/**/*.png
+!docs/**/*.jpg
+
+# Python / Node / OS / Env
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.env
+.env.local
+.DS_Store
+Thumbs.db
