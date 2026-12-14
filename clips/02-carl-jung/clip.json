@@ -1,0 +1,79 @@
+{
+  "episode_number": 2,
+  "slug": "02-carl-jung",
+  "title": "I DON'T BELIEVE. I KNOW. \u2014 Carl Jung on the Psyche Beyond Time & Space (1959)",
+  "subject": "Carl Gustav Jung",
+  "status": "rendered",
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "master_resolution": "2160x3840",
+  "fps": 60,
+  "puppetry_fps": "6-12",
+  "source": {
+    "archive_org_identifier": "drcarlgustavjung",
+    "archive_org_url": "https://archive.org/details/drcarlgustavjung",
+    "download_url": "https://archive.org/download/drcarlgustavjung/drcarlgustavjung.mp4",
+    "filename": "drcarlgustavjung.mp4",
+    "original_broadcast": "BBC Face to Face with John Freeman (filmed K\u00fcsnacht/Z\u00fcrich, March 1959; broadcast October 22, 1959; 1967 archival transfer)",
+    "video_specs": {
+      "codec": "h264",
+      "width": 640,
+      "height": 360,
+      "fps": 24,
+      "crop_square_filter": "crop=360:360:140:0",
+      "footage_verification": "Verified via 4 contact frames (frame_01..frame_04): 100% continuous, subtitle-free, watermark-free crisp B&W 16mm telecine tight close-up of Carl Jung speaking directly on camera (BBC camera holds on Jung's face even during John Freeman's off-camera question at 35.30-40.74s)."
+    }
+  },
+  "start_sec": 1981.2,
+  "end_sec": 2041.2,
+  "duration_sec": 60.0,
+  "source_timecode": "33:01.20 - 34:01.20",
+  "scratch_clip_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/clip_raw.mp4",
+  "hero_keyframe_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/leg2_02_carl_jung.jpg",
+  "transcript_hook_quote": "When the psyche is not under that obligation to live in time and space alone \u2014 and obviously it doesn't \u2014 then to that extent the psyche is not subject to those laws. And that means a practical continuation of life, of a sort of psychical existence beyond time and space. [John Freeman: Do you yourself believe that death is probably the end, or do you believe that...?] Well, I can't say, you see, the word belief is a difficult thing for me. I don't believe. I must have a reason for a certain hypothesis. Either I know a thing, and then I know it. I don't need to believe it.",
+  "opening_hook_line": "When the psyche is not under that obligation to live in time and space alone...",
+  "climax_punchline": "I don't believe. ... Either I know a thing, and then I know it. I don't need to believe it.",
+  "structure": "optical-interrogation-spiral-to-deadpan-stamp",
+  "anti_freytag_arc": "Cold-Slam Optical Velocity (0:00-0:12) -> Loupe Macro Dissection & Companion Slide Cascade (0:12-0:28) -> Darkroom Negative Inversion 'Beyond Time & Space' (0:28-0:35) -> Dual-Filter Ruby/Cobalt Interrogation Clamp during Freeman's Question (0:35-0:44) -> Sudden Blinding Ice-White Clear-Glass Deadpan ('I don't believe.') (0:44-0:54) -> Red Wax Chinagraph Grease-Pencil Final Lock matching Approved Hero Keyframe (0:54-1:00)",
+  "bespoke_physical_world": "1959 Z\u00fcrich Backlit 35mm Kodachrome Photographer's Lightbox & Swiss Psychiatric Archive Glass Desk",
+  "color_palette": {
+    "primary_ground": "Blinding Ice-White Backlit Diffuser (#F0F8FC)",
+    "grid_accent": "Swiss Millimeter Ruler Cyan-Gray (#A4C2D1)",
+    "slide_mount": "Warm Kodachrome Silver-Gray Cardboard (#D6D4CE)",
+    "metallic_hero": "Burnished Knurled Brass Jeweler's Loupe (#A6833E)",
+    "optical_filters": [
+      "Ruby Optical Gel Glass (#C81D11)",
+      "Cobalt Optical Gel Glass (#0052B4)",
+      "Subtractive Overlap Plum (#4A0E2E)"
+    ],
+    "diegetic_inks": [
+      "Chinagraph Red Wax Grease-Pencil (#C92A2A)",
+      "Titanium White Wax Pencil (#FAF9F5)",
+      "Iron-Gall Fountain-Pen Blue-Black (#1B2432)"
+    ],
+    "neon_forbidden": true
+  },
+  "style_blend": [
+    "Swiss Graphic-Design-School Tactile Lightbox (Josef Albers / Dieter Rams optical precision)",
+    "35mm Kodachrome Slide-Mount Collage & 60fps Z-Axis Parallax",
+    "Optical Glass Refraction (Brass Jeweler's Loupe & Ruby/Cobalt Color Filters)",
+    "NB3 6-12fps Stop-Motion Archivist Hand Puppetry",
+    "Live Diegetic Chinagraph Wax-Pencil & Fountain-Pen Marginalia",
+    "Analog Carousel Projector & Darkroom Negative Contact-Sheet Inversion"
+  ],
+  "files": {
+    "words_json": "clips/02-carl-jung/words.json",
+    "kinetic_srt": "clips/02-carl-jung/subtitles-kinetic.srt",
+    "beat_sheet": "clips/02-carl-jung/beat-sheet.md",
+    "nb3_asset_plan": "clips/02-carl-jung/nb3-asset-plan.md",
+    "hyperframes_index": "clips/02-carl-jung/hyperframes_index.html"
+  },
+  "word_count": 107,
+  "nb3_assets_queued": 12,
+  "transcription_notes": "Aligned with faster-whisper small.en (beam_size=5, word_timestamps=True) on clip_raw.mp4; 4 spoken contractions normalized ('doesn't', 'can't', 'don't' x2) to match Jung's actual BBC audio and the approved hero keyframe."
+}

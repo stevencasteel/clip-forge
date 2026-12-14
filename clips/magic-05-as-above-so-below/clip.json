@@ -1,0 +1,104 @@
+{
+  "slug": "magic-05-as-above-so-below",
+  "episode": 5,
+  "series": "magic",
+  "title": "AS ABOVE, SO BELOW: The Hermetic & Gnostic Mirror",
+  "source_slug": "original-narration-steven",
+  "narration_by": "stevencasteel",
+  "duration_target_sec": 60,
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 60,
+  "puppet_fps_range": [6, 12],
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "structure": {
+    "archetype": "inverted-anti-climax-zoom-out",
+    "description": "Opens at maximum 11/10 cosmic Anime OP climax at 0.0s, then systematically de-escalates scale, volume, and visual medium through five radical palette jumps down to silent, sunlit 100mm macro intimacy on a single human thumbprint."
+  },
+  "status": "scripted",
+  "style_blend": [
+    "Anime OP x 16mm Bolt Speed-Ramp Dive",
+    "Surreal Architectural Cinema + Blender Raytraced Mirrors",
+    "2007 Frutiger Aero Glossy Microscope Fantasy",
+    "LittleBigPlanet Handmade Miniature Diorama",
+    "High-Contrast Stock Photography + 3D Vector Telemetry HUD",
+    "Ultra-Intimate 100mm Macro Cinema Photography"
+  ],
+  "casting_notes": "Global breadth & age variety: 50yo Andean/Himalayan mystic (M1), 70yo weathered Mediterranean carpenter's hand (M6). Strictly follows channel casting guidelines.",
+  "typography_moments": {
+    "with_text": ["M1", "M3", "M5"],
+    "pure_visual_no_text": ["M2", "M4", "M6"]
+  },
+  "moments": [
+    {
+      "id": "M1",
+      "name": "11/10 Cosmic Peak Opener",
+      "start_sec": 0,
+      "end_sec": 8,
+      "palette": ["Blazing Emerald", "Deep Ultraviolet", "Liquid Chrome Gold"],
+      "style": "Anime OP x 16mm Bolt Speed-Ramp Dive",
+      "typography": "AS ABOVE / SO BELOW (sculpted liquid chrome-gold & beveled emerald glass 3D physical lettering)",
+      "energy_level": 11,
+      "storyboard_frame": "sb_05_m1.jpg"
+    },
+    {
+      "id": "M2",
+      "name": "Blinding White & Gold Mirror Labyrinth",
+      "start_sec": 9,
+      "end_sec": 18,
+      "palette": ["Blinding Pure White", "Reflective Mirror Chrome", "Molten 24k Gold"],
+      "style": "Surreal Architectural Cinema + Blender Raytraced Mirrors",
+      "typography": null,
+      "energy_level": 8,
+      "storyboard_frame": "sb_05_m2.jpg"
+    },
+    {
+      "id": "M3",
+      "name": "Frutiger Aero Living Cell Ocean",
+      "start_sec": 19,
+      "end_sec": 29,
+      "palette": ["Hyper-Saturated Turquoise", "Neon Aqua", "Luminous Lime-Gel"],
+      "style": "Pure 2007 Frutiger Aero Glossy Microscope Fantasy",
+      "typography": "MICRO-COSMOS // 10⁻⁶ m (translucent skeuomorphic Aqua-glass UI pill)",
+      "energy_level": 7,
+      "storyboard_frame": "sb_05_m3.jpg"
+    },
+    {
+      "id": "M4",
+      "name": "LittleBigPlanet Infinite Nested Dollhouse",
+      "start_sec": 30,
+      "end_sec": 40,
+      "palette": ["Warm Coral Red", "Mint Pastel", "Lemon Yellow", "Sky Blue"],
+      "style": "LittleBigPlanet Handmade Miniature Diorama",
+      "typography": null,
+      "energy_level": 5,
+      "storyboard_frame": "sb_05_m4.jpg"
+    },
+    {
+      "id": "M5",
+      "name": "Electric Vector Telemetry Match-Cut",
+      "start_sec": 41,
+      "end_sec": 50,
+      "palette": ["Pitch Black", "Laser Cyan", "Electric Magenta"],
+      "style": "High-Contrast Stock Photo + Sleek 3D Vector HUD Overlay",
+      "typography": "SAME PATTERN (glowing laser-cyan 3D vector telemetry HUD bar)",
+      "energy_level": 4,
+      "storyboard_frame": "sb_05_m5.jpg"
+    },
+    {
+      "id": "M6",
+      "name": "Uncanny Intimate Anti-Climax",
+      "start_sec": 51,
+      "end_sec": 60,
+      "palette": ["Warm Sunlit Golden Hour", "Crisp Natural Skin Tone", "Deep Soft Bokeh"],
+      "style": "Ultra-Intimate 100mm Macro Cinema Photography",
+      "typography": null,
+      "energy_level": 1,
+      "storyboard_frame": "sb_05_m6.jpg"
+    }
+  ]
+}

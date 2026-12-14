@@ -1,0 +1,1376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+<title>Episode 03 — Manly P. Hall: Not the Mind (Secret Teachings)</title>
+<script src="./assets/gsap.min.js"></script>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html, body {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #090d1b;
+    font-family: Georgia, "Times New Roman", "Liberation Serif", serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  #root {
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #090d1b;
+  }
+
+  #camera-rig {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    transform-origin: 540px 960px;
+    will-change: transform;
+  }
+
+  /* ==============================================================
+     LAYER 0: CELESTIAL WINGED DRAGON FOLIO (Behind Cabinet Doors!)
+     ============================================================== */
+  #celestial-backdrop {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 44%, #f4ecd7 0%, #d8c69e 58%, #182b47 100%);
+  }
+
+  #dragon-folio {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    object-fit: cover;
+    transform-origin: 50% 45%;
+    filter: contrast(1.06) saturate(1.08);
+  }
+
+  #dragon-sunlight-bloom {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 68% 55% at 50% 42%, rgba(255, 244, 210, 0.52) 0%, rgba(226, 187, 108, 0.16) 48%, rgba(12, 24, 52, 0.48) 100%);
+    mix-blend-mode: soft-light;
+    pointer-events: none;
+  }
+
+  #armillary-svg {
+    position: absolute;
+    left: 40px;
+    top: 320px;
+    width: 1000px;
+    height: 1000px;
+    opacity: 0;
+    pointer-events: none;
+    filter: drop-shadow(0 6px 14px rgba(15, 25, 48, 0.45));
+  }
+
+  #impact-plate {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 50% 48%, #132c4f 0%, #0a1930 78%);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 60;
+  }
+  #impact-plate-text {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 96px;
+    font-weight: 700;
+    letter-spacing: 14px;
+    color: #e8cb7e;
+    text-transform: uppercase;
+    padding: 26px 56px;
+    border-top: 4px solid #d4b05c;
+    border-bottom: 4px solid #d4b05c;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.65);
+  }
+  #impact-plate-sub {
+    margin-top: 22px;
+    font-size: 28px;
+    letter-spacing: 10px;
+    color: #efe2be;
+    text-transform: uppercase;
+  }
+
+  /* ==============================================================
+     LAYER 1 & 2: 3D HINGED BRUSHED-BRASS & VELVET CURIO CABINET
+     ============================================================== */
+  #cabinet-stage {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    perspective: 1850px;
+    transform-style: preserve-3d;
+  }
+
+  #spine-light-slit {
+    position: absolute;
+    left: 626px;
+    top: 34px;
+    width: 16px;
+    height: 1680px;
+    background: linear-gradient(90deg, rgba(255,235,175,0) 0%, rgba(255,244,206,0.98) 50%, rgba(255,235,175,0) 100%);
+    filter: blur(5px);
+    opacity: 0;
+    z-index: 18;
+    pointer-events: none;
+  }
+
+  #door-left {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 634px;
+    height: 1714px;
+    overflow: hidden;
+    transform-origin: 0% 50%;
+    will-change: transform;
+    z-index: 10;
+    box-shadow: 12px 0 36px rgba(0, 0, 0, 0.55);
+  }
+
+  #door-right {
+    position: absolute;
+    left: 634px;
+    top: 0;
+    width: 446px;
+    height: 1714px;
+    overflow: hidden;
+    transform-origin: 100% 50%;
+    will-change: transform;
+    z-index: 10;
+    box-shadow: -12px 0 36px rgba(0, 0, 0, 0.55);
+  }
+
+  .cabinet-plate-left {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1080px;
+    height: 1920px;
+    display: block;
+    pointer-events: none;
+  }
+
+  .cabinet-plate-right {
+    position: absolute;
+    left: -634px;
+    top: 0;
+    width: 1080px;
+    height: 1920px;
+    display: block;
+    pointer-events: none;
+  }
+
+  /* --- UPPER-LEFT PORTRAIT APERTURE (Pixel-Tight Inside Gold Frame!) --- */
+  #portrait-aperture {
+    position: absolute;
+    left: 151px;
+    top: 280px;
+    width: 363px;
+    height: 540px;
+    overflow: hidden;
+    background: #1a1511;
+    z-index: 4;
+  }
+
+  .portrait-frame {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 24%;
+    opacity: 0;
+    filter: sepia(0.08) contrast(1.03);
+  }
+  #portrait-1 { opacity: 1; }
+
+  #portrait-mat-shadow {
+    position: absolute;
+    inset: 0;
+    box-shadow:
+      inset 0 8px 18px rgba(8, 10, 18, 0.58),
+      inset 6px 0 12px rgba(8, 10, 18, 0.42),
+      inset -4px 0 10px rgba(8, 10, 18, 0.35),
+      inset 0 -6px 14px rgba(8, 10, 18, 0.45);
+    pointer-events: none;
+    z-index: 5;
+  }
+
+  #glass-bay {
+    position: absolute;
+    left: 37px;
+    top: 37px;
+    width: 583px;
+    height: 997px;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 8;
+  }
+
+  #glass-glare-sweep {
+    position: absolute;
+    left: -260px;
+    top: -120px;
+    width: 240px;
+    height: 1300px;
+    background: linear-gradient(90deg, rgba(255,250,238,0) 0%, rgba(255,250,238,0.20) 48%, rgba(255,250,238,0) 100%);
+    opacity: 0;
+    mix-blend-mode: screen;
+  }
+
+  #glass-cracked {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    opacity: 0;
+    mix-blend-mode: screen;
+    filter: contrast(1.25);
+  }
+
+  #glass-tap-ripple {
+    position: absolute;
+    left: 115px;
+    top: 525px;
+    width: 220px;
+    height: 220px;
+    opacity: 0;
+  }
+
+  #catalog-tape {
+    position: absolute;
+    left: 34px;
+    top: 38px;
+    padding: 7px 14px;
+    background: rgba(238, 229, 206, 0.92);
+    color: #2c2419;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    border: 1px solid rgba(110, 92, 62, 0.45);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+    opacity: 0;
+  }
+
+  /* --- MIDDLE-LEFT CURIO WELL --- */
+  #mid-left-well {
+    position: absolute;
+    left: 36px;
+    top: 1063px;
+    width: 584px;
+    height: 388px;
+    overflow: hidden;
+    z-index: 4;
+  }
+
+  #beetle-wrap {
+    position: absolute;
+    left: 84px;
+    top: 66px;
+    width: 174px;
+    height: 268px;
+    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.72));
+  }
+  #beetle-img {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  #beetle-sheen {
+    position: absolute;
+    inset: 4px;
+    background: linear-gradient(125deg, rgba(160, 255, 200, 0) 25%, rgba(210, 255, 225, 0.28) 50%, rgba(160, 255, 200, 0) 75%);
+    mix-blend-mode: screen;
+    opacity: 0.35;
+  }
+
+  #rose-wrap {
+    position: absolute;
+    left: 300px;
+    top: 72px;
+    width: 244px;
+    height: 244px;
+    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.72));
+  }
+  .rose-frame {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+  }
+  #rose-1 { opacity: 1; }
+  #rose-gold-glow {
+    position: absolute;
+    left: 52px;
+    top: 52px;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 224, 130, 0.65) 0%, rgba(255, 195, 80, 0) 72%);
+    mix-blend-mode: screen;
+    opacity: 0;
+  }
+
+  /* --- LOWER-LEFT BRASS SPECIMEN PLAQUE SLOT (Zero Gap Fit!) --- */
+  #plaque-slot {
+    position: absolute;
+    left: 167px;
+    top: 1566px;
+    width: 327px;
+    height: 68px;
+    overflow: hidden;
+    border-radius: 5px;
+    z-index: 6;
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.72);
+  }
+  .plaque-img {
+    position: absolute;
+    left: -2px;
+    top: -2px;
+    width: 331px;
+    height: 72px;
+    object-fit: fill;
+    opacity: 0;
+  }
+  #plaque-1 { opacity: 1; }
+  #plaque-glint {
+    position: absolute;
+    left: -90px;
+    top: -10px;
+    width: 65px;
+    height: 90px;
+    background: linear-gradient(90deg, rgba(255,244,200,0) 0%, rgba(255,242,190,0.55) 50%, rgba(255,244,200,0) 100%);
+    mix-blend-mode: screen;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* --- UPPER-RIGHT SEPHIROT STAINED-GLASS WELL --- */
+  #sephirot-well {
+    position: absolute;
+    left: 15px;
+    top: 37px;
+    width: 392px;
+    height: 753px;
+    overflow: hidden;
+    z-index: 4;
+  }
+
+  #sephirot-frame-box {
+    position: absolute;
+    left: 34px;
+    top: 50px;
+    width: 324px;
+    height: 652px;
+    border: 2px solid #141926;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.80);
+    overflow: hidden;
+  }
+  #sephirot-unlit, #sephirot-lit {
+    position: absolute;
+    inset: -2px;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    object-fit: fill;
+  }
+  #sephirot-lit {
+    opacity: 0.22;
+    filter: brightness(1.04) contrast(1.04);
+  }
+
+  #sephirot-velvet-spill {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 78% 72% at 50% 50%, rgba(165, 210, 255, 0.26) 0%, rgba(145, 95, 220, 0.14) 55%, rgba(0, 0, 0, 0) 88%);
+    mix-blend-mode: screen;
+    opacity: 0.15;
+    pointer-events: none;
+  }
+
+  #keter-pulse {
+    position: absolute;
+    left: 148px;
+    top: 70px;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(220, 248, 255, 0.75) 0%, rgba(110, 200, 245, 0) 70%);
+    mix-blend-mode: screen;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  #god-concept-slip {
+    position: absolute;
+    left: 68px;
+    bottom: 18px;
+    width: 256px;
+    padding: 8px 12px;
+    background: #ece3cc;
+    border: 1px solid #8a7551;
+    color: #231d15;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.65);
+    opacity: 0;
+    z-index: 7;
+  }
+  #god-neq-stamp {
+    position: absolute;
+    right: 16px;
+    top: -12px;
+    font-size: 46px;
+    font-weight: 900;
+    color: #9e1b1e;
+    opacity: 0;
+  }
+
+  #blackout-shutter {
+    position: absolute;
+    left: 16px;
+    top: -760px;
+    width: 360px;
+    height: 642px;
+    object-fit: contain;
+    z-index: 12;
+    filter: drop-shadow(0 18px 24px rgba(0, 0, 0, 0.85));
+  }
+
+  /* --- MIDDLE-RIGHT ASTROLABE & PLUMB BOB WELL --- */
+  #astrolabe-well {
+    position: absolute;
+    left: 15px;
+    top: 819px;
+    width: 392px;
+    height: 385px;
+    overflow: hidden;
+    z-index: 4;
+  }
+
+  #astrolabe-group {
+    position: absolute;
+    left: 24px;
+    top: 38px;
+    width: 244px;
+    height: 334px;
+    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.78));
+  }
+  #astrolabe-mater {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 244px;
+    height: 334px;
+    object-fit: contain;
+  }
+  #astrolabe-rete {
+    position: absolute;
+    left: 19px;
+    top: 109px;
+    width: 206px;
+    height: 206px;
+    object-fit: contain;
+    transform-origin: 50% 50%;
+    will-change: transform;
+  }
+
+  #plumb-bob-wrap {
+    position: absolute;
+    left: 274px;
+    top: -6px;
+    width: 96px;
+    height: 345px;
+    transform-origin: 50% 0%;
+    will-change: transform;
+    filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.78));
+  }
+  #plumb-bob-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: top center;
+  }
+
+  /* --- LOWER-RIGHT QUARTZ CRYSTAL PRISM WELL --- */
+  #prism-well {
+    position: absolute;
+    left: 15px;
+    top: 1233px;
+    width: 392px;
+    height: 480px;
+    overflow: hidden;
+    z-index: 4;
+  }
+
+  #prism-caustics {
+    position: absolute;
+    left: -40px;
+    top: 20px;
+    width: 472px;
+    height: 440px;
+    background:
+      conic-gradient(
+        from 25deg at 50% 42%,
+        rgba(255,255,255,0) 0deg,
+        rgba(90, 210, 175, 0.16) 14deg,
+        rgba(120, 170, 235, 0.15) 26deg,
+        rgba(205, 110, 195, 0.14) 38deg,
+        rgba(255,255,255,0) 56deg,
+        rgba(255,255,255,0) 195deg,
+        rgba(215, 120, 175, 0.13) 215deg,
+        rgba(100, 190, 225, 0.15) 228deg,
+        rgba(105, 220, 165, 0.16) 242deg,
+        rgba(255,255,255,0) 265deg
+      );
+    mix-blend-mode: screen;
+    opacity: 0.25;
+    transform-origin: 50% 42%;
+    pointer-events: none;
+  }
+
+  #prism-stack {
+    position: absolute;
+    left: 56px;
+    top: 32px;
+    width: 280px;
+    height: 430px;
+    filter: drop-shadow(0 14px 20px rgba(0, 0, 0, 0.65));
+  }
+  .prism-frame {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+  }
+  #prism-1 { opacity: 1; }
+
+  /* --- BOTTOM SOLID-BRASS BASEPLATE ("SECRET TEACHINGS") --- */
+  #cabinet-baseplate {
+    position: absolute;
+    left: 0;
+    top: 1714px;
+    width: 1080px;
+    height: 206px;
+    overflow: hidden;
+    z-index: 15;
+    box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.55);
+  }
+  #baseplate-img {
+    position: absolute;
+    left: 0;
+    top: -1714px;
+    width: 1080px;
+    height: 1920px;
+    display: block;
+  }
+  #baseplate-sweep {
+    position: absolute;
+    left: -260px;
+    top: 0;
+    width: 220px;
+    height: 206px;
+    background: linear-gradient(90deg, rgba(255,244,205,0) 0%, rgba(255,246,210,0.42) 50%, rgba(255,244,205,0) 100%);
+    mix-blend-mode: screen;
+    opacity: 0;
+  }
+
+  .brass-screw {
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    z-index: 20;
+    pointer-events: none;
+    opacity: 0.9;
+  }
+
+  /* ==============================================================
+     LAYER 3: TACTILE FOREGROUND HERO PROPS (Drawer, Card, Wax Seal)
+     ============================================================== */
+  #faculties-drawer-wrap {
+    position: absolute;
+    left: 34px;
+    top: 980px;
+    width: 780px;
+    height: 532px;
+    transform-origin: 40% 40%;
+    opacity: 0;
+    z-index: 28;
+    filter: drop-shadow(0 30px 44px rgba(0, 0, 0, 0.85));
+    pointer-events: none;
+  }
+  #faculties-drawer-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  #index-card-stage {
+    position: absolute;
+    left: 200px;
+    top: 930px;
+    width: 680px;
+    height: 510px;
+    transform-origin: 50% 50%;
+    opacity: 0;
+    z-index: 32;
+    filter: drop-shadow(0 28px 42px rgba(0, 0, 0, 0.82));
+    pointer-events: none;
+  }
+  #card-blank, #card-define-only, #card-defile-full {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  /* Beat 13: Clean sepia DEFINE only (painted red slash removed!) revealed left-to-right */
+  #card-define-only {
+    clip-path: inset(0% 100% 0% 0%);
+  }
+  /* Beat 14: Real NB3 crimson slash + ink splatters + DEFILE revealed diagonally beneath moving nib! */
+  #card-defile-full {
+    clip-path: inset(0% 100% 0% 0%);
+  }
+  #card-source-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+  }
+  #dip-pen-img {
+    position: absolute;
+    left: 440px;
+    top: 10px;
+    width: 340px;
+    height: 254px;
+    object-fit: contain;
+    transform-origin: 5% 8%;
+    opacity: 0;
+    filter: drop-shadow(0 16px 20px rgba(0, 0, 0, 0.58));
+  }
+
+  #wax-seal-stage {
+    position: absolute;
+    left: 255px;
+    top: 905px;
+    width: 570px;
+    height: 615px;
+    transform-origin: 50% 58%;
+    opacity: 0;
+    z-index: 34;
+    filter: drop-shadow(0 28px 44px rgba(0, 0, 0, 0.86));
+    pointer-events: none;
+  }
+  .wax-frame {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+  }
+  #wax-sheen {
+    position: absolute;
+    left: 190px;
+    top: 245px;
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 38% 35%, rgba(255, 225, 195, 0.55) 0%, rgba(255, 210, 180, 0) 68%);
+    mix-blend-mode: screen;
+    opacity: 0;
+  }
+
+  /* ==============================================================
+     LAYER 4: GILDED MUSEUM ARCHIVAL FOOTNOTE CAPTIONS & OPTICS
+     ============================================================== */
+  #caption-band {
+    position: absolute;
+    left: 58px;
+    right: 58px;
+    bottom: 224px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 50;
+    pointer-events: none;
+  }
+
+  .caption-card {
+    position: absolute;
+    max-width: 940px;
+    padding: 15px 30px 17px 30px;
+    background: linear-gradient(180deg, rgba(11, 18, 38, 0.90) 0%, rgba(7, 12, 27, 0.94) 100%);
+    border-top: 1.5px solid rgba(212, 180, 108, 0.72);
+    border-bottom: 1.5px solid rgba(212, 180, 108, 0.72);
+    border-left: 1px solid rgba(212, 180, 108, 0.35);
+    border-right: 1px solid rgba(212, 180, 108, 0.35);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(255, 236, 186, 0.16);
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 35px;
+    line-height: 1.28;
+    letter-spacing: 1.2px;
+    color: rgba(239, 231, 211, 0.82);
+    opacity: 0;
+  }
+  .caption-word {
+    display: inline-block;
+    margin: 0 5px;
+  }
+
+  /* Unified Warm Museum Glass Highlight Bloom + Optical Vignette */
+  #museum-optics {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 82% 72% at 44% 30%, rgba(255, 240, 206, 0.08) 0%, rgba(255, 240, 206, 0) 56%),
+      radial-gradient(ellipse 98% 96% at 50% 50%, rgba(0, 0, 0, 0) 64%, rgba(4, 7, 16, 0.44) 100%);
+    pointer-events: none;
+    z-index: 70;
+  }
+
+  #dust-motes-svg {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    pointer-events: none;
+    z-index: 65;
+    opacity: 0.55;
+  }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="root" data-width="1080" data-height="1920" data-start="0" data-duration="60.68">
+  <div id="camera-rig">
+
+    <!-- LAYER 0: CELESTIAL WINGED DRAGON FOLIO -->
+    <div id="celestial-backdrop">
+      <img id="dragon-folio" src="./assets/NB3-03-11_celestial_dragon_folio.jpg" alt="" />
+      <div id="dragon-sunlight-bloom"></div>
+      <svg id="armillary-svg" viewBox="0 0 1000 1000" fill="none">
+        <g id="arm-ring-1" transform-origin="500 500">
+          <circle cx="500" cy="500" r="445" stroke="#d5b25f" stroke-width="4" stroke-dasharray="16 8" opacity="0.78" />
+          <circle cx="500" cy="500" r="430" stroke="#e8cd82" stroke-width="1.5" opacity="0.55" />
+        </g>
+        <g id="arm-ring-2" transform-origin="500 500">
+          <ellipse cx="500" cy="500" rx="460" ry="175" stroke="#cfa850" stroke-width="3.5" opacity="0.72" />
+          <ellipse cx="500" cy="500" rx="448" ry="165" stroke="#f0d998" stroke-width="1.2" opacity="0.55" />
+        </g>
+        <g id="arm-ring-3" transform-origin="500 500">
+          <ellipse cx="500" cy="500" rx="185" ry="455" stroke="#c89f48" stroke-width="3" stroke-dasharray="8 10" opacity="0.65" />
+        </g>
+      </svg>
+    </div>
+
+    <!-- LAYER 1 & 2: 3D HINGED CURIO CABINET -->
+    <div id="cabinet-stage">
+      <div id="spine-light-slit"></div>
+
+      <!-- LEFT HINGED DOOR -->
+      <div id="door-left">
+        <img class="cabinet-plate-left" src="./assets/NB3-03-01_empty_cabinet.jpg" alt="" />
+
+        <!-- 6-State Sepia Manly P. Hall Portrait Puppet Rig -->
+        <div id="portrait-aperture">
+          <img id="portrait-1" class="portrait-frame" src="./assets/portrait_1.png" alt="" />
+          <img id="portrait-2" class="portrait-frame" src="./assets/portrait_2.png" alt="" />
+          <img id="portrait-3" class="portrait-frame" src="./assets/portrait_3.png" alt="" />
+          <img id="portrait-4" class="portrait-frame" src="./assets/portrait_4.png" alt="" />
+          <img id="portrait-5" class="portrait-frame" src="./assets/portrait_5.png" alt="" />
+          <img id="portrait-6" class="portrait-frame" src="./assets/portrait_6.png" alt="" />
+          <div id="portrait-mat-shadow"></div>
+        </div>
+
+        <!-- Beveled Glass Overlays -->
+        <div id="glass-bay">
+          <div id="glass-glare-sweep"></div>
+          <img id="glass-cracked" src="./assets/glass_cracked.png" alt="" />
+          <svg id="glass-tap-ripple" viewBox="0 0 220 220" fill="none">
+            <circle cx="110" cy="110" r="26" stroke="rgba(245,248,255,0.75)" stroke-width="2.5" />
+            <circle cx="110" cy="110" r="58" stroke="rgba(235,244,255,0.48)" stroke-width="1.8" />
+            <circle cx="110" cy="110" r="94" stroke="rgba(225,238,255,0.25)" stroke-width="1.2" />
+          </svg>
+          <div id="catalog-tape">FIG. II &mdash; THE THINKER</div>
+        </div>
+
+        <!-- Middle-Left Curio Well -->
+        <div id="mid-left-well">
+          <div id="beetle-wrap">
+            <img id="beetle-img" src="./assets/beetle.png" alt="" />
+            <div id="beetle-sheen"></div>
+          </div>
+          <div id="rose-wrap">
+            <img id="rose-1" class="rose-frame" src="./assets/rose_1.png" alt="" />
+            <img id="rose-2" class="rose-frame" src="./assets/rose_2.png" alt="" />
+            <img id="rose-3" class="rose-frame" src="./assets/rose_3.png" alt="" />
+            <div id="rose-gold-glow"></div>
+          </div>
+        </div>
+
+        <!-- Lower-Left Swappable Enameled Brass Specimen Plaque Slot -->
+        <div id="plaque-slot">
+          <img id="plaque-1" class="plaque-img" src="./assets/plaque_1.png" alt="" />
+          <img id="plaque-2" class="plaque-img" src="./assets/plaque_2.png" alt="" />
+          <img id="plaque-3" class="plaque-img" src="./assets/plaque_3.png" alt="" />
+          <img id="plaque-4" class="plaque-img" src="./assets/plaque_4.png" alt="" />
+          <img id="plaque-5" class="plaque-img" src="./assets/plaque_5.png" alt="" />
+          <div id="plaque-glint"></div>
+        </div>
+      </div>
+
+      <!-- RIGHT HINGED DOOR -->
+      <div id="door-right">
+        <img class="cabinet-plate-right" src="./assets/NB3-03-01_empty_cabinet.jpg" alt="" />
+
+        <!-- Upper-Right Sephirot Stained-Glass Well + Blackout Shutter -->
+        <div id="sephirot-well">
+          <div id="sephirot-velvet-spill"></div>
+          <div id="sephirot-frame-box">
+            <img id="sephirot-unlit" src="./assets/sephirot_unlit.png" alt="" />
+            <img id="sephirot-lit" src="./assets/sephirot_lit.png" alt="" />
+          </div>
+          <div id="keter-pulse"></div>
+          <div id="god-concept-slip">
+            GOD CONCEPT
+            <span id="god-neq-stamp">&ne;</span>
+          </div>
+          <img id="blackout-shutter" src="./assets/shutter.png" alt="" />
+        </div>
+
+        <!-- Middle-Right 3-Part Rotating Brass Astrolabe & Plumb Bob Well -->
+        <div id="astrolabe-well">
+          <div id="astrolabe-group">
+            <img id="astrolabe-mater" src="./assets/astrolabe_mater.png" alt="" />
+            <img id="astrolabe-rete" src="./assets/astrolabe_rete.png" alt="" />
+          </div>
+          <div id="plumb-bob-wrap">
+            <img id="plumb-bob-img" src="./assets/plumb_bob.png" alt="" />
+          </div>
+        </div>
+
+        <!-- Lower-Right Quartz Crystal Prism Well -->
+        <div id="prism-well">
+          <div id="prism-caustics"></div>
+          <div id="prism-stack">
+            <img id="prism-1" class="prism-frame" src="./assets/prism_1.png" alt="" />
+            <img id="prism-2" class="prism-frame" src="./assets/prism_2.png" alt="" />
+            <img id="prism-3" class="prism-frame" src="./assets/prism_3.png" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Corner Brass Screws -->
+      <svg id="screw-1" class="brass-screw" style="left:623px; top:38px;" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" fill="#b79652" stroke="#5b461e" stroke-width="1.5" />
+        <line x1="5" y1="12" x2="19" y2="12" stroke="#3c2d11" stroke-width="2.2" />
+      </svg>
+      <svg id="screw-2" class="brass-screw" style="left:1012px; top:794px;" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" fill="#b79652" stroke="#5b461e" stroke-width="1.5" />
+        <line x1="5" y1="12" x2="19" y2="12" stroke="#3c2d11" stroke-width="2.2" />
+      </svg>
+      <svg id="screw-3" class="brass-screw" style="left:623px; top:1674px;" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" fill="#b79652" stroke="#5b461e" stroke-width="1.5" />
+        <line x1="5" y1="12" x2="19" y2="12" stroke="#3c2d11" stroke-width="2.2" />
+      </svg>
+      <svg id="screw-4" class="brass-screw" style="left:48px; top:1040px;" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" fill="#b79652" stroke="#5b461e" stroke-width="1.5" />
+        <line x1="5" y1="12" x2="19" y2="12" stroke="#3c2d11" stroke-width="2.2" />
+      </svg>
+
+      <!-- BOTTOM SOLID-BRASS BASEPLATE -->
+      <div id="cabinet-baseplate">
+        <img id="baseplate-img" src="./assets/NB3-03-01_empty_cabinet.jpg" alt="" />
+        <div id="baseplate-sweep"></div>
+      </div>
+    </div>
+
+    <!-- LAYER 3: TACTILE FOREGROUND HERO PROPS -->
+    <div id="faculties-drawer-wrap">
+      <img id="faculties-drawer-img" src="./assets/faculties_drawer.png" alt="" />
+    </div>
+
+    <div id="index-card-stage">
+      <img id="card-blank" src="./assets/card_blank_notacks.png" alt="" />
+
+      <svg id="card-source-svg" viewBox="0 0 680 510">
+        <defs>
+          <clipPath id="source-reveal-clip">
+            <rect id="source-clip-rect" x="0" y="0" width="0" height="510" />
+          </clipPath>
+        </defs>
+        <g clip-path="url(#source-reveal-clip)">
+          <text x="340" y="215" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="48" fill="#2c1f14" letter-spacing="5">SOURCE OF</text>
+          <text x="340" y="295" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="68" fill="#23170d" letter-spacing="7">THOUGHT</text>
+          <line x1="175" y1="322" x2="505" y2="322" stroke="#6c5439" stroke-width="2" />
+        </g>
+      </svg>
+
+      <svg id="card-define-svg" viewBox="0 0 680 510" style="position:absolute; inset:0; width:100%; height:100%; opacity:0;">
+        <defs>
+          <clipPath id="define-reveal-clip">
+            <rect id="define-clip-rect" x="0" y="0" width="0" height="510" />
+          </clipPath>
+        </defs>
+        <g clip-path="url(#define-reveal-clip)">
+          <text x="342" y="216" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="94" fill="#2d1c12" letter-spacing="6">DEFINE</text>
+        </g>
+      </svg>
+
+      <img id="card-defile-full" src="./assets/card_defile.png" alt="" />
+      <img id="dip-pen-img" src="./assets/dip_pen.png" alt="" />
+    </div>
+
+    <div id="wax-seal-stage">
+      <img id="wax-1" class="wax-frame" src="./assets/wax_1.png" alt="" />
+      <img id="wax-2" class="wax-frame" src="./assets/wax_2.png" alt="" />
+      <img id="wax-3" class="wax-frame" src="./assets/wax_3.png" alt="" />
+      <img id="wax-4" class="wax-frame" src="./assets/wax_4.png" alt="" />
+      <div id="wax-sheen"></div>
+    </div>
+
+    <div id="impact-plate">
+      <div id="impact-plate-text">FIRST IMPACT</div>
+      <div id="impact-plate-sub">CORPUS HERMETICUM &bull; PYMANDER</div>
+    </div>
+
+  </div>
+
+  <!-- LAYER 4: DUST MOTES + GILDED FOOTNOTE CAPTIONS + MUSEUM OPTICS -->
+  <svg id="dust-motes-svg" viewBox="0 0 1080 1920"></svg>
+  <div id="caption-band"></div>
+  <div id="museum-optics"></div>
+</div>
+
+<script>
+const PHRASES = [{"start": 0.0, "end": 1.64, "words": [{"word": "The", "start": 0.0, "end": 0.22}, {"word": "mind", "start": 0.22, "end": 0.56}, {"word": "that", "start": 0.56, "end": 1.42}, {"word": "we", "start": 1.42, "end": 1.64}]}, {"start": 1.64, "end": 3.14, "words": [{"word": "know", "start": 1.64, "end": 2.0}, {"word": "is", "start": 2.0, "end": 2.3}, {"word": "not", "start": 2.3, "end": 2.54}, {"word": "the", "start": 2.54, "end": 2.78}, {"word": "Mind.", "start": 2.78, "end": 3.14}]}, {"start": 4.28, "end": 5.84, "words": [{"word": "That", "start": 4.28, "end": 5.0}, {"word": "what", "start": 5.0, "end": 5.2}, {"word": "we", "start": 5.2, "end": 5.44}, {"word": "call", "start": 5.44, "end": 5.84}]}, {"start": 5.84, "end": 8.7, "words": [{"word": "the", "start": 5.84, "end": 6.36}, {"word": "source", "start": 6.36, "end": 6.72}, {"word": "of", "start": 6.72, "end": 7.02}, {"word": "thought", "start": 7.02, "end": 7.36}, {"word": "is", "start": 7.36, "end": 8.7}]}, {"start": 8.7, "end": 11.76, "words": [{"word": "simply", "start": 8.7, "end": 9.1}, {"word": "an", "start": 9.1, "end": 9.5}, {"word": "aggregate", "start": 9.5, "end": 9.96}, {"word": "of", "start": 9.96, "end": 10.5}, {"word": "physical", "start": 10.5, "end": 10.9}, {"word": "faculties", "start": 10.9, "end": 11.76}]}, {"start": 11.76, "end": 13.12, "words": [{"word": "and", "start": 11.76, "end": 11.92}, {"word": "powers", "start": 11.92, "end": 12.36}, {"word": "within", "start": 12.36, "end": 12.8}, {"word": "us.", "start": 12.8, "end": 13.12}]}, {"start": 14.18, "end": 16.72, "words": [{"word": "That", "start": 14.18, "end": 14.64}, {"word": "what", "start": 14.64, "end": 14.8}, {"word": "we", "start": 14.8, "end": 15.02}, {"word": "call", "start": 15.02, "end": 15.36}, {"word": "the", "start": 15.36, "end": 15.62}, {"word": "thinker", "start": 15.62, "end": 16.24}, {"word": "is", "start": 16.24, "end": 16.72}]}, {"start": 16.72, "end": 17.68, "words": [{"word": "not", "start": 16.72, "end": 16.98}, {"word": "the", "start": 16.98, "end": 17.24}, {"word": "Thinker.", "start": 17.24, "end": 17.68}]}, {"start": 18.66, "end": 20.48, "words": [{"word": "What", "start": 18.66, "end": 19.04}, {"word": "we", "start": 19.04, "end": 19.28}, {"word": "call", "start": 19.28, "end": 19.62}, {"word": "reason", "start": 19.76, "end": 20.08}, {"word": "is", "start": 20.08, "end": 20.48}]}, {"start": 20.48, "end": 21.72, "words": [{"word": "not", "start": 20.48, "end": 20.78}, {"word": "the", "start": 20.78, "end": 21.12}, {"word": "Reason", "start": 21.12, "end": 21.72}]}, {"start": 21.72, "end": 23.14, "words": [{"word": "with", "start": 21.72, "end": 22.24}, {"word": "a", "start": 22.24, "end": 22.44}, {"word": "capital", "start": 22.44, "end": 22.74}, {"word": "R.", "start": 22.74, "end": 23.14}]}, {"start": 24.34, "end": 26.66, "words": [{"word": "What", "start": 24.34, "end": 24.76}, {"word": "we", "start": 24.76, "end": 25.0}, {"word": "call", "start": 25.0, "end": 25.34}, {"word": "the", "start": 25.34, "end": 25.6}, {"word": "God", "start": 25.6, "end": 25.92}, {"word": "concept", "start": 25.92, "end": 26.66}]}, {"start": 26.66, "end": 29.06, "words": [{"word": "is", "start": 26.66, "end": 27.42}, {"word": "not", "start": 27.42, "end": 27.62}, {"word": "the", "start": 27.62, "end": 27.84}, {"word": "true", "start": 27.84, "end": 28.16}, {"word": "God", "start": 28.16, "end": 28.46}, {"word": "concept.", "start": 28.46, "end": 29.06}]}, {"start": 29.96, "end": 33.38, "words": [{"word": "That", "start": 29.96, "end": 30.52}, {"word": "what", "start": 30.52, "end": 30.7}, {"word": "we", "start": 30.7, "end": 30.96}, {"word": "are", "start": 30.96, "end": 31.1}, {"word": "trying", "start": 31.1, "end": 31.6}, {"word": "to", "start": 31.6, "end": 31.96}, {"word": "define", "start": 31.96, "end": 33.38}]}, {"start": 33.38, "end": 36.34, "words": [{"word": "and", "start": 33.38, "end": 34.44}, {"word": "defile", "start": 34.44, "end": 35.16}, {"word": "in", "start": 35.16, "end": 35.36}, {"word": "the", "start": 35.36, "end": 35.46}, {"word": "very", "start": 35.46, "end": 35.72}, {"word": "process", "start": 35.72, "end": 36.34}]}, {"start": 36.34, "end": 39.2, "words": [{"word": "is", "start": 36.34, "end": 37.66}, {"word": "utterly", "start": 37.66, "end": 38.24}, {"word": "beyond", "start": 38.24, "end": 38.78}, {"word": "us.", "start": 38.78, "end": 39.2}]}, {"start": 40.02, "end": 43.28, "words": [{"word": "An", "start": 40.02, "end": 40.72}, {"word": "incredible", "start": 40.72, "end": 41.54}, {"word": "thing", "start": 41.54, "end": 42.06}, {"word": "that", "start": 42.06, "end": 43.28}]}, {"start": 43.28, "end": 46.24, "words": [{"word": "in", "start": 43.28, "end": 43.52}, {"word": "its", "start": 43.52, "end": 43.86}, {"word": "first", "start": 43.86, "end": 44.22}, {"word": "impact", "start": 44.22, "end": 44.88}, {"word": "terrifies", "start": 44.88, "end": 46.24}]}, {"start": 46.24, "end": 48.92, "words": [{"word": "and", "start": 46.24, "end": 47.24}, {"word": "brings", "start": 47.24, "end": 47.5}, {"word": "us", "start": 47.5, "end": 47.82}, {"word": "to", "start": 47.82, "end": 48.06}, {"word": "our", "start": 48.06, "end": 48.3}, {"word": "knees,", "start": 48.3, "end": 48.92}]}, {"start": 49.48, "end": 51.72, "words": [{"word": "beseeching", "start": 49.48, "end": 50.74}, {"word": "it", "start": 50.74, "end": 50.96}, {"word": "to", "start": 50.96, "end": 51.72}]}, {"start": 51.72, "end": 54.52, "words": [{"word": "conceal", "start": 51.72, "end": 52.22}, {"word": "something", "start": 52.22, "end": 52.8}, {"word": "of", "start": 52.8, "end": 53.08}, {"word": "its", "start": 53.08, "end": 53.24}, {"word": "radiance", "start": 53.24, "end": 53.88}, {"word": "from", "start": 53.88, "end": 54.24}, {"word": "us,", "start": 54.24, "end": 54.52}]}, {"start": 54.56, "end": 57.5, "words": [{"word": "because", "start": 54.56, "end": 54.92}, {"word": "it", "start": 54.92, "end": 55.26}, {"word": "is", "start": 55.26, "end": 55.42}, {"word": "beyond", "start": 55.42, "end": 55.88}, {"word": "our", "start": 55.88, "end": 56.88}, {"word": "knowledge", "start": 56.88, "end": 57.5}]}, {"start": 57.5, "end": 60.38, "words": [{"word": "and", "start": 57.5, "end": 58.48}, {"word": "beyond", "start": 58.48, "end": 58.84}, {"word": "our", "start": 58.84, "end": 59.14}, {"word": "power", "start": 59.14, "end": 59.68}, {"word": "to", "start": 59.68, "end": 60.06}, {"word": "endure.", "start": 60.06, "end": 60.38}]}];
+const PUPPET_EVENTS = [[0.0, 1], [0.18, 2], [0.22, 3], [0.921, 4], [1.64, 3], [2.0, 4], [2.3, 3], [2.54, 4], [2.78, 3], [3.42, 2], [3.66, 4], [4.582, 3], [5.2, 4], [5.44, 3], [5.84, 4], [6.058, 3], [6.72, 4], [7.02, 3], [7.36, 4], [7.923, 3], [8.352, 4], [8.7, 3], [9.1, 4], [9.5, 3], [9.96, 4], [10.187, 3], [10.9, 4], [11.261, 3], [12.8, 4], [13.4, 2], [13.64, 4], [14.18, 3], [14.64, 4], [14.8, 3], [15.02, 6], [16.72, 4], [16.98, 3], [17.24, 4], [17.96, 2], [18.2, 4], [18.66, 3], [19.04, 4], [19.28, 3], [19.76, 4], [20.08, 3], [20.48, 4], [20.78, 3], [21.12, 6], [23.75, 2], [24.05, 4], [24.34, 3], [24.76, 4], [25.0, 3], [25.34, 4], [25.6, 3], [25.92, 4], [26.231, 3], [26.979, 4], [27.62, 3], [27.84, 4], [28.16, 3], [28.46, 4], [28.712, 3], [29.34, 2], [29.58, 4], [29.96, 3], [30.195, 4], [30.7, 3], [30.96, 4], [31.1, 3], [31.6, 4], [31.96, 3], [32.556, 4], [33.011, 3], [33.38, 4], [33.825, 3], [34.164, 4], [34.44, 2], [34.64, 4], [35.36, 3], [35.46, 4], [35.72, 3], [35.98, 4], [36.894, 3], [37.317, 4], [37.66, 3], [37.904, 4], [38.24, 3], [38.467, 4], [38.78, 3], [39.48, 2], [39.72, 4], [40.02, 5], [48.06, 2], [49.48, 3], [50.009, 4], [50.412, 3], [50.74, 4], [50.96, 3], [51.279, 4], [52.22, 3], [52.464, 4], [53.08, 3], [53.509, 4], [53.88, 3], [54.24, 4], [54.56, 3], [54.92, 4], [55.26, 3], [56.25, 2], [56.3, 4], [56.62, 3], [56.88, 1]];
+
+// 1. Build gilded museum footnote caption cards synced to words.json
+const captionBand = document.getElementById("caption-band");
+const phraseEls = PHRASES.map((p, pIdx) => {
+  const card = document.createElement("div");
+  card.className = "caption-card";
+  card.id = "phrase-" + pIdx;
+  const wordSpans = p.words.map((w) => {
+    const sp = document.createElement("span");
+    sp.className = "caption-word";
+    sp.textContent = w.word;
+    card.appendChild(sp);
+    return { el: sp, start: w.start, end: w.end };
+  });
+  captionBand.appendChild(card);
+  return { card, start: p.start, end: p.end, words: wordSpans };
+});
+
+// 2. Deterministic floating warm gallery dust motes
+const dustSvg = document.getElementById("dust-motes-svg");
+const moteNodes = [];
+for (let i = 0; i < 24; i++) {
+  const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+  const x = (i * 173 + 67) % 1020 + 30;
+  const y = (i * 293 + 111) % 1620 + 60;
+  const r = 1.6 + (i % 4) * 0.9;
+  c.setAttribute("cx", x);
+  c.setAttribute("cy", y);
+  c.setAttribute("r", r);
+  c.setAttribute("fill", i % 3 === 0 ? "#f3d88e" : "#efe6ce");
+  c.setAttribute("opacity", (0.18 + (i % 5) * 0.08).toFixed(2));
+  dustSvg.appendChild(c);
+  moteNodes.push({ el: c, dx: ((i % 2 === 0 ? 1 : -1) * (22 + (i % 5) * 9)), dy: -(40 + (i % 6) * 18) });
+}
+
+// 3. Master GSAP Timeline (exact 60.68s!)
+const tl = gsap.timeline({ paused: true });
+tl.set("#root", { opacity: 1 }, 0);
+tl.to({}, { duration: 60.68 }, 0);
+
+// Initialize GSAP-owned static transforms cleanly (ZERO StaticGuard conflicts!)
+tl.set("#god-neq-stamp", { rotation: -12, scale: 1.8, opacity: 0 }, 0);
+tl.set("#catalog-tape", { rotation: -1.5, opacity: 0 }, 0);
+tl.set("#glass-glare-sweep", { rotation: 26, opacity: 0 }, 0);
+tl.set("#plaque-glint", { skewX: -22, opacity: 0 }, 0);
+tl.set("#baseplate-sweep", { skewX: -24, opacity: 0 }, 0);
+tl.set("#glass-tap-ripple", { scale: 0.35, opacity: 0 }, 0);
+tl.set(".caption-card", { y: 8, opacity: 0 }, 0);
+tl.set("#plaque-1", { x: 0, opacity: 1 }, 0);
+
+// === A. 6-STATE SEPIA PORTRAIT PUPPET RIG ===
+let prevState = 1;
+PUPPET_EVENTS.forEach(([t, state]) => {
+  if (t === 0 && state === 1) return;
+  tl.set("#portrait-" + prevState, { opacity: 0 }, t);
+  tl.set("#portrait-" + state, { opacity: 1 }, t);
+  prevState = state;
+});
+
+// === B. WORD-SYNCED GILDED ARCHIVAL FOOTNOTE CAPTIONS ===
+phraseEls.forEach((p, idx) => {
+  const showAt = Math.max(0, p.start - 0.06);
+  const nextStart = idx + 1 < phraseEls.length ? phraseEls[idx + 1].start : 60.58;
+  const hideAt = Math.min(p.end + 0.36, nextStart - 0.08);
+  tl.to(p.card, { opacity: 1, y: 0, duration: 0.16, ease: "power2.out" }, showAt);
+  tl.to(p.card, { opacity: 0, y: -4, duration: 0.16, ease: "power2.in" }, Math.max(showAt + 0.2, hideAt));
+
+  p.words.forEach((w) => {
+    tl.to(w.el, { color: "#f6dc93", scale: 1.07, textShadow: "0 2px 12px rgba(214,172,82,0.55)", duration: 0.06 }, w.start);
+    tl.to(w.el, { color: "rgba(239,231,211,0.88)", scale: 1.0, textShadow: "none", duration: 0.12 }, w.end);
+  });
+});
+
+// Glide caption band gently to bottom margin during Dragon rupture so CORPUS HERMETICUM stays 100% clear!
+tl.to("#caption-band", { y: 170, duration: 0.55, ease: "power2.inOut" }, 40.02);
+tl.to("#caption-band", { y: 0, duration: 0.55, ease: "power2.inOut" }, 49.55);
+
+// === C. AMBIENT DUST MOTES, ASTROLABE & PLUMB BOB ===
+moteNodes.forEach((m) => {
+  tl.to(m.el, { attr: { cx: "+=" + m.dx, cy: "+=" + m.dy }, duration: 60.68, ease: "none" }, 0);
+});
+
+tl.to("#astrolabe-rete", { rotation: 55, duration: 16.70, ease: "none" }, 0);
+tl.to("#astrolabe-rete", { rotation: 235, duration: 0.56, ease: "power3.out" }, 16.90);
+tl.to("#astrolabe-rete", { rotation: 390, duration: 4.50, ease: "power1.inOut" }, 18.60);
+tl.to("#astrolabe-rete", { rotation: 520, duration: 16.90, ease: "none" }, 23.10);
+tl.to("#astrolabe-rete", { rotation: 720, duration: 11.70, ease: "power2.inOut" }, 40.02);
+
+const plumbKeyframes = [
+  [0.0, 2.5], [3.5, -2.2], [7.0, 2.0], [10.5, -1.8], [14.0, 1.5],
+  [16.8, -1.2], [17.35, 16.0], [18.1, -11.5], [18.9, 8.2], [19.8, -5.5], [20.8, 3.6], [22.0, -2.2],
+  [26.0, 2.5], [30.0, -2.0], [34.5, 6.5], [35.4, -4.5], [36.5, 2.6],
+  [40.3, -12.0], [41.5, 9.5], [42.8, -7.2], [44.3, 14.5], [45.4, -9.0], [46.5, 5.2], [47.5, -2.2],
+  [48.30, 0.0],
+  [54.0, 0.8], [58.0, -0.6], [60.68, 2.5]
+];
+for (let i = 0; i < plumbKeyframes.length - 1; i++) {
+  const [t0, a0] = plumbKeyframes[i];
+  const [t1, a1] = plumbKeyframes[i + 1];
+  if (i === 0) tl.set("#plumb-bob-wrap", { rotation: a0 }, 0);
+  tl.to("#plumb-bob-wrap", { rotation: a1, duration: t1 - t0, ease: "sine.inOut" }, t0);
+}
+
+// === D. CRISP NON-OVERLAPPING PLAQUE SWAP (immediateRender: false!) ===
+function swapPlaque(fromIdx, toIdx, atTime) {
+  tl.to("#plaque-" + fromIdx, { x: 335, opacity: 0, duration: 0.16, ease: "power2.in" }, atTime);
+  tl.fromTo(
+    "#plaque-" + toIdx,
+    { x: -335, opacity: 1 },
+    { x: 0, opacity: 1, duration: 0.18, ease: "power3.out", immediateRender: false },
+    atTime + 0.03
+  );
+  tl.fromTo(
+    "#plaque-glint",
+    { x: 0, opacity: 0.95 },
+    { x: 420, opacity: 0, duration: 0.48, ease: "power2.out", immediateRender: false },
+    atTime + 0.18
+  );
+}
+
+// === E. 22-BEAT CURIO-CABINET CHOREOGRAPHY (All camera pans stay strictly inside frame!) ===
+
+// BEAT 01 (0.00s - 1.64s): 0.3s Thumb-Stop — Cabinet Unlatches, Portrait Wakes!
+tl.fromTo("#camera-rig", { scale: 1.045 }, { scale: 1.0, duration: 0.32, ease: "power3.out" }, 0.0);
+tl.fromTo("#glass-glare-sweep", { x: 0, opacity: 0.85 }, { x: 860, opacity: 0, duration: 0.85, ease: "power2.out", immediateRender: false }, 0.05);
+tl.fromTo("#baseplate-sweep", { x: 0, opacity: 0.9 }, { x: 1380, opacity: 0, duration: 0.95, ease: "power2.inOut", immediateRender: false }, 0.12);
+tl.to("#keter-pulse", { opacity: 0.9, scale: 1.25, duration: 0.22, ease: "power2.out" }, 0.22);
+tl.to("#keter-pulse", { opacity: 0, scale: 1.0, duration: 0.55, ease: "power2.in" }, 0.44);
+
+// BEAT 02 (1.64s - 3.14s): First Negation — Plaque Swaps to "NOT THE MIND"!
+tl.to("#camera-rig", { scale: 1.24, x: 115, y: -200, duration: 0.48, ease: "power3.inOut" }, 2.08);
+swapPlaque(1, 2, 2.30);
+tl.set("#prism-1", { opacity: 0 }, 2.78);
+tl.set("#prism-2", { opacity: 1 }, 2.78);
+tl.set("#prism-2", { opacity: 0 }, 2.94);
+tl.set("#prism-3", { opacity: 1 }, 2.94);
+tl.to("#prism-caustics", { opacity: 0.65, rotation: 8, duration: 0.25 }, 2.78);
+tl.to("#prism-caustics", { opacity: 0.25, rotation: 0, duration: 0.55 }, 3.25);
+tl.set("#prism-3", { opacity: 0 }, 3.55);
+tl.set("#prism-1", { opacity: 1 }, 3.55);
+
+// BEAT 03 (3.14s - 5.84s): Breath & Glide to Middle-Left Curio Bay
+tl.to("#camera-rig", { scale: 1.12, x: 55, y: -55, duration: 1.10, ease: "power2.inOut" }, 3.40);
+tl.to("#beetle-sheen", { x: 32, opacity: 0.75, duration: 1.2, ease: "sine.inOut" }, 4.20);
+tl.to("#beetle-sheen", { x: 0, opacity: 0.35, duration: 1.2, ease: "sine.inOut" }, 5.40);
+
+// BEAT 04 (5.84s - 8.70s): "THE SOURCE OF THOUGHT" Dip-Pen Calligraphy
+tl.to("#camera-rig", { scale: 1.08, x: 15, y: -60, duration: 0.65, ease: "power2.out" }, 5.75);
+tl.fromTo(
+  "#index-card-stage",
+  { y: 120, opacity: 0, scale: 0.88, rotation: -1.5 },
+  { y: 0, opacity: 1, scale: 0.94, rotation: -0.6, duration: 0.48, ease: "power3.out", immediateRender: false },
+  5.85
+);
+tl.set("#card-source-svg", { opacity: 1 }, 5.90);
+tl.fromTo(
+  "#dip-pen-img",
+  { x: 120, y: -80, opacity: 0, rotation: 8 },
+  { x: -245, y: 155, opacity: 1, rotation: -2, duration: 0.40, ease: "power2.out", immediateRender: false },
+  6.00
+);
+tl.to("#source-clip-rect", { attr: { width: 680 }, duration: 1.08, ease: "none" }, 6.32);
+tl.to("#dip-pen-img", { x: -20, y: 185, rotation: 4, duration: 0.55, ease: "sine.inOut" }, 6.32);
+tl.to("#dip-pen-img", { x: 40, y: 245, rotation: -1, duration: 0.52, ease: "sine.inOut" }, 6.87);
+tl.to("#dip-pen-img", { x: 180, y: -60, opacity: 0, duration: 0.32, ease: "power2.in" }, 8.20);
+tl.to("#index-card-stage", { y: 110, opacity: 0, scale: 0.86, duration: 0.35, ease: "power2.in" }, 8.32);
+tl.set("#card-source-svg", { opacity: 0 }, 8.70);
+tl.set("#source-clip-rect", { attr: { width: 0 } }, 8.70);
+
+// BEAT 05 (8.70s - 11.76s): Sliding Brass SPECIMEN 01: FACULTIES Drawer!
+tl.to("#camera-rig", { scale: 1.08, x: 25, y: -55, rotation: -0.5, duration: 0.65, ease: "power2.out" }, 8.85);
+tl.fromTo(
+  "#faculties-drawer-wrap",
+  { x: -45, y: -65, scale: 0.68, opacity: 0 },
+  { x: 32, y: 16, scale: 1.02, opacity: 1, duration: 0.85, ease: "power3.out", immediateRender: false },
+  9.00
+);
+tl.to("#faculties-drawer-wrap", { rotation: 1.1, y: 20, duration: 0.08 }, 9.50);
+tl.to("#faculties-drawer-wrap", { rotation: -0.6, y: 16, duration: 0.12 }, 9.58);
+tl.to("#faculties-drawer-wrap", { rotation: 0.9, y: 22, duration: 0.08 }, 10.50);
+tl.to("#faculties-drawer-wrap", { rotation: -0.4, y: 16, duration: 0.12 }, 10.58);
+tl.to("#faculties-drawer-wrap", { rotation: 0.7, y: 20, duration: 0.08 }, 10.90);
+tl.to("#faculties-drawer-wrap", { rotation: 0.0, y: 16, duration: 0.16 }, 10.98);
+
+// BEAT 06 (11.76s - 14.18s): Cloisonne Rose Unfolds & Drawer Shuts!
+tl.to("#faculties-drawer-wrap", { x: -55, y: -55, scale: 0.66, opacity: 0, duration: 0.48, ease: "power3.in" }, 11.40);
+tl.to("#camera-rig", { scale: 1.28, x: 115, y: -230, rotation: 0, duration: 0.55, ease: "power2.out" }, 11.75);
+tl.set("#rose-1", { opacity: 0 }, 11.92);
+tl.set("#rose-2", { opacity: 1 }, 11.92);
+tl.set("#rose-2", { opacity: 0 }, 12.16);
+tl.set("#rose-3", { opacity: 1 }, 12.16);
+tl.to("#rose-gold-glow", { opacity: 0.85, scale: 1.15, duration: 0.45, ease: "power2.out" }, 12.16);
+tl.to("#rose-gold-glow", { opacity: 0, duration: 0.22 }, 13.20);
+tl.set("#rose-3", { opacity: 0 }, 13.30);
+tl.set("#rose-2", { opacity: 1 }, 13.30);
+tl.set("#rose-2", { opacity: 0 }, 13.42);
+tl.set("#rose-1", { opacity: 1 }, 13.42);
+tl.to("#camera-rig", { y: -222, duration: 0.06 }, 13.40);
+tl.to("#camera-rig", { y: -230, duration: 0.14 }, 13.46);
+
+// BEAT 07 (14.18s - 16.72s): Portrait Hand Taps the Beveled Glass!
+tl.to("#camera-rig", { scale: 1.38, x: 185, y: 315, duration: 0.52, ease: "power3.inOut" }, 14.18);
+tl.to("#catalog-tape", { opacity: 0.94, duration: 0.25 }, 14.55);
+tl.fromTo(
+  "#glass-tap-ripple",
+  { scale: 0.35, opacity: 0.95 },
+  { scale: 1.45, opacity: 0, duration: 0.62, ease: "power2.out", immediateRender: false },
+  15.62
+);
+tl.to("#camera-rig", { x: 189, duration: 0.05 }, 15.62);
+tl.to("#camera-rig", { x: 185, duration: 0.12 }, 15.67);
+tl.to("#catalog-tape", { opacity: 0, duration: 0.25 }, 16.55);
+
+// BEAT 08 (16.72s - 18.66s): Horizontal Whip-Pan Right to Astrolabe (ZERO black margin!)
+tl.to("#camera-rig", { scale: 1.48, x: -245, y: -38, duration: 0.42, ease: "power3.inOut" }, 16.72);
+tl.to("#camera-rig", { x: -252, duration: 0.05 }, 17.24);
+tl.to("#camera-rig", { x: -245, duration: 0.14 }, 17.29);
+
+// BEAT 09 (18.66s - 21.72s): Pull-Back — "What we call reason is not the Reason..."
+tl.to("#camera-rig", { scale: 1.03, x: 0, y: 12, duration: 0.85, ease: "power2.inOut" }, 18.66);
+tl.to("#sephirot-lit", { opacity: 0.58, duration: 0.90, ease: "power2.out" }, 19.76);
+tl.to("#sephirot-velvet-spill", { opacity: 0.42, duration: 0.90 }, 19.76);
+
+// BEAT 10 (21.72s - 24.34s): 4-Frame Crimson Wax Seal "with a capital R."!
+tl.to("#camera-rig", { scale: 1.06, x: 18, y: -50, duration: 0.55, ease: "power2.out" }, 21.30);
+tl.set("#wax-1", { opacity: 1 }, 21.20);
+tl.fromTo(
+  "#wax-seal-stage",
+  { y: 120, opacity: 0, scale: 0.88 },
+  { y: 0, opacity: 1, scale: 1.0, duration: 0.45, ease: "power3.out", immediateRender: false },
+  21.25
+);
+tl.set("#wax-1", { opacity: 0 }, 22.24);
+tl.set("#wax-2", { opacity: 1 }, 22.24);
+tl.to("#wax-seal-stage", { scale: 1.06, y: 10, duration: 0.10, ease: "power4.in" }, 22.24);
+tl.to("#wax-seal-stage", { scale: 1.02, y: 0, duration: 0.16, ease: "power2.out" }, 22.34);
+tl.set("#wax-2", { opacity: 0 }, 22.74);
+tl.set("#wax-3", { opacity: 1 }, 22.74);
+tl.to("#camera-rig", { y: -57, duration: 0.05 }, 22.74);
+tl.to("#camera-rig", { y: -50, duration: 0.15 }, 22.79);
+swapPlaque(2, 3, 22.64); // Finishes cleanly by 22.85s so REASON • [R] is locked dead-center!
+tl.set("#wax-3", { opacity: 0 }, 23.02);
+tl.set("#wax-4", { opacity: 1 }, 23.02);
+tl.fromTo(
+  "#wax-sheen",
+  { opacity: 0, x: -35 },
+  { opacity: 0.85, x: 25, duration: 0.70, ease: "power2.out", immediateRender: false },
+  23.04
+);
+tl.to("#wax-sheen", { opacity: 0, duration: 0.35 }, 23.75);
+tl.to("#wax-seal-stage", { y: 120, opacity: 0, scale: 0.90, duration: 0.36, ease: "power2.in" }, 23.95);
+tl.set("#wax-4", { opacity: 0 }, 24.34);
+
+// BEAT 11 (24.34s - 26.66s): Sephirot Cathedral Daylight Ascent (ZERO black margin!)
+tl.to("#camera-rig", { scale: 1.48, x: -245, y: 410, duration: 0.72, ease: "power3.inOut" }, 24.34);
+tl.to("#sephirot-lit", { opacity: 1.0, duration: 0.95, ease: "power2.out" }, 24.75);
+tl.to("#sephirot-velvet-spill", { opacity: 0.85, duration: 0.95 }, 24.75);
+tl.to("#keter-pulse", { opacity: 0.95, scale: 1.3, duration: 0.65 }, 25.55);
+tl.to("#god-concept-slip", { opacity: 1, y: 0, duration: 0.32, ease: "power2.out" }, 25.55);
+
+// BEAT 12 (26.66s - 29.96s): Eclipse + Quartz Prism Tilt (ZERO black margin!)
+tl.to("#sephirot-lit", { opacity: 0.14, duration: 0.14, ease: "power3.out" }, 27.42);
+tl.to("#sephirot-velvet-spill", { opacity: 0.10, duration: 0.14 }, 27.42);
+tl.to("#keter-pulse", { opacity: 0, duration: 0.14 }, 27.42);
+tl.to("#god-neq-stamp", { opacity: 0.95, scale: 1.0, duration: 0.12, ease: "power4.out" }, 27.42);
+tl.to("#camera-rig", { scale: 1.48, x: -245, y: -425, duration: 0.56, ease: "power3.inOut" }, 27.84);
+tl.set("#god-concept-slip", { opacity: 0 }, 28.10);
+tl.set("#prism-1", { opacity: 0 }, 28.05);
+tl.set("#prism-2", { opacity: 1 }, 28.05);
+tl.set("#prism-2", { opacity: 0 }, 28.22);
+tl.set("#prism-3", { opacity: 1 }, 28.22);
+tl.to("#prism-caustics", { opacity: 0.92, rotation: 16, scale: 1.12, duration: 0.65, ease: "power2.out" }, 28.10);
+tl.to("#prism-caustics", { opacity: 0.32, rotation: 0, scale: 1.0, duration: 0.70 }, 29.15);
+tl.set("#prism-3", { opacity: 0 }, 29.65);
+tl.set("#prism-1", { opacity: 1 }, 29.65);
+
+// BEAT 13 & 14 (29.96s - 36.34s): HERO DIEGETIC MOMENT — Clean Sepia DEFINE -> Real NB3 Crimson Slash DEFILE!
+tl.to("#camera-rig", { scale: 1.05, x: 0, y: -42, duration: 0.68, ease: "power2.inOut" }, 29.96);
+tl.fromTo(
+  "#index-card-stage",
+  { y: 120, opacity: 0, scale: 0.88, rotation: 0.8 },
+  { y: 0, opacity: 1, scale: 1.0, rotation: 0, duration: 0.50, ease: "power3.out", immediateRender: false },
+  30.80
+);
+tl.fromTo(
+  "#dip-pen-img",
+  { x: 160, y: -110, opacity: 0, rotation: 12 },
+  { x: -250, y: 125, opacity: 1, rotation: -3, duration: 0.45, ease: "power2.out", immediateRender: false },
+  31.45
+);
+// Beat 13: Pure unbroken dark-sepia DEFINE calligraphy written live by dip pen across 31.96s - 33.38s!
+tl.set("#card-define-svg", { opacity: 1 }, 31.80);
+tl.to("#define-clip-rect", { attr: { width: 680 }, duration: 1.38, ease: "none" }, 31.96);
+tl.to("#dip-pen-img", { x: 45, y: 112, rotation: 3, duration: 1.38, ease: "none" }, 31.96);
+// Beat 14: On 34.44s ("defile"), authentic NB3 crimson slash + splatters + DEFILE rips across beneath nib!
+tl.to("#dip-pen-img", { x: -235, y: 205, rotation: -12, duration: 0.14, ease: "power2.in" }, 34.26);
+tl.to("#card-defile-full", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.34, ease: "power2.out" }, 34.44);
+tl.to("#card-define-svg", { opacity: 0, duration: 0.12 }, 34.50);
+tl.to("#dip-pen-img", { x: 75, y: 108, rotation: 7, duration: 0.28, ease: "power3.out" }, 34.44);
+// Sharp 4px micro-jolt on "defile"
+tl.to("#camera-rig", { x: -7, y: -48, duration: 0.05 }, 34.44);
+tl.to("#camera-rig", { x: 5, y: -39, duration: 0.06 }, 34.49);
+tl.to("#camera-rig", { x: 0, y: -42, duration: 0.14 }, 34.55);
+// Clean exit
+tl.to("#dip-pen-img", { x: 200, y: -80, opacity: 0, duration: 0.30, ease: "power2.in" }, 36.00);
+tl.to("#index-card-stage", { y: 120, opacity: 0, scale: 0.88, duration: 0.38, ease: "power2.in" }, 36.12);
+
+// BEAT 15 (36.34s - 40.02s): "IS UTTERLY BEYOND US." — 4 Brass Screws Unlock & Spine Splits!
+tl.to("#camera-rig", { scale: 1.0, x: 0, y: 0, duration: 1.40, ease: "power2.inOut" }, 36.40);
+tl.to("#screw-1", { rotation: -90, duration: 0.28, ease: "power2.out" }, 36.85);
+tl.to("#screw-2", { rotation: -90, duration: 0.28, ease: "power2.out" }, 37.66);
+tl.to("#screw-3", { rotation: -90, duration: 0.28, ease: "power2.out" }, 38.24);
+tl.to("#screw-4", { rotation: -90, duration: 0.28, ease: "power2.out" }, 38.78);
+swapPlaque(3, 4, 38.24); // BEYOND US!
+tl.to("#spine-light-slit", { opacity: 0.95, scaleX: 1.6, duration: 1.55, ease: "power2.in" }, 38.35);
+
+// BEAT 16 (40.02s - 43.28s): RADICAL TURN — VELVET CABINET HINGES OPEN INTO WINGED DRAGON FOLIO!
+tl.to("#spine-light-slit", { opacity: 0, duration: 0.35 }, 40.15);
+tl.to("#door-left", { rotationY: -66, x: -135, duration: 1.55, ease: "power3.out" }, 40.02);
+tl.to("#door-right", { rotationY: 66, x: 135, duration: 1.55, ease: "power3.out" }, 40.02);
+tl.to("#cabinet-baseplate", { y: 38, opacity: 0.90, duration: 1.20, ease: "power2.out" }, 40.02);
+tl.to("#camera-rig", { scale: 1.08, y: 26, duration: 2.60, ease: "power2.inOut" }, 40.02);
+tl.fromTo(
+  "#dragon-folio",
+  { scale: 1.02 },
+  { scale: 1.14, duration: 9.20, ease: "sine.inOut", immediateRender: false },
+  40.02
+);
+tl.to("#armillary-svg", { opacity: 0.78, duration: 1.10, ease: "power2.out" }, 40.30);
+tl.to("#arm-ring-1", { rotation: 65, duration: 11.4, ease: "none" }, 40.02);
+tl.to("#arm-ring-2", { rotation: -95, duration: 11.4, ease: "none" }, 40.02);
+tl.to("#arm-ring-3", { rotation: 50, duration: 11.4, ease: "none" }, 40.02);
+tl.to("#sephirot-lit", { opacity: 1.0, duration: 0.65 }, 40.10);
+tl.to("#sephirot-velvet-spill", { opacity: 0.95, duration: 0.65 }, 40.10);
+tl.set("#prism-1", { opacity: 0 }, 40.20);
+tl.set("#prism-3", { opacity: 1 }, 40.20);
+tl.to("#prism-caustics", { opacity: 0.95, scale: 1.15, duration: 0.60 }, 40.20);
+
+// BEAT 17 (43.28s - 46.24s): OPTICAL IMPACT — "...IN ITS FIRST IMPACT TERRIFIES..."!
+tl.set("#impact-plate-text", { textContent: "FIRST IMPACT" }, 44.20);
+tl.set("#impact-plate", { opacity: 0.96 }, 44.22);
+tl.set("#impact-plate", { opacity: 0 }, 44.36);
+tl.set("#glass-cracked", { opacity: 0.92 }, 44.22);
+tl.to("#camera-rig", { scale: 1.22, x: -9, y: 18, duration: 0.14, ease: "power4.out" }, 44.22);
+tl.to("#camera-rig", { x: 8, y: 34, duration: 0.08 }, 44.36);
+tl.to("#camera-rig", { x: -5, y: 24, duration: 0.09 }, 44.44);
+tl.to("#camera-rig", { x: 0, y: 26, scale: 1.14, duration: 0.35, ease: "power2.out" }, 44.53);
+tl.set("#impact-plate-text", { textContent: "TERRIFIES" }, 44.86);
+tl.set("#impact-plate", { opacity: 0.92 }, 44.88);
+tl.set("#impact-plate", { opacity: 0 }, 45.00);
+
+// BEAT 18 (46.24s - 49.48s): GRAVITY DROP — "...AND BRINGS US TO OUR KNEES,"!
+tl.to("#camera-rig", { scale: 1.12, x: 0, y: -95, duration: 2.15, ease: "power2.inOut" }, 46.24);
+tl.to("#dragon-folio", { y: 45, duration: 2.15, ease: "power2.inOut" }, 46.24);
+
+// BEAT 19 (49.48s - 51.72s): DE-ESCALATION — Doors Swing Back Closed!
+tl.to("#door-left", { rotationY: 0, x: 0, duration: 1.75, ease: "power3.inOut" }, 49.55);
+tl.to("#door-right", { rotationY: 0, x: 0, duration: 1.75, ease: "power3.inOut" }, 49.55);
+tl.to("#cabinet-baseplate", { y: 0, opacity: 1, duration: 1.40, ease: "power2.out" }, 49.65);
+tl.to("#armillary-svg", { opacity: 0, duration: 0.90 }, 49.90);
+tl.to("#camera-rig", { scale: 1.0, x: 0, y: 0, duration: 1.75, ease: "power3.inOut" }, 49.55);
+swapPlaque(4, 5, 50.25); // CONCEAL THE LIGHT!
+tl.to("#glass-cracked", { opacity: 0, duration: 1.10, ease: "power2.inOut" }, 50.30);
+
+// BEAT 20 (51.72s - 54.56s): MECHANICAL SHUTTER DROP — "RADIANCE — VEILED"!
+tl.to("#blackout-shutter", { y: 710, duration: 2.05, ease: "power2.inOut" }, 51.72);
+tl.to("#sephirot-velvet-spill", { opacity: 0.14, duration: 1.85 }, 51.90);
+tl.to("#prism-caustics", { opacity: 0.18, scale: 1.0, duration: 1.80 }, 51.90);
+tl.set("#prism-3", { opacity: 0 }, 53.20);
+tl.set("#prism-1", { opacity: 1 }, 53.20);
+tl.to("#camera-rig", { scale: 1.025, duration: 2.80, ease: "sine.inOut" }, 51.72);
+
+// BEAT 21 (54.56s - 57.50s): QUIET INTIMACY — "...BECAUSE IT IS BEYOND OUR KNOWLEDGE..." (ZERO black margin!)
+tl.to("#camera-rig", { scale: 1.18, x: 88, y: 120, duration: 2.65, ease: "power2.inOut" }, 54.56);
+tl.to("#sephirot-lit", { opacity: 0.22, duration: 1.50 }, 55.20);
+
+// BEAT 22 (57.50s - 60.68s): SEAMLESS LOOP CLOSE!
+tl.to("#camera-rig", { scale: 1.0, x: 0, y: 0, duration: 2.40, ease: "power3.out" }, 57.95);
+tl.set("#prism-1", { opacity: 0 }, 59.14);
+tl.set("#prism-3", { opacity: 1 }, 59.14);
+tl.to("#prism-caustics", { opacity: 0.58, duration: 0.28 }, 59.14);
+tl.to("#prism-caustics", { opacity: 0.25, duration: 0.55 }, 59.55);
+tl.set("#prism-3", { opacity: 0 }, 59.95);
+tl.set("#prism-1", { opacity: 1 }, 59.95);
+tl.to("#blackout-shutter", { y: 0, duration: 0.72, ease: "power2.inOut" }, 59.65);
+tl.to("#screw-1, #screw-2, #screw-3, #screw-4", { rotation: 0, duration: 0.45 }, 59.85);
+swapPlaque(5, 1, 60.12);
+tl.fromTo(
+  "#baseplate-sweep",
+  { x: 0, opacity: 0.85 },
+  { x: 1380, opacity: 0, duration: 0.90, ease: "power2.inOut", immediateRender: false },
+  59.70
+);
+
+window.__timelines = { root: tl };
+</script>
+</body>
+</html>

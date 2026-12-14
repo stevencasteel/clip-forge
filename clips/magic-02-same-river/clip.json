@@ -1,0 +1,126 @@
+{
+  "slug": "magic-02-same-river",
+  "episode": 2,
+  "series": "magic",
+  "title": "Different Maps, Same River (Prana · Qi · Ruach · Pneuma · Tao)",
+  "narration_by": "stevencasteel",
+  "source_slug": "original-narration-steven",
+  "duration_seconds": 60,
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 60,
+  "puppet_fps": "6-12",
+  "structure": "accelerating-parallel-mosaic",
+  "anti_freytag_note": "Accelerating Parallel Cross-Cut Mosaic — no single traditional climax; whips across 5 radically contrasting cultures, eras, color palettes, and visual mediums faster and faster until Moment 6 superimposes all five streams into a single blinding prism convergence.",
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "status": "scripted",
+  "style_blend": [
+    "NatGeo Slow-Motion Cinema Realism",
+    "Bolt Cinebot Speed-Ramp & Long-Exposure Light Trails",
+    "3D Anime / Manga Parallax Engraving Impact",
+    "LittleBigPlanet Tactile Felt & Toybox Diorama",
+    "Pure 2007 Frutiger Aero Translucent Gel & Water",
+    "Blender 3D Optical Glass Dispersion & Hero Typography"
+  ],
+  "casting_and_diversity_notes": [
+    "70yo Himalayan Tibetan monk (M1 — weathered elder realism)",
+    "40yo East Asian martial artist in Taipei (M2 — middle-aged kinetic mastery)",
+    "Stylized stitched-fabric felt human figure (M4 — universal playful miniature abstraction)",
+    "22yo Javanese Indonesian woman (M5 — serene Southeast Asian radiance)",
+    "Cross-cut micro-flashes in M5–M6 can integrate 45yo Mediterranean calligrapher & 12yo Andean child in wonder"
+  ],
+  "moments": [
+    {
+      "id": "M1",
+      "start": 0,
+      "end": 9,
+      "label": "PRANA — Glacial Himalayan Breath",
+      "palette": [
+        "Blinding Snow White",
+        "Glacial Ice Blue",
+        "Saffron Orange"
+      ],
+      "medium": "Ultra-Crisp NatGeo Cinema Slow-Motion",
+      "typography": null,
+      "image_artifact": "sb_02_m1.jpg"
+    },
+    {
+      "id": "M2",
+      "start": 10,
+      "end": 19,
+      "label": "QI — Neon Cyber-Tai-Chi Motion",
+      "palette": [
+        "Molten Vermilion",
+        "Pitch Obsidian",
+        "Electric Jade"
+      ],
+      "medium": "Bolt Cinebot Speed-Ramp + Long-Exposure Light Trails",
+      "typography": "QI · 氣 (beveled glossy translucent jade-glass pill badge)",
+      "image_artifact": "sb_02_m2.jpg"
+    },
+    {
+      "id": "M3",
+      "start": 20,
+      "end": 29,
+      "label": "RUACH — High-Contrast Manga Light Flash",
+      "palette": [
+        "Stark Ink Black",
+        "Blinding Paper White",
+        "Electric Cobalt Blue"
+      ],
+      "medium": "3D Anime / Manga Parallax Engraving Impact",
+      "typography": "RUACH (sculpted 3D fractured-crystal & ink-etched manga impact lettering)",
+      "image_artifact": "sb_02_m3.jpg"
+    },
+    {
+      "id": "M4",
+      "start": 30,
+      "end": 39,
+      "label": "TOYBOX — LittleBigPlanet Subtle Body",
+      "palette": [
+        "Bubblegum Pink",
+        "Sunshine Yellow",
+        "Mint Teal",
+        "Sky Blue"
+      ],
+      "medium": "LittleBigPlanet Tactile Felt, Yarn & Glossy Toy Beads",
+      "typography": null,
+      "image_artifact": "sb_02_m4.jpg"
+    },
+    {
+      "id": "M5",
+      "start": 40,
+      "end": 49,
+      "label": "PNEUMA — Pure Frutiger Aero Liquid-Glass Euphoria",
+      "palette": [
+        "Hyper-Saturated Aqua Cyan",
+        "Luminous Emerald",
+        "Sunlit Prism White"
+      ],
+      "medium": "Pure 2007 Frutiger Aero Translucent Gel & Water",
+      "typography": "PRANA, QI, RUACH, PNEUMA (frosted translucent glossy glass UI pills)",
+      "image_artifact": "sb_02_m5.jpg"
+    },
+    {
+      "id": "M6",
+      "start": 50,
+      "end": 60,
+      "label": "SAME RIVER — Blinding Prism Superimposition",
+      "palette": [
+        "Prismatic Pure White",
+        "Molten Gold",
+        "Iridescent Rainbow Caustics"
+      ],
+      "medium": "Blender 3D Optical Glass Dispersion + Hero Typography",
+      "typography": "SAME RIVER (sculpted 3D crystal-water & molten gold chrome hero lettering)",
+      "image_artifact": "sb_02_m6.jpg"
+    }
+  ],
+  "files": {
+    "storyboard": "clips/magic-02-same-river/storyboard.md"
+  }
+}

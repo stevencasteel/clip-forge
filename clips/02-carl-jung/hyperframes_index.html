@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, initial-scale=1.0" />
+<title>Episode 02 — Carl Jung: I Don't Believe. I Know.</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html, body {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #eef7fb;
+    font-family: "Inter", "Liberation Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  #root {
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #eff8fc;
+    perspective: 1800px;
+  }
+
+  /* 3D Camera Stage */
+  #stage {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    transform-origin: 540px 960px;
+    will-change: transform;
+  }
+
+  /* Layer 1: Blinding Ice-White Backlit Lightbox Plate */
+  #lightbox-plate {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    object-fit: fill;
+    z-index: 1;
+    transition: none;
+  }
+
+  /* Subtle darkroom polarity overlay (Beat 10: 30.26s - 34.14s) */
+  #darkroom-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background: radial-gradient(circle at 540px 960px, rgba(16, 24, 34, 0.90) 0%, rgba(7, 11, 17, 0.97) 100%);
+    opacity: 0;
+  }
+
+  /* Platinum millimeter tick grid visible during darkroom negative mode */
+  #darkroom-ticks {
+    position: absolute;
+    inset: 34px;
+    z-index: 3;
+    pointer-events: none;
+    border: 1.5px solid rgba(188, 218, 236, 0.35);
+    opacity: 0;
+  }
+
+  /* Companion 35mm Kodachrome Slides */
+  .companion-slide {
+    position: absolute;
+    z-index: 12;
+    transform-origin: center center;
+    filter: drop-shadow(0 16px 22px rgba(18, 32, 48, 0.22));
+    will-change: transform, opacity;
+  }
+  .companion-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  /* Amber-brown 35mm perforated celluloid negative strip */
+  #neg-strip {
+    position: absolute;
+    width: 224px;
+    height: 520px;
+    left: -58px;
+    top: 720px;
+    z-index: 15;
+    transform-origin: center center;
+    mix-blend-mode: multiply;
+    filter: drop-shadow(0 10px 14px rgba(45, 20, 8, 0.20));
+    will-change: transform, opacity;
+  }
+
+  /* Translucent Swiss Psychiatric Archive Index Note (Beat 06 — clean unobstructed upper-right/lower zone) */
+  #archive-note {
+    position: absolute;
+    right: 68px;
+    top: 416px;
+    width: 332px;
+    padding: 15px 19px;
+    background: rgba(249, 246, 237, 0.95);
+    border: 1.5px solid rgba(138, 126, 108, 0.55);
+    border-left: 5px solid #a8160c;
+    box-shadow: 0 12px 24px rgba(15, 25, 38, 0.16);
+    color: #1b2432;
+    font-family: "IBM Plex Mono", "JetBrains Mono", "Liberation Mono", monospace;
+    z-index: 36;
+    transform-origin: center center;
+    opacity: 0;
+  }
+  #archive-note .note-head {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #a8160c;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+  }
+  #archive-note .note-body {
+    font-size: 16px;
+    line-height: 1.45;
+    font-weight: 700;
+    color: #151e2a;
+  }
+  #archive-note .note-formula {
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px dashed rgba(27, 36, 50, 0.28);
+    font-size: 16px;
+    letter-spacing: 0.04em;
+    color: #0b346b;
+    font-weight: 700;
+  }
+
+  /* Layer 2: Hero 35mm Slide Mount + Uncut 1959 BBC Carl Jung Video */
+  #hero-slide-group {
+    position: absolute;
+    left: 180px;
+    top: 604px;
+    width: 720px;
+    height: 722px;
+    z-index: 20;
+    transform-origin: center center;
+    will-change: transform;
+  }
+
+  /* Video tucked precisely inside nb3_02_hero_slide_mount.png aperture (12.3%..87.6%) */
+  #hero-video-window {
+    position: absolute;
+    left: 11.4%;
+    top: 11.4%;
+    width: 77.2%;
+    height: 77.2%;
+    overflow: hidden;
+    background: #141414;
+    z-index: 1;
+  }
+
+  #jung-vid {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 44%;
+    transform: scale(1.07);
+    filter: grayscale(1) contrast(1.13) brightness(1.02);
+    will-change: filter, transform;
+  }
+
+  /* Subtle recessed emulsion inner shadow & slide film sheen */
+  #hero-video-vignette {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    box-shadow: inset 0 0 22px rgba(0, 0, 0, 0.36);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0) 42%, rgba(0, 0, 0, 0.08) 100%);
+  }
+
+  #hero-mount-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    pointer-events: none;
+    filter: drop-shadow(0 18px 26px rgba(16, 28, 42, 0.24));
+  }
+
+  /* Optical Glass Filters (Real physical multiply blend -> crimson + cobalt = deep plum!) */
+  .optical-filter {
+    position: absolute;
+    width: 342px;
+    height: 342px;
+    z-index: 28;
+    mix-blend-mode: multiply;
+    transform-origin: center center;
+    will-change: transform, opacity;
+    pointer-events: none;
+  }
+  .optical-filter img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  /* White wax filter callouts (shown over ruby/cobalt during Beat 04) */
+  #filter-label-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 31;
+    pointer-events: none;
+  }
+  .white-wax-tag {
+    position: absolute;
+    font-family: "Inter", "Liberation Sans", sans-serif;
+    font-weight: 900;
+    font-size: 46px;
+    letter-spacing: 0.1em;
+    color: #faf9f5;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+    opacity: 0;
+    transform-origin: center center;
+  }
+
+  /* Layer 3: Heavy Knurled Brass Jeweler's Loupe */
+  #loupe-group {
+    position: absolute;
+    left: 132px;
+    top: 438px;
+    width: 312px;
+    height: 316px;
+    z-index: 35;
+    transform-origin: center center;
+    will-change: transform, opacity;
+    pointer-events: none;
+  }
+  #loupe-glass {
+    position: absolute;
+    left: 14.5%;
+    top: 12.5%;
+    width: 70%;
+    height: 70%;
+    border-radius: 50%;
+    overflow: hidden;
+    background: radial-gradient(circle at 36% 30%, rgba(255, 255, 255, 0.34) 0%, rgba(220, 240, 252, 0.08) 44%, rgba(30, 50, 75, 0.07) 84%, rgba(166, 131, 62, 0.22) 100%);
+    box-shadow: inset 0 6px 14px rgba(255, 255, 255, 0.48), inset 0 -8px 16px rgba(20, 26, 36, 0.28);
+  }
+  #loupe-glass::after {
+    content: "";
+    position: absolute;
+    left: 14%;
+    top: 9%;
+    width: 46%;
+    height: 22%;
+    border-radius: 50%;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.52) 0%, rgba(255, 255, 255, 0) 100%);
+    transform: rotate(-22deg);
+  }
+  #loupe-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 18px 22px rgba(16, 22, 32, 0.36));
+  }
+
+  /* Layer 4: Live Fibrous Red Chinagraph Wax SVG Overlay */
+  #wax-svg {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    z-index: 40;
+    pointer-events: none;
+    overflow: visible;
+  }
+
+  /* Swiss Editorial Whisper-Synced Kinetic Caption Zone (Lower Lightbox Glass, never covering Jung!) */
+  #caption-dock {
+    position: absolute;
+    left: 82px;
+    right: 82px;
+    top: 1388px;
+    min-height: 240px;
+    z-index: 38;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    pointer-events: none;
+  }
+
+  #caption-meta {
+    font-family: "IBM Plex Mono", "JetBrains Mono", "Liberation Mono", monospace;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #3f5567;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    opacity: 0.92;
+  }
+
+  #caption-line {
+    font-family: "Inter", "Liberation Sans", sans-serif;
+    font-size: 54px;
+    font-weight: 900;
+    line-height: 1.18;
+    letter-spacing: 0.02em;
+    color: #162230;
+    text-transform: uppercase;
+    max-width: 900px;
+  }
+
+  #caption-line .w {
+    display: inline-block;
+    margin: 0 7px;
+    padding: 2px 4px;
+    color: #243447;
+    opacity: 0.42;
+    transform: translateY(3px);
+  }
+  #caption-line .w.spoken {
+    opacity: 0.94;
+    color: #15212e;
+    transform: translateY(0);
+  }
+  #caption-line .w.active {
+    opacity: 1;
+    color: #c81d11;
+    transform: translateY(-2px) scale(1.06);
+  }
+  #caption-line.dark-mode .w {
+    color: #d6e6f2;
+    opacity: 0.45;
+  }
+  #caption-line.dark-mode .w.spoken {
+    color: #faf9f5;
+    opacity: 0.96;
+  }
+  #caption-line.dark-mode .w.active {
+    color: #ff584d;
+    opacity: 1;
+  }
+
+  /* Compact Swiss Subtitle Strip beneath the permanent hero wax text (48.7s - 60.0s) */
+  #finale-sub-bar {
+    position: absolute;
+    left: 88px;
+    right: 88px;
+    top: 1764px;
+    z-index: 42;
+    text-align: center;
+    pointer-events: none;
+    opacity: 0;
+  }
+  #finale-sub-pill {
+    display: inline-block;
+    padding: 8px 22px;
+    background: rgba(238, 247, 251, 0.92);
+    border-top: 2px solid rgba(200, 29, 17, 0.45);
+    border-bottom: 2px solid rgba(22, 34, 48, 0.22);
+    font-family: "Inter", "Liberation Sans", sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #182635;
+  }
+  #finale-sub-pill .fw {
+    display: inline-block;
+    margin: 0 4px;
+    opacity: 0.45;
+  }
+  #finale-sub-pill .fw.spoken {
+    opacity: 0.92;
+  }
+  #finale-sub-pill .fw.active {
+    opacity: 1;
+    color: #c81d11;
+  }
+
+  /* John Freeman BBC Interviewer Cream Typewriter Slip (35.30s - 40.74s) */
+  #bbc-slip {
+    position: absolute;
+    left: 102px;
+    top: 1388px;
+    width: 876px;
+    padding: 24px 32px 26px 38px;
+    background: linear-gradient(175deg, #faf5e8 0%, #f1e8d4 100%);
+    border: 2px solid rgba(116, 102, 82, 0.55);
+    box-shadow: 0 18px 34px rgba(15, 22, 32, 0.24), inset 0 0 28px rgba(176, 152, 114, 0.16);
+    transform: rotate(-1.6deg);
+    z-index: 43;
+    opacity: 0;
+    pointer-events: none;
+  }
+  #bbc-slip::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 2.5px;
+    background: rgba(200, 29, 17, 0.45);
+  }
+  #bbc-slip-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1.5px solid rgba(28, 36, 46, 0.25);
+    font-family: "IBM Plex Mono", "JetBrains Mono", "Liberation Mono", monospace;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: #a1170e;
+    text-transform: uppercase;
+  }
+  #bbc-slip-text {
+    font-family: "IBM Plex Mono", "JetBrains Mono", "Liberation Mono", monospace;
+    font-size: 30px;
+    line-height: 1.40;
+    font-weight: 700;
+    color: #1a222b;
+    letter-spacing: 0.01em;
+    min-height: 92px;
+  }
+  #bbc-slip-text .kw-believe {
+    color: #b8190f;
+    border: 3px solid #c81d11;
+    border-radius: 999px;
+    padding: 0 10px 2px 10px;
+    display: inline-block;
+  }
+
+  /* Subtle Right Margin Rubber Stamp */
+  #margin-stamp {
+    position: absolute;
+    right: 78px;
+    top: 1352px;
+    padding: 6px 14px;
+    border: 2.5px solid #a8160c;
+    color: #a8160c;
+    background: rgba(238, 247, 251, 0.86);
+    font-family: "IBM Plex Mono", "JetBrains Mono", "Liberation Mono", monospace;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    transform: rotate(-5deg);
+    opacity: 0;
+    z-index: 39;
+  }
+
+  /* Archival Footer Stamp (58.2s - 60.0s) */
+  #footer-stamp {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 62px;
+    text-align: center;
+    font-family: "IBM Plex Mono", "JetBrains Mono", "Liberation Mono", monospace;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #314657;
+    text-transform: uppercase;
+    opacity: 0;
+    z-index: 39;
+  }
+
+  /* Layer 5: Multi-Turn Swiss Archivist Hand Puppets (Foreground) */
+  .hand-puppet {
+    position: absolute;
+    z-index: 55;
+    pointer-events: none;
+    filter: drop-shadow(0 24px 28px rgba(12, 20, 30, 0.34));
+    will-change: transform, opacity;
+  }
+  .hand-puppet img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  /* Pencil hand scaled 720x793 (exact ratio 740:815) so tweed cuff ALWAYS exits right screen edge cleanly; tip at (3px, 788px) */
+  #hand-pencil {
+    width: 720px;
+    height: 793px;
+    transform-origin: 3px 788px;
+    z-index: 60;
+    opacity: 0;
+  }
+  #hand-place {
+    width: 560px;
+    height: 484px;
+    transform-origin: 20% 80%;
+    opacity: 0;
+  }
+  #hand-filter {
+    width: 580px;
+    height: 499px;
+    transform-origin: 25% 75%;
+    opacity: 0;
+  }
+
+  /* Unified Optical Lightbox Backlight Bloom + Subtle Studio Vignette */
+  #optical-bloom {
+    position: absolute;
+    inset: 0;
+    z-index: 72;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse 68% 48% at 50% 48%, rgba(255, 255, 255, 0.10) 0%, rgba(235, 248, 255, 0.03) 56%, rgba(12, 24, 38, 0.08) 100%);
+    mix-blend-mode: soft-light;
+  }
+
+  /* Optical Flash / Leica Shutter Overlay */
+  #flash-overlay {
+    position: absolute;
+    inset: 0;
+    background: #ffffff;
+    z-index: 80;
+    opacity: 0;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="root" data-width="1080" data-height="1920" data-start="0" data-duration="60">
+  <div id="stage">
+    <!-- Layer 1: Ice-White Backlit Lightbox Plate -->
+    <img id="lightbox-plate" src="./assets/nb3_01_lightbox_plate.jpg" alt="" />
+    <div id="darkroom-veil"></div>
+    <div id="darkroom-ticks"></div>
+
+    <!-- Companion 35mm Slides -->
+    <div id="slide-scarab" class="companion-slide" style="width: 396px; height: 406px; left: -66px; top: 210px;">
+      <img src="./assets/nb3_07_slide_scarab.png" alt="" />
+    </div>
+    <div id="slide-mandala" class="companion-slide" style="width: 408px; height: 406px; left: 222px; top: 6px;">
+      <img src="./assets/nb3_08_slide_mandala.png" alt="" />
+    </div>
+    <div id="slide-alps" class="companion-slide" style="width: 410px; height: 408px; left: 826px; top: 152px;">
+      <img src="./assets/nb3_10_slide_alps.png" alt="" />
+    </div>
+    <div id="slide-watchwork" class="companion-slide" style="width: 422px; height: 420px; left: 842px; top: 842px; z-index: 23;">
+      <img src="./assets/nb3_09_slide_watchwork.png" alt="" />
+    </div>
+
+    <!-- Amber 35mm Perforated Celluloid Negative Strip (SVG + CSS Multiply) -->
+    <div id="neg-strip" data-layout-allow-overflow data-layout-allow-occlusion data-layout-allow-safe-zone>
+      <svg viewBox="0 0 224 520" width="224" height="520" xmlns="http://www.w3.org/2000/svg" data-layout-allow-overflow>
+        <defs>
+          <linearGradient id="filmBase" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#8b4523" stop-opacity="0.92" />
+            <stop offset="50%" stop-color="#6b3015" stop-opacity="0.95" />
+            <stop offset="100%" stop-color="#53220d" stop-opacity="0.93" />
+          </linearGradient>
+          <linearGradient id="filmFrame" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#3e1b0b" stop-opacity="0.82" />
+            <stop offset="45%" stop-color="#a85c32" stop-opacity="0.72" />
+            <stop offset="100%" stop-color="#2a1106" stop-opacity="0.88" />
+          </linearGradient>
+          <mask id="sprocketMask">
+            <rect x="0" y="0" width="224" height="520" fill="white" />
+            <!-- Left & Right 35mm Sprocket Perforations -->
+            <g fill="black">
+              <rect x="12" y="18" width="20" height="28" rx="4" />
+              <rect x="12" y="72" width="20" height="28" rx="4" />
+              <rect x="12" y="126" width="20" height="28" rx="4" />
+              <rect x="12" y="180" width="20" height="28" rx="4" />
+              <rect x="12" y="234" width="20" height="28" rx="4" />
+              <rect x="12" y="288" width="20" height="28" rx="4" />
+              <rect x="12" y="342" width="20" height="28" rx="4" />
+              <rect x="12" y="396" width="20" height="28" rx="4" />
+              <rect x="12" y="450" width="20" height="28" rx="4" />
+              <rect x="192" y="18" width="20" height="28" rx="4" />
+              <rect x="192" y="72" width="20" height="28" rx="4" />
+              <rect x="192" y="126" width="20" height="28" rx="4" />
+              <rect x="192" y="180" width="20" height="28" rx="4" />
+              <rect x="192" y="234" width="20" height="28" rx="4" />
+              <rect x="192" y="288" width="20" height="28" rx="4" />
+              <rect x="192" y="342" width="20" height="28" rx="4" />
+              <rect x="192" y="396" width="20" height="28" rx="4" />
+              <rect x="192" y="450" width="20" height="28" rx="4" />
+            </g>
+          </mask>
+        </defs>
+        <g mask="url(#sprocketMask)">
+          <rect x="0" y="0" width="224" height="520" rx="4" fill="url(#filmBase)" />
+          <!-- Exposed negative frame 1 -->
+          <rect x="44" y="16" width="136" height="224" fill="url(#filmFrame)" stroke="#3e1b0b" stroke-width="2" />
+          <path d="M44 165 Q92 128 135 148 T180 132 L180 240 L44 240 Z" fill="#230e05" opacity="0.58" />
+          <!-- Exposed negative frame 2 -->
+          <rect x="44" y="264" width="136" height="236" fill="url(#filmFrame)" stroke="#3e1b0b" stroke-width="2" />
+          <path d="M44 405 Q100 356 142 382 T180 364 L180 500 L44 500 Z" fill="#230e05" opacity="0.62" />
+          <!-- Kodak Edge Codes -->
+          <text x="184" y="112" fill="#f3c68a" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700" transform="rotate(-90 184 112)" opacity="0.82" data-layout-ignore>KODAK 5222 · 19A</text>
+          <text x="184" y="370" fill="#f3c68a" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700" transform="rotate(-90 184 370)" opacity="0.82" data-layout-ignore>SAFETY FILM · 20A</text>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Swiss Psychiatric Archive Index Note -->
+    <div id="archive-note" data-layout-allow-safe-zone>
+      <div class="note-head" data-layout-allow-safe-zone>FALL NR. 59 · KÜSNACHT</div>
+      <div class="note-body" id="archive-note-body" data-layout-allow-safe-zone>PSYCHE ≠ BOUND TO (x, y, z, t)</div>
+      <div class="note-formula" id="archive-note-formula" data-layout-allow-safe-zone>OBS. 01 — NO OBLIGATION</div>
+    </div>
+
+    <!-- Layer 2: Hero Silver-Gray 35mm Slide Mount + Uncut 1959 BBC Carl Jung Video -->
+    <div id="hero-slide-group">
+      <div id="hero-video-window">
+        <video id="jung-vid" src="./assets/clip_raw.mp4" data-start="0" data-duration="60" muted playsinline preload="auto" data-layout-allow-overflow></video>
+        <div id="hero-video-vignette"></div>
+      </div>
+      <img id="hero-mount-img" src="./assets/nb3_02_hero_slide_mount.png" alt="" />
+    </div>
+
+    <!-- Optical Glass Filters (Physical Multiply Blend) -->
+    <div id="filter-cobalt" class="optical-filter" style="left: 588px; top: 132px;">
+      <img src="./assets/nb3_06_cobalt_filter.png" alt="" />
+    </div>
+    <div id="filter-ruby" class="optical-filter" style="left: 504px; top: 192px; z-index: 29;">
+      <img src="./assets/nb3_05_ruby_filter.png" alt="" />
+    </div>
+
+    <!-- White Wax Filter Labels (Beat 04: TIME / SPACE) -->
+    <div id="filter-label-layer">
+      <div id="lbl-time" class="white-wax-tag" style="left: 252px; top: 760px; transform: rotate(-7deg);">TIME</div>
+      <div id="lbl-space" class="white-wax-tag" style="left: 654px; top: 760px; transform: rotate(7deg);">SPACE</div>
+    </div>
+
+    <!-- Layer 3: Heavy Knurled Brass Jeweler's Loupe -->
+    <div id="loupe-group">
+      <div id="loupe-glass"></div>
+      <img id="loupe-img" src="./assets/nb3_03_brass_loupe.png" alt="" />
+    </div>
+
+    <!-- Whisper-Synced Swiss Editorial Captions (0.0s - 43.8s) -->
+    <div id="caption-dock" data-layout-allow-safe-zone>
+      <div id="caption-meta" data-layout-allow-safe-zone>DR. C. G. JUNG · ZÜRICH 1959</div>
+      <div id="caption-line" data-layout-allow-safe-zone></div>
+    </div>
+
+    <!-- John Freeman BBC Interviewer Cream Typewriter Slip (35.30s - 40.74s) -->
+    <div id="bbc-slip" data-layout-allow-safe-zone>
+      <div id="bbc-slip-header" data-layout-allow-safe-zone>
+        <span data-layout-allow-safe-zone>JOHN FREEMAN · BBC FACE TO FACE</span>
+        <span data-layout-allow-safe-zone>REEL 02 · 1959</span>
+      </div>
+      <div id="bbc-slip-text" data-layout-allow-safe-zone></div>
+    </div>
+
+    <!-- Archival Margin Stamp & Closing Caption Strip -->
+    <div id="margin-stamp" data-layout-allow-safe-zone>EMPIRISCHER BEFUND · 1959</div>
+    <div id="finale-sub-bar" data-layout-allow-safe-zone><div id="finale-sub-pill" data-layout-allow-safe-zone></div></div>
+    <div id="footer-stamp" data-layout-allow-safe-zone>BBC FACE TO FACE · KÜSNACHT, ZÜRICH · OCT 1959</div>
+
+    <!-- Layer 4: Live Fibrous Red Chinagraph Wax Grease-Pencil SVG -->
+    <svg id="wax-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <!-- Fibrous dry Chinagraph wax grease-pencil edge roughness -->
+        <filter id="wax-rough" x="-8%" y="-8%" width="116%" height="116%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.14 0.22" numOctaves="3" seed="11" result="noise" />
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.4" xChannelSelector="R" yChannelSelector="G" result="displaced" />
+        </filter>
+        <!-- Subtle paper/glass crayon drag texture -->
+        <filter id="wax-bold" x="-10%" y="-10%" width="120%" height="120%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.19 0.26" numOctaves="3" seed="19" result="n2" />
+          <feDisplacementMap in="SourceGraphic" in2="n2" scale="4.2" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </defs>
+
+      <!-- 4 Iconic Red Wax Corner Crop Brackets matching leg2_02_carl_jung.jpg -->
+      <g id="wax-crops" filter="url(#wax-rough)" fill="none" stroke="#c81d11" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.94">
+        <!-- Top-Right bracket -->
+        <path class="crop-p" d="M 816 574 Q 876 572 940 573" />
+        <path class="crop-p" d="M 926 558 Q 928 620 927 680" />
+        <!-- Bottom-Left bracket -->
+        <path class="crop-p" d="M 142 1252 Q 145 1318 144 1384" />
+        <path class="crop-p" d="M 122 1366 Q 194 1364 268 1362" />
+        <!-- Bottom-Right bracket -->
+        <path class="crop-p" d="M 812 1358 Q 884 1356 952 1354" />
+        <path class="crop-p" d="M 932 1244 Q 934 1312 930 1378" />
+      </g>
+
+      <!-- Beat 03: Curved red wax pointer from Watchwork slide to Jung -->
+      <g id="wax-clock-arrow" filter="url(#wax-rough)" fill="none" stroke="#c81d11" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+        <path id="clock-arrow-path" d="M 852 950 Q 790 882 702 894" />
+        <path id="clock-arrow-head" d="M 728 874 L 698 895 L 732 912" />
+      </g>
+
+      <!-- Beat 05: Confident diagonal red wax X-slash ("and obviously it doesn't") -->
+      <g id="wax-slash" filter="url(#wax-bold)" fill="none" stroke="#c81d11" stroke-width="14" stroke-linecap="round" opacity="0">
+        <path id="slash-1" d="M 282 1412 Q 535 1510 798 1608" />
+        <path id="slash-2" d="M 792 1410 Q 540 1512 284 1612" />
+      </g>
+
+      <!-- Beat 09: Continuous red wax continuation loop connecting the companion slides -->
+      <g id="wax-loop" filter="url(#wax-rough)" fill="none" stroke="#c81d11" stroke-width="7" stroke-linecap="round" opacity="0">
+        <path id="loop-path" d="M 148 395 C 210 215, 445 160, 560 275 C 675 390, 910 340, 938 560 C 962 745, 922 935, 862 1030" />
+      </g>
+
+      <!-- Beat 13: Temporary red wax '"BELIEF"' + wavy underline (43.9s - 46.75s) -->
+      <g id="wax-belief-temp" filter="url(#wax-bold)" fill="none" stroke="#c81d11" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+        <!-- Populated procedurally via JS stroke paths -->
+      </g>
+
+      <!-- Beat 14-17 HERO WAX MASTERPIECE: "I DON'T BELIEVE." (47.08s - 60.0s) -->
+      <g id="wax-hero-line1" filter="url(#wax-bold)" fill="none" stroke="#c81d11" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Populated procedurally via JS vector strokes -->
+      </g>
+
+      <!-- Beat 16-17 HERO WAX MASTERPIECE: "I KNOW." (54.64s - 60.0s) -->
+      <g id="wax-hero-line2" filter="url(#wax-bold)" fill="none" stroke="#c81d11" stroke-width="18.5" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Populated procedurally via JS vector strokes -->
+      </g>
+
+      <!-- Beat 16b HERO HEAVY WAX UNDERLINE (56.98s - 60.0s, clean ice-white gap below I KNOW.) -->
+      <g id="wax-hero-underline" filter="url(#wax-bold)" fill="none" stroke="#c81d11" stroke-width="15" stroke-linecap="round">
+        <path id="hero-underline-path" d="M 352 1726 Q 546 1694 762 1674" />
+      </g>
+    </svg>
+
+    <!-- Layer 5: Multi-Turn Swiss Archivist Hand Puppets -->
+    <div id="hand-place" class="hand-puppet">
+      <img src="./assets/nb3_04a_hand_place_slide.png" alt="" />
+    </div>
+    <div id="hand-filter" class="hand-puppet">
+      <img src="./assets/nb3_04b_hand_slide_filter.png" alt="" />
+    </div>
+    <div id="hand-pencil" class="hand-puppet">
+      <img src="./assets/nb3_04c_hand_wax_pencil.png" alt="" />
+    </div>
+  </div>
+
+  <!-- Unified Optical Lightbox Backlight Bloom -->
+  <div id="optical-bloom"></div>
+
+  <!-- Optical Flash / Leica Shutter -->
+  <div id="flash-overlay"></div>
+</div>
+
+<script src="./assets/gsap.min.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  // =========================================================================
+  // 1. WHISPER MILLISECOND WORD TIMESTAMPS (107 words, 0.000s - 59.560s)
+  // =========================================================================
+  const WORDS = [
+    {"word":"When","start":0.0,"end":0.4},{"word":"the","start":0.4,"end":0.52},{"word":"psyche","start":0.52,"end":0.76},
+    {"word":"is","start":0.76,"end":1.78},{"word":"not","start":1.78,"end":2.16},{"word":"under","start":2.16,"end":3.5},
+    {"word":"that","start":3.5,"end":4.2},{"word":"obligation","start":4.2,"end":4.9},{"word":"to","start":4.9,"end":6.1},
+    {"word":"live","start":6.1,"end":8.48},{"word":"in","start":8.48,"end":8.88},{"word":"time","start":8.88,"end":9.14},
+    {"word":"and","start":9.14,"end":9.34},{"word":"space","start":9.34,"end":9.66},{"word":"alone,","start":9.66,"end":10.2},
+    {"word":"and","start":11.14,"end":11.26},{"word":"obviously","start":11.26,"end":11.58},{"word":"it","start":11.58,"end":11.84},
+    {"word":"doesn't,","start":11.84,"end":12.34},{"word":"then","start":13.3,"end":13.68},{"word":"to","start":13.68,"end":14.76},
+    {"word":"that","start":14.76,"end":15.52},{"word":"extent","start":15.52,"end":16.06},{"word":"the","start":16.06,"end":16.4},
+    {"word":"psyche","start":16.4,"end":16.68},{"word":"is","start":16.68,"end":17.22},{"word":"not","start":17.22,"end":17.54},
+    {"word":"subject","start":17.54,"end":17.78},{"word":"to","start":17.78,"end":18.22},{"word":"those","start":18.22,"end":18.52},
+    {"word":"laws.","start":18.52,"end":18.86},{"word":"And","start":21.08,"end":21.08},{"word":"that","start":21.08,"end":21.58},
+    {"word":"means","start":21.58,"end":21.88},{"word":"a","start":21.88,"end":21.98},{"word":"practical","start":21.98,"end":23.22},
+    {"word":"continuation","start":23.22,"end":27.6},{"word":"of","start":27.6,"end":28.28},{"word":"life,","start":28.28,"end":28.68},
+    {"word":"of","start":29.48,"end":29.56},{"word":"a","start":29.56,"end":29.66},{"word":"sort","start":29.66,"end":29.92},
+    {"word":"of","start":29.92,"end":30.26},{"word":"psychical","start":30.26,"end":30.94},{"word":"existence","start":30.94,"end":31.74},
+    {"word":"beyond","start":31.74,"end":33.66},{"word":"time","start":33.66,"end":34.0},{"word":"and","start":34.0,"end":34.14},
+    {"word":"space.","start":34.14,"end":34.48},
+    // John Freeman off-camera BBC interrogation (indices 49..63)
+    {"word":"Do","start":35.3,"end":35.32},{"word":"you","start":35.32,"end":35.52},{"word":"yourself","start":35.52,"end":36.12},
+    {"word":"believe","start":36.12,"end":37.08},{"word":"that","start":37.08,"end":37.48},{"word":"death","start":37.48,"end":37.82},
+    {"word":"is","start":37.82,"end":38.18},{"word":"probably","start":38.18,"end":38.52},{"word":"the","start":38.52,"end":38.92},
+    {"word":"end,","start":38.92,"end":39.2},{"word":"or","start":39.26,"end":39.44},{"word":"do","start":39.44,"end":39.92},
+    {"word":"you","start":39.92,"end":40.14},{"word":"believe","start":40.14,"end":40.54},{"word":"that...","start":40.54,"end":40.74},
+    // Jung's reply (indices 64..106)
+    {"word":"Well,","start":40.74,"end":40.92},{"word":"I","start":41.22,"end":41.26},{"word":"can't","start":41.26,"end":41.9},
+    {"word":"say,","start":41.9,"end":42.22},{"word":"you","start":43.14,"end":43.18},{"word":"see,","start":43.18,"end":43.54},
+    {"word":"the","start":43.86,"end":43.88},{"word":"word","start":43.88,"end":44.12},{"word":"belief","start":44.12,"end":44.66},
+    {"word":"is","start":44.66,"end":44.92},{"word":"a","start":44.92,"end":45.08},{"word":"difficult","start":45.08,"end":45.8},
+    {"word":"thing","start":45.8,"end":46.26},{"word":"for","start":46.26,"end":46.56},{"word":"me.","start":46.56,"end":46.82},
+    {"word":"I","start":47.08,"end":47.42},{"word":"don't","start":47.42,"end":48.08},{"word":"believe.","start":48.08,"end":48.16},
+    {"word":"I","start":48.7,"end":48.94},{"word":"must","start":48.94,"end":49.14},{"word":"have","start":49.14,"end":49.38},
+    {"word":"a","start":49.38,"end":49.52},{"word":"reason","start":49.52,"end":49.9},{"word":"for","start":49.9,"end":52.06},
+    {"word":"a","start":52.06,"end":52.6},{"word":"certain","start":52.6,"end":52.82},{"word":"hypothesis.","start":52.82,"end":53.6},
+    {"word":"Either","start":54.56,"end":54.64},{"word":"I","start":54.64,"end":54.9},{"word":"know","start":54.9,"end":55.1},
+    {"word":"a","start":55.1,"end":55.28},{"word":"thing,","start":55.28,"end":55.54},{"word":"and","start":56.66,"end":56.84},
+    {"word":"then","start":56.84,"end":56.98},{"word":"I","start":56.98,"end":57.14},{"word":"know","start":57.14,"end":57.3},
+    {"word":"it.","start":57.3,"end":57.54},{"word":"I","start":57.82,"end":57.94},{"word":"don't","start":57.94,"end":58.2},
+    {"word":"need","start":58.2,"end":58.66},{"word":"to","start":58.66,"end":58.84},{"word":"believe","start":58.84,"end":59.14},
+    {"word":"it.","start":59.14,"end":59.56}
+  ];
+
+  // Editorial phrases for the lower glass Swiss caption dock (0.0s - 43.8s)
+  const CAPTION_PHRASES = [
+    { start: 0.00, end: 2.16, meta: "OBS. 01 · KÜSNACHT 1959", idxs: [0,1,2,3,4] },
+    { start: 2.16, end: 4.90, meta: "OBS. 01 · OPTICAL DISSECTION", idxs: [5,6,7] },
+    { start: 4.90, end: 8.88, meta: "CHRONO · GENÈVE", idxs: [8,9,10] },
+    { start: 8.88, end: 11.00, meta: "FILTER SPLIT · RUBY / COBALT", idxs: [11,12,13,14] },
+    { start: 11.00, end: 13.25, meta: "DR. C. G. JUNG", idxs: [15,16,17,18] },
+    { start: 13.25, end: 16.06, meta: "FALL NR. 59 · LIBER NOVUS", idxs: [19,20,21,22] },
+    { start: 16.06, end: 20.60, meta: "35MM ARCHIVE · KODAK 5222", idxs: [23,24,25,26,27,28,29,30] },
+    { start: 20.60, end: 23.22, meta: "10× OPTIK · ZÜRICH", idxs: [31,32,33,34,35] },
+    { start: 23.22, end: 29.30, meta: "ARCHETYPAL CONTINUITY", idxs: [36,37,38] },
+    { start: 29.30, end: 34.90, meta: "SILVER-GELATIN NEGATIVE", idxs: [39,40,41,42,43,44,45,46,47,48], dark: true },
+    // 35.0 - 40.74 handled by BBC Freeman Typewriter Slip!
+    { start: 40.74, end: 43.82, meta: "DR. C. G. JUNG · CLEAR GLASS", idxs: [64,65,66,67,68,69] }
+    // 43.86 - 46.82: hand writes "BELIEF" in wax, subtle caption underneath
+    // 47.08+: iconic red wax "I DON'T BELIEVE." / "I KNOW." takes center stage + compact finale subtitle bar!
+  ];
+
+  // Compact finale subtitle phrases below permanent wax lettering (48.7s - 59.8s)
+  const FINALE_PHRASES = [
+    { start: 43.86, end: 46.85, idxs: [70,71,72,73,74,75,76,77,78] },
+    { start: 48.70, end: 54.10, idxs: [82,83,84,85,86,87,88,89,90] },
+    { start: 54.56, end: 57.65, idxs: [91,92,93,94,95,96,97,98,99,100] },
+    { start: 57.75, end: 59.85, idxs: [101,102,103,104,105,106] }
+  ];
+
+  // =========================================================================
+  // 2. HAND-CRAFTED CHINAGRAPH WAX SINGLE-STROKE GLYPH GENERATOR
+  //    Produces authentic, slightly tilted hand-scrawled vector strokes matching
+  //    leg2_02_carl_jung.jpg, and exposes exact length-parameterized points for
+  //    the Swiss archivist's hand holding the red wax pencil!
+  // =========================================================================
+  const SVG_NS = "http://www.w3.org/2000/svg";
+
+  // Each glyph is defined in a normalized box: x in [0..w], y in [0..100] (top->bottom)
+  const WAX_GLYPHS = {
+    "I": { w: 46, strokes: [
+      [[8, 6], [24, 5], [40, 6]],
+      [[24, 6], [22, 50], [20, 94]],
+      [[6, 95], [22, 94], [38, 93]]
+    ]},
+    "D": { w: 66, strokes: [
+      [[10, 6], [8, 52], [9, 94]],
+      [[8, 8], [38, 6], [56, 26], [58, 52], [48, 82], [28, 93], [8, 94]]
+    ]},
+    "O": { w: 72, strokes: [
+      [[38, 6], [16, 14], [7, 46], [12, 82], [36, 95], [60, 84], [66, 48], [58, 15], [37, 6]]
+    ]},
+    "N": { w: 68, strokes: [
+      [[10, 94], [11, 46], [12, 7]],
+      [[13, 9], [36, 52], [56, 92]],
+      [[56, 92], [57, 48], [58, 7]]
+    ]},
+    "'": { w: 22, strokes: [
+      [[12, 6], [9, 22], [6, 33]]
+    ]},
+    "T": { w: 64, strokes: [
+      [[4, 9], [33, 6], [60, 7]],
+      [[32, 8], [30, 52], [29, 95]]
+    ]},
+    "B": { w: 64, strokes: [
+      [[10, 7], [9, 50], [9, 94]],
+      [[10, 8], [40, 7], [52, 20], [48, 40], [32, 48], [10, 49]],
+      [[12, 49], [44, 50], [56, 66], [52, 86], [32, 94], [9, 94]]
+    ]},
+    "E": { w: 58, strokes: [
+      [[12, 7], [10, 52], [11, 94]],
+      [[11, 8], [34, 6], [52, 7]],
+      [[11, 49], [32, 48], [46, 48]],
+      [[10, 94], [34, 93], [54, 92]]
+    ]},
+    "L": { w: 54, strokes: [
+      [[12, 7], [10, 52], [10, 94]],
+      [[10, 94], [32, 93], [50, 92]]
+    ]},
+    "V": { w: 64, strokes: [
+      [[6, 8], [20, 54], [31, 94]],
+      [[31, 94], [46, 50], [58, 7]]
+    ]},
+    "K": { w: 68, strokes: [
+      [[11, 6], [10, 52], [9, 95]],
+      [[57, 7], [34, 34], [12, 54]],
+      [[22, 46], [42, 70], [60, 94]]
+    ]},
+    "W": { w: 94, strokes: [
+      [[6, 8], [16, 56], [24, 94]],
+      [[24, 94], [38, 52], [48, 22]],
+      [[48, 22], [58, 58], [67, 94]],
+      [[67, 94], [79, 50], [88, 8]]
+    ]},
+    "F": { w: 56, strokes: [
+      [[12, 7], [10, 52], [10, 94]],
+      [[11, 8], [34, 6], [52, 7]],
+      [[11, 49], [32, 48], [45, 48]]
+    ]},
+    "\"": { w: 34, strokes: [
+      [[9, 6], [7, 25]],
+      [[23, 6], [21, 25]]
+    ]},
+    ".": { w: 22, strokes: [
+      [[9, 86], [13, 86], [13, 92], [9, 92], [9, 86]]
+    ]},
+    " ": { w: 32, strokes: [] }
+  };
+
+  function pointsToSmoothPath(pts) {
+    if (pts.length === 2) {
+      return `M ${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)} L ${pts[1][0].toFixed(1)} ${pts[1][1].toFixed(1)}`;
+    }
+    let d = `M ${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+    for (let i = 1; i < pts.length - 1; i++) {
+      const mx = (pts[i][0] + pts[i + 1][0]) * 0.5;
+      const my = (pts[i][1] + pts[i + 1][1]) * 0.5;
+      d += ` Q ${pts[i][0].toFixed(1)} ${pts[i][1].toFixed(1)} ${mx.toFixed(1)} ${my.toFixed(1)}`;
+    }
+    const last = pts[pts.length - 1];
+    d += ` L ${last[0].toFixed(1)} ${last[1].toFixed(1)}`;
+    return d;
+  }
+
+  // Build SVG strokes for a string, positioned and tilted in global 1080x1920 SVG coords!
+  function buildWaxWord(groupEl, text, opts) {
+    const { cx, cy, scaleX, scaleY, tiltDeg, letterGap } = opts;
+    const rad = (tiltDeg * Math.PI) / 180;
+    const cos = Math.cos(rad);
+    const sin = Math.sin(rad);
+
+    // Measure total raw width
+    let totalW = 0;
+    for (let i = 0; i < text.length; i++) {
+      const g = WAX_GLYPHS[text[i]] || WAX_GLYPHS[" "];
+      totalW += g.w * scaleX + (i < text.length - 1 ? letterGap : 0);
+    }
+
+    const strokes = [];
+    let cursorX = -totalW * 0.5;
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      const g = WAX_GLYPHS[ch] || WAX_GLYPHS[" "];
+      // Slight authentic human baseline & scale variation
+      const jitterY = Math.sin(i * 2.3 + 0.7) * 2.4;
+      for (const rawStroke of g.strokes) {
+        const mapped = rawStroke.map(([px, py]) => {
+          const lx = cursorX + px * scaleX;
+          const ly = (py - 50) * scaleY + jitterY;
+          return [cx + lx * cos - ly * sin, cy + lx * sin + ly * cos];
+        });
+        const pathEl = document.createElementNS(SVG_NS, "path");
+        pathEl.setAttribute("d", pointsToSmoothPath(mapped));
+        groupEl.appendChild(pathEl);
+        const len = pathEl.getTotalLength();
+        pathEl.style.strokeDasharray = `${len.toFixed(2)}`;
+        pathEl.style.strokeDashoffset = `${len.toFixed(2)}`;
+        pathEl.style.visibility = "hidden";
+        strokes.push({ el: pathEl, len });
+      }
+      cursorX += g.w * scaleX + letterGap;
+    }
+
+    const totalLen = strokes.reduce((acc, s) => acc + s.len, 0);
+    return { strokes, totalLen };
+  }
+
+  // Build all wax word groups in exact 1080x1920 SVG coordinates
+  const waxBeliefTemp = buildWaxWord(document.getElementById("wax-belief-temp"), "\"BELIEF\"", {
+    cx: 540, cy: 1518, scaleX: 0.96, scaleY: 0.96, tiltDeg: -3.2, letterGap: 14
+  });
+  // Add wavy underline to temporary "BELIEF"
+  (function () {
+    const p = document.createElementNS(SVG_NS, "path");
+    p.setAttribute("d", "M 290 1598 Q 345 1582 400 1594 T 510 1588 T 620 1582 T 730 1576 T 792 1572");
+    p.setAttribute("stroke-width", "10");
+    document.getElementById("wax-belief-temp").appendChild(p);
+    const len = p.getTotalLength();
+    p.style.strokeDasharray = `${len.toFixed(2)}`;
+    p.style.strokeDashoffset = `${len.toFixed(2)}`;
+    p.style.visibility = "hidden";
+    waxBeliefTemp.strokes.push({ el: p, len });
+    waxBeliefTemp.totalLen += len;
+  })();
+
+  // HERO LINE 1: "I DON'T BELIEVE." (matches leg2_02_carl_jung.jpg proportions & -5.2deg slant!)
+  const waxHeroLine1 = buildWaxWord(document.getElementById("wax-hero-line1"), "I DON'T BELIEVE.", {
+    cx: 536, cy: 1478, scaleX: 0.88, scaleY: 0.92, tiltDeg: -5.4, letterGap: 8
+  });
+
+  // HERO LINE 2: "I KNOW." (giant bold below line 1!)
+  const waxHeroLine2 = buildWaxWord(document.getElementById("wax-hero-line2"), "I KNOW.", {
+    cx: 540, cy: 1624, scaleX: 1.32, scaleY: 1.24, tiltDeg: -5.4, letterGap: 14
+  });
+
+  // Hero underline stroke
+  const underlineEl = document.getElementById("hero-underline-path");
+  const underlineLen = underlineEl.getTotalLength();
+  underlineEl.style.strokeDasharray = `${underlineLen.toFixed(2)}`;
+  underlineEl.style.strokeDashoffset = `${underlineLen.toFixed(2)}`;
+  underlineEl.style.visibility = "hidden";
+  const waxHeroUnderline = { strokes: [{ el: underlineEl, len: underlineLen }], totalLen: underlineLen };
+
+  // Corner crop brackets stroke list
+  const cropEls = Array.from(document.querySelectorAll("#wax-crops .crop-p"));
+  const cropGroup = {
+    strokes: cropEls.map((el) => {
+      const len = el.getTotalLength();
+      el.style.strokeDasharray = `${len.toFixed(2)}`;
+      el.style.strokeDashoffset = `${len.toFixed(2)}`;
+      el.style.visibility = "hidden";
+      return { el, len };
+    }),
+    totalLen: 0
+  };
+  cropGroup.totalLen = cropGroup.strokes.reduce((a, s) => a + s.len, 0);
+
+  // Beat 05 X-slash stroke list
+  const slashEls = [document.getElementById("slash-1"), document.getElementById("slash-2")];
+  const slashGroup = {
+    strokes: slashEls.map((el) => {
+      const len = el.getTotalLength();
+      el.style.strokeDasharray = `${len.toFixed(2)}`;
+      el.style.strokeDashoffset = `${len.toFixed(2)}`;
+      el.style.visibility = "hidden";
+      return { el, len };
+    }),
+    totalLen: 0
+  };
+  slashGroup.totalLen = slashGroup.strokes.reduce((a, s) => a + s.len, 0);
+
+  // Beat 03 clock arrow & Beat 09 continuation loop
+  const clockArrowPath = document.getElementById("clock-arrow-path");
+  const clockArrowLen = clockArrowPath.getTotalLength();
+  clockArrowPath.style.strokeDasharray = `${clockArrowLen.toFixed(2)}`;
+  clockArrowPath.style.strokeDashoffset = `${clockArrowLen.toFixed(2)}`;
+  clockArrowPath.style.visibility = "hidden";
+
+  const loopPath = document.getElementById("loop-path");
+  const loopLen = loopPath.getTotalLength();
+  loopPath.style.strokeDasharray = `${loopLen.toFixed(2)}`;
+  loopPath.style.strokeDashoffset = `${loopLen.toFixed(2)}`;
+  loopPath.style.visibility = "hidden";
+
+  // Helper: Draw a strokeGroup to progress p in [0, 1] with ZERO stray round-cap dots on unstarted strokes!
+  function setStrokeGroupProgress(group, progress) {
+    const p = Math.max(0, Math.min(1, progress));
+    let rem = p * group.totalLen;
+    let tip = null;
+    for (let i = 0; i < group.strokes.length; i++) {
+      const s = group.strokes[i];
+      if (rem >= s.len) {
+        s.el.style.visibility = "visible";
+        s.el.style.strokeDashoffset = "0";
+        rem -= s.len;
+        if (i === group.strokes.length - 1) {
+          tip = s.el.getPointAtLength(s.len);
+        }
+      } else if (rem > 0.5) {
+        s.el.style.visibility = "visible";
+        s.el.style.strokeDashoffset = `${(s.len - rem).toFixed(2)}`;
+        tip = s.el.getPointAtLength(rem);
+        rem = 0;
+      } else {
+        s.el.style.visibility = "hidden";
+        s.el.style.strokeDashoffset = `${s.len.toFixed(2)}`;
+      }
+    }
+    if (!tip && group.strokes.length > 0) {
+      tip = group.strokes[0].el.getPointAtLength(0);
+    }
+    return tip;
+  }
+
+  // =========================================================================
+  // 3. DOM REFERENCES & DETERMINISTIC FRAME-SYNC RENDERER
+  // =========================================================================
+  const elLightbox = document.getElementById("lightbox-plate");
+  const elDarkVeil = document.getElementById("darkroom-veil");
+  const elDarkTicks = document.getElementById("darkroom-ticks");
+  const elJungVid = document.getElementById("jung-vid");
+  const elCaptionDock = document.getElementById("caption-dock");
+  const elCaptionMeta = document.getElementById("caption-meta");
+  const elCaptionLine = document.getElementById("caption-line");
+  const elBbcSlip = document.getElementById("bbc-slip");
+  const elBbcText = document.getElementById("bbc-slip-text");
+  const elFinaleBar = document.getElementById("finale-sub-bar");
+  const elFinalePill = document.getElementById("finale-sub-pill");
+  const elWaxBeliefTemp = document.getElementById("wax-belief-temp");
+  const elWaxSlash = document.getElementById("wax-slash");
+  const elWaxClockArrow = document.getElementById("wax-clock-arrow");
+  const elWaxLoop = document.getElementById("wax-loop");
+  const elHandPencil = document.getElementById("hand-pencil");
+  const elArchiveNote = document.getElementById("archive-note");
+  const elArchiveBody = document.getElementById("archive-note-body");
+  const elArchiveFormula = document.getElementById("archive-note-formula");
+
+  // Smooth step helper
+  function clamp01(v) { return v < 0 ? 0 : (v > 1 ? 1 : v); }
+  function smoothstep(a, b, x) {
+    const t = clamp01((x - a) / (b - a));
+    return t * t * (3 - 2 * t);
+  }
+
+  // Position the Swiss Archivist wax-pencil hand with its crimson tip locked on (tx, ty)
+  // Exact measured tip in cleaned 720x793 nb3_04c is (3, 788) so the tweed cuff ALWAYS exits right screen edge cleanly!
+  function placePencilHand(tx, ty, opacity, t, extraRot) {
+    if (opacity <= 0.01) {
+      elHandPencil.style.opacity = "0";
+      return;
+    }
+    // 10 fps stepped stop-motion tactile hand cadence!
+    const step = Math.floor(t * 10);
+    const rot = (extraRot || 0) + Math.sin(step * 1.9) * 2.2;
+    const jx = Math.cos(step * 2.7) * 1.8;
+    const jy = Math.sin(step * 2.1) * 1.6;
+    elHandPencil.style.opacity = opacity.toFixed(3);
+    elHandPencil.style.transform = `translate3d(${(tx - 3 + jx).toFixed(1)}px, ${(ty - 788 + jy).toFixed(1)}px, 0) rotate(${rot.toFixed(2)}deg)`;
+  }
+
+  let lastCaptionKey = "";
+  let lastFinaleKey = "";
+  let lastBbcCount = -1;
+
+  function renderAtTime(t) {
+    // --- A. Darkroom Polarity Inversion (Beat 10: 30.26s - 34.14s) ---
+    const darkIn = smoothstep(30.20, 30.36, t);
+    const darkOut = 1 - smoothstep(34.08, 34.22, t);
+    const darkAmt = darkIn * darkOut;
+    elDarkVeil.style.opacity = (darkAmt * 0.94).toFixed(3);
+    elDarkTicks.style.opacity = (darkAmt * 0.85).toFixed(3);
+    if (darkAmt > 0.02) {
+      elLightbox.style.filter = `invert(${(darkAmt * 0.92).toFixed(2)}) brightness(${(1 - darkAmt * 0.18).toFixed(2)})`;
+      elJungVid.style.filter = `grayscale(1) invert(${(darkAmt * 0.86).toFixed(2)}) contrast(${(1.13 + darkAmt * 0.22).toFixed(2)}) brightness(${(1.02 + darkAmt * 0.08).toFixed(2)})`;
+    } else {
+      elLightbox.style.filter = "none";
+      // Subtle high-contrast punch on "not" (1.78s) and "believe." (48.08s)
+      const punch1 = (t >= 1.76 && t <= 1.92) ? 0.35 : 0;
+      const punch2 = (t >= 48.06 && t <= 48.20) ? 0.28 : 0;
+      elJungVid.style.filter = `grayscale(1) contrast(${(1.13 + punch1 + punch2).toFixed(2)}) brightness(${(1.02 + (punch1 + punch2) * 0.15).toFixed(2)})`;
+    }
+
+    // --- B. Live Wax SVG Strokes + Tip-Locked Archivist Hand Tracking ---
+    let handActive = false;
+    let handTip = null;
+    let handAlpha = 0;
+    let handExtraRot = 0;
+
+    // 1) Corner crop brackets (0.14s - 0.95s): hand tracks ONLY top-right & bottom-right brackets so sleeve never floats over Jung's face!
+    const cropP = clamp01((t - 0.14) / 0.80);
+    const cropTip = setStrokeGroupProgress(cropGroup, cropP);
+    if (t >= 0.14 && t <= 0.44) {
+      // Top-right crop strokes (x >= 816)
+      const exitP = smoothstep(0.36, 0.44, t);
+      handActive = true;
+      handTip = { x: Math.max(810, cropTip.x) + exitP * 260, y: cropTip.y - exitP * 80 };
+      handAlpha = smoothstep(0.14, 0.20, t) * (1 - exitP);
+      handExtraRot = -4;
+    } else if (t >= 0.72 && t <= 1.18) {
+      // Bottom-right crop strokes (x >= 812)
+      const enterP = smoothstep(0.72, 0.78, t);
+      const exitP = smoothstep(0.95, 1.18, t);
+      handActive = true;
+      handTip = { x: Math.max(808, cropTip.x) + exitP * 280, y: cropTip.y + exitP * 90 };
+      handAlpha = enterP * (1 - exitP);
+      handExtraRot = -6;
+    }
+
+    // 2) Beat 03 clock pointer arrow (5.60s - 8.75s)
+    const arrowVis = smoothstep(5.55, 5.75, t) * (1 - smoothstep(8.55, 8.82, t));
+    elWaxClockArrow.style.opacity = arrowVis.toFixed(3);
+    const arrowP = clamp01((t - 5.60) / 0.55);
+    clockArrowPath.style.visibility = arrowP > 0.01 ? "visible" : "hidden";
+    clockArrowPath.style.strokeDashoffset = `${(clockArrowLen * (1 - arrowP)).toFixed(2)}`;
+
+    // 3) Beat 05 diagonal red wax X-slash (11.75s - 13.15s)
+    const slashVis = smoothstep(11.72, 11.80, t) * (1 - smoothstep(12.95, 13.22, t));
+    elWaxSlash.style.opacity = slashVis.toFixed(3);
+    const slashP = clamp01((t - 11.75) / 0.58);
+    const slashTip = setStrokeGroupProgress(slashGroup, slashP);
+    if (t >= 11.68 && t <= 12.68) {
+      const enterP = smoothstep(11.68, 11.78, t);
+      const exitP = smoothstep(12.34, 12.68, t);
+      handActive = true;
+      handTip = { x: Math.max(380, slashTip.x) + exitP * 280, y: slashTip.y + exitP * 90 };
+      handAlpha = enterP * (1 - exitP);
+      handExtraRot = -8;
+    }
+
+    // 4) Beat 09 continuation infinity loop (23.4s - 29.8s)
+    const loopVis = smoothstep(23.3, 23.6, t) * (1 - smoothstep(29.4, 29.9, t));
+    elWaxLoop.style.opacity = (loopVis * 0.88).toFixed(3);
+    const loopP = clamp01((t - 23.4) / 3.8);
+    loopPath.style.visibility = loopP > 0.01 ? "visible" : "hidden";
+    loopPath.style.strokeDashoffset = `${(loopLen * (1 - loopP)).toFixed(2)}`;
+
+    // 5) Beat 13 temporary '"BELIEF"' wax write (43.92s - 46.78s)
+    const beliefVis = smoothstep(43.90, 44.00, t) * (1 - smoothstep(46.50, 46.82, t));
+    elWaxBeliefTemp.style.opacity = beliefVis.toFixed(3);
+    const beliefP = clamp01((t - 43.92) / 1.25);
+    const beliefTip = setStrokeGroupProgress(waxBeliefTemp, beliefP);
+    if (t >= 43.82 && t <= 45.55) {
+      const enterP = smoothstep(43.82, 43.94, t);
+      const exitP = smoothstep(45.18, 45.55, t);
+      handActive = true;
+      handTip = { x: Math.max(380, beliefTip.x) + exitP * 260, y: beliefTip.y + exitP * 90 };
+      handAlpha = enterP * (1 - exitP);
+      handExtraRot = -3;
+    }
+
+    // 6) Beat 14-17 HERO WAX LINE 1: "I DON'T BELIEVE." (47.08s - 48.24s -> stays permanent!)
+    const hero1P = clamp01((t - 47.06) / 1.18);
+    const hero1Tip = setStrokeGroupProgress(waxHeroLine1, hero1P);
+    if (t >= 46.92 && t <= 48.62) {
+      const enterP = smoothstep(46.92, 47.06, t);
+      const exitP = smoothstep(48.25, 48.62, t);
+      handActive = true;
+      // Follow exact stroke tip (with gentle sweep entry from right on initial "I")
+      const leadX = Math.max(370, hero1Tip.x);
+      handTip = { x: leadX + exitP * 280, y: hero1Tip.y + exitP * 110 };
+      handAlpha = enterP * (1 - exitP);
+      handExtraRot = -5;
+    }
+
+    // 7) Beat 16-17 HERO WAX LINE 2: "I KNOW." (54.62s - 55.68s -> stays permanent!)
+    const hero2P = clamp01((t - 54.62) / 1.06);
+    const hero2Tip = setStrokeGroupProgress(waxHeroLine2, hero2P);
+    if (t >= 54.48 && t <= 56.10) {
+      const enterP = smoothstep(54.48, 54.62, t);
+      const exitP = smoothstep(55.70, 56.10, t);
+      handActive = true;
+      handTip = { x: Math.max(370, hero2Tip.x) + exitP * 240, y: hero2Tip.y + exitP * 100 };
+      handAlpha = enterP * (1 - exitP);
+      handExtraRot = -4;
+    }
+
+    // 8) Beat 16b HERO BOLD WAX UNDERLINE (56.96s - 57.58s -> stays permanent!)
+    const ulP = clamp01((t - 56.96) / 0.62);
+    const ulTip = setStrokeGroupProgress(waxHeroUnderline, ulP);
+    if (t >= 56.82 && t <= 57.95) {
+      const enterP = smoothstep(56.82, 56.96, t);
+      const exitP = smoothstep(57.58, 57.95, t);
+      handActive = true;
+      handTip = { x: Math.max(365, ulTip.x) + exitP * 320, y: ulTip.y + exitP * 120 };
+      handAlpha = enterP * (1 - exitP);
+      handExtraRot = -6;
+    }
+
+    if (handActive && handTip) {
+      placePencilHand(handTip.x, handTip.y, handAlpha, t, handExtraRot);
+    } else {
+      elHandPencil.style.opacity = "0";
+    }
+
+    // --- C. Archive Index Note Text Update ---
+    if (t >= 13.3 && t <= 16.5) {
+      elArchiveBody.textContent = "PSYCHE ≠ (x, y, z, t)";
+      elArchiveFormula.textContent = "LIBER NOVUS · FOLIO 59";
+    } else {
+      elArchiveBody.textContent = "PSYCHE · NO OBLIGATION";
+      elArchiveFormula.textContent = "OBS. 01 — ZÜRICH 1959";
+    }
+
+    // --- D. Whisper-Synced Swiss Editorial Captions (0.0s - 43.82s) ---
+    let activePhrase = null;
+    for (let i = 0; i < CAPTION_PHRASES.length; i++) {
+      const ph = CAPTION_PHRASES[i];
+      if (t >= ph.start && t < ph.end) {
+        activePhrase = ph;
+        break;
+      }
+    }
+    if (activePhrase) {
+      elCaptionDock.style.opacity = "1";
+      elCaptionMeta.textContent = activePhrase.meta;
+      const isDark = darkAmt > 0.35;
+      elCaptionMeta.style.color = isDark ? "#a8cde4" : "#3f5567";
+      elCaptionLine.className = isDark ? "dark-mode" : "";
+      let activeIdx = -1;
+      for (const wi of activePhrase.idxs) {
+        if (t >= WORDS[wi].start) activeIdx = wi;
+      }
+      const key = `${activePhrase.start}:${activeIdx}:${isDark ? 1 : 0}`;
+      if (key !== lastCaptionKey) {
+        lastCaptionKey = key;
+        elCaptionLine.innerHTML = activePhrase.idxs.map((wi) => {
+          const w = WORDS[wi];
+          const cls = wi === activeIdx ? "w active" : (t >= w.start ? "w spoken" : "w");
+          return `<span class="${cls}">${w.word}</span>`;
+        }).join(" ");
+      }
+    } else {
+      elCaptionDock.style.opacity = "0";
+      lastCaptionKey = "";
+    }
+
+    // --- E. John Freeman BBC Typewriter Interrogation Slip (35.20s - 40.82s) ---
+    const bbcVis = smoothstep(35.15, 35.34, t) * (1 - smoothstep(40.66, 40.86, t));
+    elBbcSlip.style.opacity = bbcVis.toFixed(3);
+    if (bbcVis > 0.01) {
+      // Words 49..63 belong to John Freeman
+      let shown = 0;
+      for (let wi = 49; wi <= 63; wi++) {
+        if (t >= WORDS[wi].start - 0.04) shown++;
+      }
+      if (shown !== lastBbcCount) {
+        lastBbcCount = shown;
+        const parts = [];
+        for (let i = 0; i < shown; i++) {
+          const w = WORDS[49 + i].word;
+          if ((49 + i === 52 || 49 + i === 62) && t >= 36.12) {
+            parts.push(`<span class="kw-believe">${w}</span>`);
+          } else {
+            parts.push(w);
+          }
+        }
+        elBbcText.innerHTML = `&ldquo;${parts.join(" ")}&rdquo;`;
+      }
+    }
+
+    // --- F. Compact Finale Subtitle Bar (below permanent wax text) ---
+    let finPhrase = null;
+    for (let i = 0; i < FINALE_PHRASES.length; i++) {
+      const fp = FINALE_PHRASES[i];
+      if (t >= fp.start && t < fp.end) {
+        finPhrase = fp;
+        break;
+      }
+    }
+    if (finPhrase) {
+      elFinaleBar.style.opacity = "1";
+      let aIdx = -1;
+      for (const wi of finPhrase.idxs) {
+        if (t >= WORDS[wi].start) aIdx = wi;
+      }
+      const fKey = `${finPhrase.start}:${aIdx}`;
+      if (fKey !== lastFinaleKey) {
+        lastFinaleKey = fKey;
+        elFinalePill.innerHTML = finPhrase.idxs.map((wi) => {
+          const w = WORDS[wi];
+          const cls = wi === aIdx ? "fw active" : (t >= w.start ? "fw spoken" : "fw");
+          return `<span class="${cls}">${w.word}</span>`;
+        }).join(" ");
+      }
+    } else {
+      elFinaleBar.style.opacity = "0";
+      lastFinaleKey = "";
+    }
+  }
+
+  // =========================================================================
+  // 4. MASTER 60.00s GSAP 3 CHOREOGRAPHY TIMELINE
+  // =========================================================================
+  const tl = gsap.timeline({ paused: true });
+
+  // Deterministic time-driver tween so every seek/snapshot/frame runs renderAtTime(t)
+  const clockState = { t: 0 };
+  tl.to(clockState, {
+    t: 60,
+    duration: 60,
+    ease: "none",
+    onUpdate: () => renderAtTime(clockState.t)
+  }, 0);
+
+  // Initial off-stage states at t = 0.00 (Frame 0 crystal sharp for social thumbnail!)
+  tl.set("#stage", { scale: 1.18, rotation: -1.8, x: 0, y: 0 }, 0);
+  tl.set("#hero-slide-group", { scale: 1.24, y: -56, rotation: 2.5, opacity: 1 }, 0);
+  tl.set("#slide-scarab", { x: -460, y: -140, rotation: -48, opacity: 0 }, 0);
+  tl.set("#slide-mandala", { x: 0, y: -460, rotation: -12, opacity: 0 }, 0);
+  tl.set("#slide-alps", { x: 420, y: -220, rotation: 42, opacity: 0 }, 0);
+  tl.set("#slide-watchwork", { x: 460, y: 120, rotation: 34, opacity: 0 }, 0);
+  tl.set("#neg-strip", { x: -280, y: 40, rotation: 16, opacity: 0 }, 0);
+  tl.set("#filter-ruby", { x: 520, y: -460, rotation: -35, scale: 0.9, opacity: 0 }, 0);
+  tl.set("#filter-cobalt", { x: 520, y: -460, rotation: 38, scale: 0.9, opacity: 0 }, 0);
+  tl.set("#loupe-group", { x: -460, y: -240, rotation: -35, scale: 1.05, opacity: 0 }, 0);
+  tl.set("#hand-place", { x: 640, y: 260, rotation: -14, opacity: 0.95 }, 0);
+  tl.set("#hand-filter", { x: 1120, y: 600, rotation: 0, opacity: 0 }, 0);
+  tl.set("#archive-note", { x: 420, y: 0, rotation: 2.5, opacity: 0 }, 0);
+  tl.set("#margin-stamp", { scale: 1.8, opacity: 0 }, 0);
+  tl.set("#footer-stamp", { opacity: 0 }, 0);
+  tl.set("#flash-overlay", { opacity: 0 }, 0);
+
+  // --- BEAT 01 (0.00s - 2.16s): THUMB-STOP COLD SLAM ---
+  tl.to("#flash-overlay", { opacity: 0.45, duration: 0.04, ease: "power2.out" }, 0.06);
+  tl.to("#flash-overlay", { opacity: 0, duration: 0.14, ease: "power2.out" }, 0.10);
+  tl.to("#stage", { scale: 1.0, rotation: 0, duration: 0.34, ease: "power3.out" }, 0.00);
+  tl.to("#hero-slide-group", { scale: 1.0, y: 0, rotation: 0, duration: 0.28, ease: "back.out(1.4)" }, 0.00);
+  // Archivist hand releases hero slide and exits top-right
+  tl.to("#hand-place", { x: 960, y: 60, rotation: -4, opacity: 0, duration: 0.38, ease: "power2.in" }, 0.02);
+
+  // Subtle ambient slides peek in top corners lightly at 1.2s so Frame 1-2s has Swiss depth
+  tl.to("#slide-scarab", { x: -160, y: -30, rotation: -32, opacity: 0.85, duration: 0.55, ease: "back.out(1.2)" }, 1.25);
+
+  // --- BEAT 02 (2.16s - 4.90s): BRASS LOUPE ENTERS OVER JUNG'S SPECTACLE LENS ---
+  tl.to("#loupe-group", { x: 185, y: 292, rotation: 10, scale: 1.08, opacity: 1, duration: 0.72, ease: "power3.out" }, 2.16);
+  tl.fromTo("#hand-filter",
+    { x: 920, y: 420, rotation: -12, opacity: 0 },
+    { x: 520, y: 580, rotation: -4, opacity: 0.96, duration: 0.45, ease: "power2.out" }, 2.16);
+  tl.to("#hand-filter", { x: 1120, y: 620, opacity: 0, duration: 0.48, ease: "power2.in" }, 3.05);
+  tl.to("#stage", { scale: 1.05, x: 24, y: 20, duration: 1.8, ease: "sine.inOut" }, 2.25);
+
+  // --- BEAT 03 (4.90s - 8.88s): HOROLOGY & SPACE — WATCHWORK & SCARAB SLIDES ---
+  tl.to("#stage", { scale: 0.96, x: -12, y: 0, rotation: 0.8, duration: 0.65, ease: "power2.out" }, 4.90);
+  tl.to("#hero-slide-group", { x: -36, rotation: -1.2, duration: 0.60, ease: "power2.out" }, 4.90);
+  tl.to("#loupe-group", { x: 0, y: 0, rotation: -8, scale: 0.96, duration: 0.65, ease: "power2.out" }, 4.95);
+  // Watchwork slide slams onto right overlapping hero mount!
+  tl.to("#slide-watchwork", { x: 0, y: 0, rotation: 16, opacity: 1, duration: 0.42, ease: "back.out(1.6)" }, 4.95);
+  // Scarab settles cleanly upper-left
+  tl.to("#slide-scarab", { x: 0, y: 0, rotation: -26, opacity: 1, duration: 0.50, ease: "back.out(1.4)" }, 5.15);
+  // Slow tension hover during Jung's weighty pause ("to live ... in")
+  tl.to("#stage", { scale: 1.00, rotation: -0.6, duration: 3.1, ease: "sine.inOut" }, 5.65);
+
+  // --- BEAT 04 (8.88s - 11.14s): OPTICAL SPLIT — "TIME AND SPACE ALONE" ---
+  tl.to("#hero-slide-group", { x: 0, rotation: 0, duration: 0.30, ease: "power2.out" }, 8.80);
+  // Ruby filter slams across LEFT half of Jung's face on "time" (8.88s)
+  tl.to("#filter-ruby", { x: -310, y: 580, rotation: -10, scale: 1.38, opacity: 1, duration: 0.24, ease: "back.out(1.4)" }, 8.88);
+  tl.to("#lbl-time", { opacity: 0.96, scale: 1.05, duration: 0.16 }, 8.94);
+  tl.to("#stage", { scale: 1.04, duration: 0.22, ease: "power2.out" }, 8.88);
+  // Cobalt filter slams across RIGHT half of Jung's face on "space" (9.34s)
+  tl.to("#filter-cobalt", { x: -30, y: 640, rotation: 10, scale: 1.38, opacity: 1, duration: 0.24, ease: "back.out(1.4)" }, 9.34);
+  tl.to("#lbl-space", { opacity: 0.96, scale: 1.05, duration: 0.16 }, 9.40);
+  tl.to("#stage", { scale: 1.08, duration: 0.22, ease: "power2.out" }, 9.34);
+
+  // --- BEAT 05 (11.14s - 13.30s): DEADPAN DISMISSAL — "AND OBVIOUSLY IT DOESN'T" ---
+  tl.to(["#lbl-time", "#lbl-space"], { opacity: 0, duration: 0.14 }, 11.18);
+  tl.to("#filter-ruby", { x: 0, y: 0, rotation: -18, scale: 1.0, duration: 0.32, ease: "power3.out" }, 11.22);
+  tl.to("#filter-cobalt", { x: 0, y: 0, rotation: 24, scale: 1.0, duration: 0.32, ease: "power3.out" }, 11.24);
+  tl.to("#stage", { scale: 1.12, y: -18, rotation: 0, duration: 0.38, ease: "power2.out" }, 11.26);
+
+  // --- BEAT 06 (13.30s - 16.40s): RED BOOK MANDALA & CASE CARD ---
+  tl.to("#stage", { scale: 0.98, y: 12, rotation: -0.9, duration: 0.70, ease: "power2.out" }, 13.30);
+  tl.to("#slide-mandala", { x: 0, y: 0, rotation: -30, opacity: 1, duration: 0.45, ease: "back.out(1.4)" }, 13.35);
+  tl.to("#archive-note", { x: 0, y: 0, rotation: 1.8, opacity: 0.96, duration: 0.42, ease: "power2.out" }, 13.65);
+  tl.to("#hero-slide-group", { rotation: -2.2, duration: 0.8, ease: "sine.inOut" }, 13.60);
+
+  // --- BEAT 07 (16.40s - 18.86s): BREAKING THE LAWS — 35MM AMBER NEGATIVE STRIP ---
+  tl.to("#archive-note", { x: 420, opacity: 0, duration: 0.32, ease: "power2.in" }, 16.25);
+  tl.to("#hero-slide-group", { rotation: 0, duration: 0.30, ease: "power2.out" }, 16.80);
+  // Amber 35mm perforated celluloid strip sweeps vertically down left side on "not subject" (17.22s)!
+  tl.fromTo("#neg-strip",
+    { x: -160, y: -560, rotation: 6, opacity: 0 },
+    { x: 56, y: -60, rotation: 10, opacity: 0.96, duration: 0.42, ease: "power3.out" }, 17.18);
+  tl.to("#stage", { scale: 1.14, x: 24, duration: 0.26, ease: "power2.out" }, 17.22);
+  tl.to("#stage", { scale: 1.03, x: 0, rotation: 0.6, duration: 0.38, ease: "power2.out" }, 18.42);
+  tl.to("#neg-strip", { x: 0, y: 0, rotation: 22, duration: 0.45, ease: "power2.out" }, 18.45);
+
+  // --- BEAT 08 (18.86s - 21.88s): LOUPE LOCKS DEAD-CENTER ON BOTH EYES ---
+  tl.to("#loupe-group", { x: 252, y: 312, scale: 1.38, rotation: 18, duration: 1.45, ease: "power2.inOut" }, 18.95);
+  tl.to("#stage", { scale: 1.24, y: -26, rotation: 0, duration: 1.75, ease: "sine.inOut" }, 19.00);
+  tl.to("#stage", { scale: 1.28, duration: 0.50, ease: "power2.out" }, 21.08);
+
+  // --- BEAT 09 (21.88s - 28.68s): CONTINUATION CASCADE — ARCHETYPAL SLIDE CONSTELLATION ---
+  tl.to("#loupe-group", { x: 0, y: 0, scale: 1.0, rotation: 0, duration: 0.68, ease: "power2.out" }, 21.95);
+  tl.to("#stage", { scale: 0.92, y: 24, rotation: -1.6, duration: 1.40, ease: "power2.out" }, 21.95);
+  // Slide 1: Scarab re-slap (22.0s)
+  tl.to("#slide-scarab", { scale: 1.08, duration: 0.18, yoyo: true, repeat: 1, ease: "power2.out" }, 22.00);
+  // Slide 2: Mandala pop (23.5s)
+  tl.to("#slide-mandala", { scale: 1.08, duration: 0.18, yoyo: true, repeat: 1, ease: "power2.out" }, 23.50);
+  // Slide 3: Bollingen Swiss Alps slams onto top-right placed by archivist hand! (25.0s)
+  tl.to("#slide-alps", { x: 0, y: 0, rotation: 20, opacity: 1, duration: 0.42, ease: "back.out(1.6)" }, 25.00);
+  tl.fromTo("#hand-place",
+    { x: 1020, y: -40, rotation: -20, opacity: 0 },
+    { x: 740, y: 120, rotation: -10, opacity: 0.96, duration: 0.26, ease: "power2.out" }, 24.92);
+  tl.to("#hand-place", { x: 1120, y: -20, opacity: 0, duration: 0.34, ease: "power2.in" }, 25.42);
+  // Slide 4: Watchwork pop (26.8s)
+  tl.to("#slide-watchwork", { scale: 1.07, duration: 0.18, yoyo: true, repeat: 1, ease: "power2.out" }, 26.80);
+  tl.to("#stage", { scale: 0.96, y: 0, rotation: 0.6, duration: 1.6, ease: "sine.inOut" }, 26.80);
+
+  // --- BEAT 10 (28.68s - 34.48s): DARKROOM NEGATIVE INVERSION ("PSYCHICAL EXISTENCE") ---
+  tl.to("#flash-overlay", { opacity: 0.55, duration: 0.06 }, 30.22);
+  tl.to("#flash-overlay", { opacity: 0, duration: 0.16 }, 30.28);
+  tl.to("#stage", { scale: 1.12, rotation: 0, y: -12, duration: 1.60, ease: "power2.out" }, 30.26);
+  // Companion slides drift radially outward during darkroom ether
+  tl.to("#slide-scarab", { x: -150, y: -90, opacity: 0.55, duration: 0.70 }, 30.26);
+  tl.to("#slide-mandala", { y: -120, opacity: 0.55, duration: 0.70 }, 30.26);
+  tl.to("#slide-alps", { x: 140, y: -90, opacity: 0.55, duration: 0.70 }, 30.26);
+  tl.to("#slide-watchwork", { x: 140, opacity: 0.55, duration: 0.70 }, 30.26);
+  // Ruby & Cobalt glide across like cathedral eclipse lenses on "beyond" (31.74s)
+  tl.to("#filter-ruby", { x: -250, y: 530, rotation: -24, scale: 1.24, duration: 0.85, ease: "power2.inOut" }, 31.65);
+  tl.to("#filter-cobalt", { x: -110, y: 610, rotation: 22, scale: 1.24, duration: 0.85, ease: "power2.inOut" }, 31.65);
+  // Relay SNAP back to blinding ice-white on "space." (34.14s)!
+  tl.to("#flash-overlay", { opacity: 0.82, duration: 0.06 }, 34.12);
+  tl.to("#flash-overlay", { opacity: 0, duration: 0.22 }, 34.18);
+  tl.to(["#slide-scarab", "#slide-mandala", "#slide-alps", "#slide-watchwork"], { x: 0, y: 0, opacity: 1, duration: 0.45, ease: "power2.out" }, 34.18);
+  tl.to("#filter-ruby", { x: 0, y: 0, rotation: -18, scale: 1.0, duration: 0.36, ease: "power2.out" }, 34.18);
+  tl.to("#filter-cobalt", { x: 0, y: 0, rotation: 24, scale: 1.0, duration: 0.36, ease: "power2.out" }, 34.18);
+
+  // --- BEAT 11 & 12 (35.30s - 40.74s): JOHN FREEMAN INTERROGATION CLAMP ---
+  // Hard clinical lock-off + Ruby filter clamps firmly over Jung's listening portrait!
+  tl.to("#stage", { scale: 1.06, x: 0, y: -16, rotation: 0, duration: 0.22, ease: "power3.out" }, 35.28);
+  tl.to("#filter-ruby", { x: -240, y: 580, rotation: -6, scale: 1.46, duration: 0.24, ease: "power3.out" }, 35.30);
+  // Archivist hand holds the ruby filter bezel firmly from right edge
+  tl.fromTo("#hand-filter",
+    { x: 1020, y: 680, rotation: -16, opacity: 0 },
+    { x: 540, y: 690, rotation: -6, opacity: 0.96, duration: 0.30, ease: "power2.out" }, 35.30);
+  tl.to("#hand-filter", { x: 1120, y: 660, opacity: 0, duration: 0.36, ease: "power2.in" }, 37.65);
+
+  // Beat 12: On "the end" (38.52s), Cobalt clashes over Ruby -> dramatic Ruby / Plum / Cobalt split!
+  tl.to("#filter-cobalt", { x: -92, y: 642, rotation: 8, scale: 1.44, duration: 0.24, ease: "back.out(1.3)" }, 38.52);
+  tl.to("#stage", { scale: 1.12, y: -24, duration: 1.65, ease: "power1.inOut" }, 38.52);
+
+  // --- BEAT 13 (40.74s - 46.82s): SWISS REJECTION — CLEARING THE GLASS ---
+  // Archivist hand physically slides BOTH Ruby & Cobalt filters cleanly into upper-right hero lock!
+  tl.fromTo("#hand-filter",
+    { x: 600, y: 740, rotation: -10, opacity: 0 },
+    { x: 540, y: 690, rotation: -6, opacity: 0.96, duration: 0.24, ease: "power2.out" }, 40.70);
+  tl.to("#hand-filter", { x: 780, y: 210, rotation: -18, duration: 0.65, ease: "power3.inOut" }, 40.90);
+  tl.to("#hand-filter", { x: 1140, y: 120, opacity: 0, duration: 0.34, ease: "power2.in" }, 41.58);
+  tl.to("#filter-ruby", { x: 0, y: 0, rotation: -18, scale: 1.0, duration: 0.65, ease: "power3.inOut" }, 40.90);
+  tl.to("#filter-cobalt", { x: 0, y: 0, rotation: 24, scale: 1.0, duration: 0.65, ease: "power3.inOut" }, 40.90);
+  tl.to("#stage", { scale: 1.0, y: 0, rotation: 0, duration: 0.72, ease: "power2.out" }, 40.82);
+
+  // On "the word belief" (43.86s), Brass Loupe sweeps down to examine the red wax word "BELIEF"!
+  tl.to("#loupe-group", { x: 250, y: 900, scale: 1.12, rotation: 16, duration: 0.75, ease: "power2.inOut" }, 44.20);
+  tl.to("#loupe-group", { x: 420, y: 890, rotation: 24, duration: 1.25, ease: "sine.inOut" }, 45.00);
+
+  // --- BEAT 14 (46.82s - 48.70s): DEADPAN THUNDERBOLT — "I DON'T BELIEVE." ---
+  // Clear glass breathing room! Loupe lifts back toward upper-left mount corner
+  tl.to("#loupe-group", { x: 0, y: 0, scale: 1.0, rotation: 0, duration: 0.55, ease: "power3.out" }, 46.80);
+  tl.to("#stage", { scale: 1.04, y: -12, duration: 0.16, ease: "power3.out" }, 47.40);
+  tl.to("#stage", { scale: 1.00, y: 0, duration: 0.45, ease: "power2.out" }, 48.10);
+
+  // --- BEAT 15 (48.70s - 54.00s): EMPIRICIST'S PROOF — LOCKING THE HERO CONSTELLATION ---
+  // Crisp brass loupe settle tap on "reason" (49.52s) — ZERO occlusion!
+  tl.to("#loupe-group", { scale: 1.06, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 49.50);
+  // Crisp unobstructed crimson archival rubber stamp on "hypothesis." (52.82s)
+  tl.to("#margin-stamp", { scale: 1.0, opacity: 0.92, duration: 0.16, ease: "back.out(2.2)" }, 52.84);
+  tl.to("#margin-stamp", { opacity: 0, duration: 0.40 }, 54.30);
+  // Gentle 3D table settle into EXACT leg2_02_carl_jung.jpg alignment
+  tl.to("#stage", { scale: 1.015, rotation: 0.4, duration: 2.5, ease: "sine.inOut" }, 49.50);
+  tl.to("#stage", { scale: 1.00, rotation: 0, x: 0, y: 0, duration: 1.6, ease: "power2.out" }, 52.40);
+
+  // --- BEAT 16 & 17 (54.00s - 60.00s): HERO KEYFRAME LOCK ("I KNOW.") & LEICA SHUTTER ---
+  // Exact museum-grade leg2_02_carl_jung.jpg hero tableau!
+  tl.to("#stage", { scale: 1.028, duration: 0.12, ease: "power2.out" }, 56.98);
+  tl.to("#stage", { scale: 1.00, duration: 0.28, ease: "power2.out" }, 57.10);
+  // Understated archival footer stamp fades in on closing line (58.10s)
+  tl.to("#footer-stamp", { opacity: 0.78, duration: 0.45, ease: "power2.out" }, 58.10);
+  // Meditative 0.8% micro pull-out breath across the final 2 seconds
+  tl.to("#stage", { scale: 0.992, duration: 2.0, ease: "sine.inOut" }, 57.60);
+  // Crisp 1-frame Leica M3 mechanical shutter flash at 59.65s!
+  tl.to("#flash-overlay", { opacity: 0.65, duration: 0.04 }, 59.64);
+  tl.to("#flash-overlay", { opacity: 0, duration: 0.12 }, 59.68);
+
+  // Initialize t = 0 cleanly
+  renderAtTime(0);
+
+  // Register HyperFrames master timeline
+  window.__timelines = { root: tl };
+})();
+</script>
+</body>
+</html>

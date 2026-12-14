@@ -1,0 +1,131 @@
+{
+  "slug": "magic-03-synchronicity",
+  "episode": 3,
+  "series": "magic",
+  "title": "COINCIDENCE OR CODE?: Synchronicity & Jung's Scarab",
+  "source_slug": "original-narration-steven",
+  "narration_by": "stevencasteel",
+  "duration_seconds": 60,
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "master_resolution": "2160x3840",
+  "fps": 60,
+  "puppetry_fps": "6-12",
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "structure": "deadpan-to-brainrot-to-punchline",
+  "anti_freytag_arc": "Deadpan Mundane (0:00-0:07) -> Nuclear Polished Brainrot & Multi-Medium Spiral (0:08-0:51) -> Dry Deadpan Punchline (0:52-0:60)",
+  "status": "scripted",
+  "style_blend": [
+    "Deadpan A24 Cinema Realism",
+    "Polished Mystic Brainrot + VHS Datamosh",
+    "Ultra-Macro High-Speed NatGeo Cinema Photography",
+    "Pure 2007 Frutiger Aero Skeuomorphic Desktop Fantasy",
+    "LittleBigPlanet Stop-Motion Toy Diorama",
+    "Crisp Wes Anderson / Deadpan Minimalist Macro"
+  ],
+  "visual_motifs": [
+    "11:11 recurring timestamp & receipt total",
+    "Iridescent emerald scarab (real macro -> tin wind-up -> spoon punchline)",
+    "Refractive Aqua glass UI & probability filaments"
+  ],
+  "moments": [
+    {
+      "id": "M1",
+      "name": "Deadpan Fluorescent Reality",
+      "start_sec": 0,
+      "end_sec": 7,
+      "palette": [
+        "Sickly Fluorescent Mint-Green (#9BB5A2)",
+        "Flat Concrete Gray (#7E8382)",
+        "Warm Coffee Amber (#9A6A3A)"
+      ],
+      "style": "Deadpan A24 Cinema Realism",
+      "typography": null,
+      "casting": "35yo tired Mediterranean woman (olive skin, messy clipped dark hair, charcoal sweater)",
+      "keyframe_asset": "sb_03_m1.jpg"
+    },
+    {
+      "id": "M2",
+      "name": "Nuclear Polished Brainrot Detonation",
+      "start_sec": 8,
+      "end_sec": 17,
+      "palette": [
+        "Ultraviolet (#2B0A57)",
+        "Hot Magenta (#FF1E9C)",
+        "Electric Cyan (#00F0FF)",
+        "Acid Lime (#B6FF00)"
+      ],
+      "style": "Polished Mystic Brainrot + VHS Datamosh",
+      "typography": "Aqua glass popup: 'SYNCHRONICITY DETECTED // 11:11' + inflated neon acid-lime chrome bubble type: 'WAIT— COINCIDENCE?!'",
+      "casting": "Classical Greco-Roman bearded marble bust",
+      "keyframe_asset": "sb_03_m2.jpg"
+    },
+    {
+      "id": "M3",
+      "name": "NatGeo Macro Scarab Impact",
+      "start_sec": 18,
+      "end_sec": 27,
+      "palette": [
+        "Emerald Jewel Green (#1DB954)",
+        "Molten Gold (#E5B93A)",
+        "Rain-Slicked Midnight Blue (#0B1D33)"
+      ],
+      "style": "Ultra-Macro High-Speed NatGeo Cinema Photography",
+      "typography": null,
+      "casting": "Real iridescent emerald-gold scarab beetle (Cetonia aurata)",
+      "keyframe_asset": "sb_03_m3.jpg"
+    },
+    {
+      "id": "M4",
+      "name": "Pure Frutiger Aero Cosmic OS",
+      "start_sec": 28,
+      "end_sec": 39,
+      "palette": [
+        "Blinding Sky Blue (#1E90FF)",
+        "Glossy Apple-Green (#69B92F)",
+        "Crystal White (#F5FBFF)"
+      ],
+      "style": "Pure 2007 Frutiger Aero Skeuomorphic Desktop Fantasy",
+      "typography": "Thick refractive translucent crystal-white & aqua liquid-gel 3D letters: 'PATTERN LOCKED'",
+      "casting": "None (pure 3D Frutiger Aero landscape + skeuomorphic artifacts)",
+      "keyframe_asset": "sb_03_m4.jpg"
+    },
+    {
+      "id": "M5",
+      "name": "LittleBigPlanet Rube Goldberg Universe",
+      "start_sec": 40,
+      "end_sec": 51,
+      "palette": [
+        "Primary Vermilion Red (#D93829)",
+        "Cobalt Blue (#1A4478)",
+        "Mustard Yellow (#E3B226)",
+        "Cream Felt (#ECE2CE)"
+      ],
+      "style": "LittleBigPlanet Stop-Motion Toy Diorama",
+      "typography": null,
+      "casting": "Hand-painted 1930s tin wind-up toy scarab (with optional 60yo Swiss watchmaker's hands winding the brass key on transition beat)",
+      "keyframe_asset": "sb_03_m5.jpg"
+    },
+    {
+      "id": "M6",
+      "name": "Dry Deadpan Punchline",
+      "start_sec": 52,
+      "end_sec": 60,
+      "palette": [
+        "Soft Pastel Morning Peach (#F5D5C6)",
+        "Clean Ceramic White (#FAF9F5)",
+        "Pale Mint (#C8DDD3)"
+      ],
+      "style": "Crisp Wes Anderson / Deadpan Minimalist Macro",
+      "typography": "Tiny understated embossed glossy translucent green gel 3D letters: 'OR CODE?' (plus diegetic printed receipt total '$11.11')",
+      "casting": "Tiny real iridescent emerald-green jewel beetle on silver teaspoon",
+      "keyframe_asset": "sb_03_m6.jpg"
+    }
+  ],
+  "storyboard_path": "clips/magic-03-synchronicity/storyboard.md",
+  "notes": "Zero PBS/Vox brown scrapbook parchment. Every moment jumps color palette and visual medium. NB3 multi-turn puppetry keyframes run at 6-12 fps inside 60 fps camera speed-ramps."
+}

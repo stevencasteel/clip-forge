@@ -1,0 +1,154 @@
+{
+  "slug": "magic-04-thought-forms",
+  "episode": 4,
+  "series": "magic",
+  "title": "THOUGHTS ARE REAL OBJECTS: Theosophical Thought-Forms 1901",
+  "short_title": "Thoughts Are Real Objects",
+  "source_slug": "original-narration-steven",
+  "narration_by": "stevencasteel",
+  "start_sec": 0,
+  "end_sec": 60,
+  "duration_sec": 60,
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "master_resolution": "2160x3840",
+  "master_fps": 60,
+  "puppetry_fps_range": [6, 12],
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "status": "scripted",
+  "structure": "inside-out-macro-to-street",
+  "structure_description": "Inside-Out Macro-to-Street Expansion: launches microscopically inside a single glowing translucent gel bubble, then pulls outward layer by layer across radically contrasting mediums and palettes — child's LittleBigPlanet toybox -> 1901 dark prism optical lab -> sunlit Mediterranean concert plaza -> chaotic Y2K AR aura scanner -> quiet rain-streaked Tokyo/Seoul late-night subway car.",
+  "style_blend": [
+    "Blender 3D Extreme Macro Translucent Jelly & Refraction",
+    "Real Child Cinema + LittleBigPlanet Stitched Felt & Gummy Spires",
+    "Anime OP Impact Frame + Dark Optical Prism Flash",
+    "Hyper-Real 24mm Cinema Photography + Volumetric Blender Glass",
+    "Polished Brainrot + Skeuomorphic 2000s Frutiger Aero Gel UI HUD",
+    "Wong Kar-wai 35mm Rainy Night Street Cinema + Blown-Glass Sculptures"
+  ],
+  "casting_guidelines": {
+    "diversity_and_ages": [
+      "9yo Japanese boy (M2)",
+      "19yo Eastern European female violinist (M4)",
+      "72yo Japanese grandfather, 40yo Korean salaryman, 16yo East Asian teen girl (M6)"
+    ],
+    "exclusions": "Strict adherence to channel boundary (no African/Black subjects); zero beige/brown PBS scrapbook parchment."
+  },
+  "historical_anchors": [
+    "Annie Besant & C. W. Leadbeater, 'Thought-Forms' (London, 1901 / 1905)",
+    "Plate G / 'Music of Gounod' — cathedral-like acoustic thought-form painted above a church performance",
+    "Kandinsky & early modernist abstraction influenced by Besant/Leadbeater's color-emotion taxonomy"
+  ],
+  "moments": [
+    {
+      "id": "M1",
+      "name": "Microscopic Gel Genesis",
+      "start_sec": 0,
+      "end_sec": 8,
+      "palette": [
+        "Blinding Hot Magenta (#FF007F)",
+        "Molten Tangerine Orange (#FF6B00)",
+        "Electric Yellow (#FFE600)"
+      ],
+      "medium": "Blender 3D Extreme Macro Translucent Jelly & Refraction",
+      "typography": null,
+      "casting": "None (pure microscopic abstract refraction)",
+      "puppetry_fps": 12,
+      "camera_fps": 60,
+      "mockup_file": "sb_04_m1.jpg"
+    },
+    {
+      "id": "M2",
+      "name": "LittleBigPlanet Child Toybox",
+      "start_sec": 9,
+      "end_sec": 19,
+      "palette": [
+        "Cobalt Blue (#0052CC)",
+        "Sunny Yellow (#FFD000)",
+        "Neon Pink (#FF2E93)",
+        "Twilight Indigo (#1B1448)"
+      ],
+      "medium": "Real Child Cinema + LittleBigPlanet Stitched Felt & Gummy Spires",
+      "typography": "THOUGHTS (glossy translucent jelly 3D blocks) + ARE REAL OBJECTS (stitched wool-felt patches)",
+      "casting": "9-year-old Japanese boy in cobalt-and-yellow puffer jacket",
+      "puppetry_fps": 8,
+      "camera_fps": 60,
+      "mockup_file": "sb_04_m2.jpg"
+    },
+    {
+      "id": "M3",
+      "name": "1901 Prism Flash Disruption",
+      "start_sec": 20,
+      "end_sec": 29,
+      "palette": [
+        "Pitch Velvet Black (#050507)",
+        "Blinding Prism Rainbow (Spectral)",
+        "Antique Brass Gold (#C89D46)"
+      ],
+      "medium": "Anime OP Impact + Shattered Archival Optical Prism Flash",
+      "typography": "LONDON · 1901 (luminous etched crystal glass with brass bevel)",
+      "casting": "None (optical prism & brass astrolabe laboratory)",
+      "puppetry_fps": 12,
+      "camera_fps": 60,
+      "mockup_file": "sb_04_m3.jpg"
+    },
+    {
+      "id": "M4",
+      "name": "Sunlit Street Symphony",
+      "start_sec": 30,
+      "end_sec": 40,
+      "palette": [
+        "Warm Mediterranean Sunlit Gold (#F4B942)",
+        "Blinding Cobalt Sky (#0047AB)",
+        "Iridescent Liquid Glass (Cobalt/Magenta/Gold)"
+      ],
+      "medium": "Hyper-Real 24mm Low-Angle Cinema Photography + Volumetric Blender Glass",
+      "typography": null,
+      "casting": "19-year-old Eastern European female violinist",
+      "puppetry_fps": 10,
+      "camera_fps": 60,
+      "mockup_file": "sb_04_m4.jpg"
+    },
+    {
+      "id": "M5",
+      "name": "Y2K Glossy Brainrot Aura Scanner",
+      "start_sec": 41,
+      "end_sec": 49,
+      "palette": [
+        "Acid Cyber-Lime (#B8FF00)",
+        "Hot Chrome Pink (#FF1EAD)",
+        "Translucent Glossy Aqua (#00F0FF)"
+      ],
+      "medium": "Polished Brainrot + Skeuomorphic 2000s Gel UI HUD",
+      "typography": "YOUR MOOD HAS MASS (chunky liquid chrome) + DEVOTION 98% / CHAOS 100% (Aqua-glass gel meters)",
+      "casting": "First-person AR scanner POV over sunlit city crosswalk",
+      "puppetry_fps": 12,
+      "camera_fps": 60,
+      "mockup_file": "sb_04_m5.jpg"
+    },
+    {
+      "id": "M6",
+      "name": "Rainy Neon Subway Epiphany",
+      "start_sec": 50,
+      "end_sec": 60,
+      "palette": [
+        "Wong Kar-wai Rainy Emerald (#0E5A49)",
+        "Neon Crimson (#E6194B)",
+        "Deep Midnight Cyan (#082A3B)"
+      ],
+      "medium": "Cinematic 35mm Street Photography + Subtle Translucent Blown-Glass Sculptures",
+      "typography": null,
+      "casting": "72yo Japanese grandfather, 40yo Korean salaryman, 16yo East Asian teenage girl with headphones",
+      "puppetry_fps": 6,
+      "camera_fps": 60,
+      "mockup_file": "sb_04_m6.jpg"
+    }
+  ],
+  "files": {
+    "storyboard": "clips/magic-04-thought-forms/storyboard.md"
+  }
+}

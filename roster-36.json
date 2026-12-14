@@ -1,0 +1,1010 @@
+[
+  {
+    "episode_number": 1,
+    "slug": "01-alan-moore",
+    "name": "Alan Moore",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "rendered",
+    "archive_org_primary": {
+      "id": "youtube-MFHn-HzacxY",
+      "url": "https://archive.org/details/youtube-MFHn-HzacxY",
+      "file": "MFHn-HzacxY.mp4",
+      "title": "The Mindscape of Alan Moore",
+      "mb": 449.4,
+      "length": "4664.74"
+    },
+    "archive_org_backups": [
+      {
+        "id": "vhsvault_Alan_Moore_Interview",
+        "url": "https://archive.org/details/vhsvault_Alan_Moore_Interview",
+        "file": "Alan_Moore_Interview-i_ftaRHRpJk.mp4",
+        "title": "Alan Moore Interview",
+        "mb": 21.9,
+        "length": "221.2"
+      }
+    ],
+    "hero_frame_file": "leg2_01_alan_moore.jpg",
+    "physical_world": "Exploded 3D 9-panel comic pop-up colliding with misaligned CMYK printing-film acetates; talking-head footage sits in a ripped central 3D comic gutter with Moore's ringed hand breaking over the paper edge.",
+    "color_theory": "Misregistered CMYK halftone print primaries (process cyan, magenta, yellow, registration ink black) over stark newsprint white and emerald-crimson spot accents.",
+    "diegetic_typography": "Hand-lettered comic masthead 'MAGIC IS LANGUAGE' + classic comic-book corner box 'ISSUE #01 \u00b7 IDEASPACE'."
+  },
+  {
+    "episode_number": 2,
+    "slug": "02-carl-jung",
+    "name": "Carl Jung",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "rendered",
+    "archive_org_primary": {
+      "id": "drcarlgustavjung",
+      "url": "https://archive.org/details/drcarlgustavjung",
+      "file": "drcarlgustavjung.mp4",
+      "title": "Dr. Carl Gustav Jung",
+      "mb": 234.6,
+      "length": "2365.61"
+    },
+    "archive_org_backups": [
+      {
+        "id": "67000dreams",
+        "url": "https://archive.org/details/67000dreams",
+        "file": "67000dreams/67000dreams.mp4",
+        "title": "67000 Dreams",
+        "mb": 185.3,
+        "length": "1874.77"
+      },
+      {
+        "id": "youtube-wop91_Gvwos",
+        "url": "https://archive.org/details/youtube-wop91_Gvwos",
+        "file": "wop91_Gvwos.mp4",
+        "title": "We are the evil interview with Carl Jung",
+        "mb": 1.7,
+        "length": "60.72"
+      }
+    ],
+    "hero_frame_file": "leg2_02_carl_jung.jpg",
+    "physical_world": "Blinding ice-white backlit 35mm photographer's Kodachrome lightbox with a movable brass jeweler's loupe and ruby/cobalt optical glass filters; footage lives inside a mounted Kodachrome slide frame beneath the loupe.",
+    "color_theory": "Blinding ice-white photographer's lightbox contrasting high-contrast monochrome archival film, ruby-red and cobalt-blue optical glass filters, warm brushed brass, and crimson grease pencil.",
+    "diegetic_typography": "Hand-scrawled red wax grease-pencil directly on the lightbox glass: 'I DON'T BELIEVE. / I KNOW.'"
+  },
+  {
+    "episode_number": 3,
+    "slug": "03-manly-hall",
+    "name": "Manly P. Hall",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "rendered",
+    "archive_org_primary": {
+      "id": "PyramidInitiation",
+      "url": "https://archive.org/details/PyramidInitiation",
+      "file": "Initiation of the Pyramid - A Lecture with Manly P. Hall (Remastered).mp4",
+      "title": "\"Manly P. Hall: The Secret Teachings of All Ages - Initiation of the Pyramid\" (1928*) \ud83d\udc41\ufe0f\u20e4",
+      "mb": 109.4,
+      "length": "4970.53"
+    },
+    "archive_org_backups": [
+      {
+        "id": "PythagoreanNumberTheory",
+        "url": "https://archive.org/details/PythagoreanNumberTheory",
+        "file": "Pythagorean Theory of Number - Manly P. Hall (1956).mp4",
+        "title": "\"Manly P. Hall: Pythagorean Theory of Number\" (1956) \ud83d\udd22",
+        "mb": 1489.8,
+        "length": "35420.13"
+      },
+      {
+        "id": "HermesDoctrines",
+        "url": "https://archive.org/details/HermesDoctrines",
+        "file": "Manly P. Hall - Doctrines of Hermes Trismegistus (1958).mp4",
+        "title": "\"Manly P. Hall: Doctrines of Hermes Trismegistus\" (1958) \u263f\ufe0f",
+        "mb": 817.5,
+        "length": "34209.32"
+      },
+      {
+        "id": "the-secret-of-the-33-degree-freemason-manly-p.-hall-lecture",
+        "url": "https://archive.org/details/the-secret-of-the-33-degree-freemason-manly-p.-hall-lecture",
+        "file": "The Secret of The 33 Degree Freemason Manly P. Hall Lecture.mp4",
+        "title": "The Secret Of The 33 Degree Freemason Manly P. Hall Lecture",
+        "mb": 163.7,
+        "length": "4498.94"
+      }
+    ],
+    "hero_frame_file": "leg2_03_manly_hall.jpg",
+    "physical_world": "Asymmetrical brushed-brass and midnight-velvet museum curio cabinet housing backlit stained-glass Sephirot diagrams and an emerald quartz prism; footage plays inside the upper leaded beveled-glass cabinet compartment.",
+    "color_theory": "Deep midnight museum velvet paired with brushed antique brass, radiant emerald quartz refraction, and jewel-toned backlit stained glass (sapphire, amber, ruby).",
+    "diegetic_typography": "Stamped and riveted brushed-brass museum exhibition plate: 'SECRET TEACHINGS'."
+  },
+  {
+    "episode_number": 4,
+    "slug": "04-alan-watts",
+    "name": "Alan Watts",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "AlanWatts-Time-Kqed-1959",
+      "url": "https://archive.org/details/AlanWatts-Time-Kqed-1959",
+      "file": "AlanWattsTime1959..ia.mp4",
+      "title": "Alan Watts - Time - KQED - 1959",
+      "mb": 86.8,
+      "length": "1618.9"
+    },
+    "archive_org_backups": [
+      {
+        "id": "AlanWatts-TheSilentMind-Kqed-1959",
+        "url": "https://archive.org/details/AlanWatts-TheSilentMind-Kqed-1959",
+        "file": "AlanWatts-theSilentMind1959.mp4",
+        "title": "Alan Watts - The Silent Mind - KQED - 1959",
+        "mb": 168.6,
+        "length": "1692.87"
+      },
+      {
+        "id": "AlanWattsSpeeches",
+        "url": "https://archive.org/details/AlanWattsSpeeches",
+        "file": "The Story of the Chinese Farmer.mp4",
+        "title": "Alan Watts Speeches",
+        "mb": 139.4,
+        "length": "131.61"
+      }
+    ],
+    "hero_frame_file": "leg2_04_alan_watts.jpg",
+    "physical_world": "Bleached white-cedar translucent sliding shoji paper screens bathed in projected liquid turquoise water caustics, metallic gold brushed enso, and layered Japanese woodblock waves; footage sits in the open center shoji bay.",
+    "color_theory": "Bleached white cedar and rice-paper ivory energized by luminous liquid turquoise water caustics, metallic gold leaf enso, Prussian woodblock blue, and vermilion hanko red.",
+    "diegetic_typography": "Crisp Tokyo gallery grotesque sans 'YOU ARE THE UNIVERSE' paired with a stamped vermilion red hanko chop seal '\u7121\u70ba'."
+  },
+  {
+    "episode_number": 5,
+    "slug": "05-joseph-campbell",
+    "name": "Joseph Campbell",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "youtube-pE8ciMkayVM",
+      "url": "https://archive.org/details/youtube-pE8ciMkayVM",
+      "file": "pE8ciMkayVM.mp4",
+      "title": "Joseph Campbell and the Power of Myth | Ep 1:  'The Hero\u2019s Adventure'",
+      "mb": 326.2,
+      "length": "3511.48"
+    },
+    "archive_org_backups": [
+      {
+        "id": "youtube-Aee5DJ9DSwU",
+        "url": "https://archive.org/details/youtube-Aee5DJ9DSwU",
+        "file": "Aee5DJ9DSwU.mp4",
+        "title": "Joseph Campbell and the Power of Myth | Ep. 2: 'The Message of the Myth'",
+        "mb": 315.0,
+        "length": "3379.01"
+      }
+    ],
+    "hero_frame_file": "leg2_05_joseph_campbell.jpg",
+    "physical_world": "Miniature 3D theater proscenium stage illuminated by crisscrossing theatrical gel spotlights, hanging fly-wire myth cutouts, and Balinese wing flats; footage plays inside the center velvet stage opening.",
+    "color_theory": "Theatrical triadic stage-gel lighting \u2014 electric magenta, saturated turquoise, and glowing saffron spotlights slicing across deep proscenium velvet shadows.",
+    "diegetic_typography": "Backlit miniature theater marquee header: 'THE HERO'S JOURNEY'."
+  },
+  {
+    "episode_number": 6,
+    "slug": "06-ram-dass",
+    "name": "Ram Dass",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "AConversationBetweenRamDassAndTerenceMckenna1992",
+      "url": "https://archive.org/details/AConversationBetweenRamDassAndTerenceMckenna1992",
+      "file": "A Conversation Between Ram Dass and Terence Mckenna (1992).mp4",
+      "title": "A Conversation Between Ram Dass And Terence Mckenna (1992)",
+      "mb": 116.8,
+      "length": "2405.29"
+    },
+    "archive_org_backups": [
+      {
+        "id": "ramdasstwodialogueswithjeffreymishlove1998",
+        "url": "https://archive.org/details/ramdasstwodialogueswithjeffreymishlove1998",
+        "file": "Ram Dass - Two dialogues with Jeffrey Mishlove (1998).mp4",
+        "title": "Ram Dass - Two Dialogues With Jeffrey Mishlove (1998)",
+        "mb": 238.6,
+        "length": "5047.3"
+      },
+      {
+        "id": "Timothy_Leary_Archives_158-b",
+        "url": "https://archive.org/details/Timothy_Leary_Archives_158-b",
+        "file": "158-b_512kb.mp4",
+        "title": "Debate between Timothy Leary and Ram Dass",
+        "mb": 72.1,
+        "length": "1085.12"
+      }
+    ],
+    "hero_frame_file": "leg2_06_ram_dass.jpg",
+    "physical_world": "Backlit vertical 16mm/Super-8 Kodak celluloid film strips overlaid with glossy translucent refractive glass cabochon pebbles magnifying sprocket holes; footage occupies the center large-format film frame scrolling on beats.",
+    "color_theory": "Warm backlit Kodak celluloid amber and daylight white refracted through glossy aqua, saffron, and magenta glass cabochons against crisp matte-black sprocket frames.",
+    "diegetic_typography": "Brushed calligraphic display 'BE HERE NOW' paired with embossed matte-black Dymo label tape 'REEL 1974 // PRANA'."
+  },
+  {
+    "episode_number": 7,
+    "slug": "07-david-lynch",
+    "name": "David Lynch",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "david-lynch-explains-transcendental-meditation",
+      "url": "https://archive.org/details/david-lynch-explains-transcendental-meditation",
+      "file": "David Lynch explains Transcendental Meditation.mp4",
+      "title": "David Lynch Explains Transcendental Meditation",
+      "mb": 47.8,
+      "length": "1010.05"
+    },
+    "archive_org_backups": [
+      {
+        "id": "DavidLynchDavidLynchonCatsandEarth",
+        "url": "https://archive.org/details/DavidLynchDavidLynchonCatsandEarth",
+        "file": "lynch.cat.med_512kb.mp4",
+        "title": "David Lynch on Cats and Earth",
+        "mb": 21.3,
+        "length": "305.41"
+      },
+      {
+        "id": "DavidLynch-RoomToDreaminlandEmpire",
+        "url": "https://archive.org/details/DavidLynch-RoomToDreaminlandEmpire",
+        "file": "VTS_01_1.mp4",
+        "title": "David Lynch - Room To Dream (Inland Empire)",
+        "mb": 145.2,
+        "length": "1472.81"
+      }
+    ],
+    "hero_frame_file": "leg2_07_david_lynch.jpg",
+    "physical_world": "Fanned glossy Polaroid SX-70 instant-photo stack resting on crimson velvet and wrapped in hand-bent electric-blue and crimson glass neon tubes; footage plays inside the tilted hero Polaroid SX-70 window.",
+    "color_theory": "Deep Twin Peaks crimson velvet and obsidian shadow electrified by hand-bent cobalt-blue and ruby-crimson glass neon against crisp glossy white Polaroid SX-70 frames.",
+    "diegetic_typography": "Crisp mechanical typewriter ink 'CATCH THE' paired with hand-bent glowing glass neon tubing 'BIG FISH'."
+  },
+  {
+    "episode_number": 8,
+    "slug": "08-alejandro-jodorowsky",
+    "name": "Alejandro Jodorowsky",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "youtube-HC3Y3uIoMb0",
+      "url": "https://archive.org/details/youtube-HC3Y3uIoMb0",
+      "file": "BAGLIS_TV-Jodorowsky_Moebius_et_leur_projet_Dune_-_occultisme_subculture_avant-garde-HC3Y3uIoMb0.mp4",
+      "title": "Jodorowsky, Moebius et leur projet Dune: occultisme, subculture, avant-garde ?",
+      "mb": 11.0,
+      "length": "258.25"
+    },
+    "archive_org_backups": [
+      {
+        "id": "filmography-alejandro-jodorowsky",
+        "url": "https://archive.org/details/filmography-alejandro-jodorowsky",
+        "file": "2016. Endless Poetry.mp4",
+        "title": "Filmography: Alejandro Jodorowsky",
+        "mb": 2428.3,
+        "length": "7714"
+      },
+      {
+        "id": "HOLYMOUNTAIN_201806",
+        "url": "https://archive.org/details/HOLYMOUNTAIN_201806",
+        "file": "HOLY_MOUNTAIN.mp4",
+        "title": "HOLY MOUNTAIN HD",
+        "mb": 690.1,
+        "length": "6932.48"
+      }
+    ],
+    "hero_frame_file": "leg2_08_jodorowsky.jpg",
+    "physical_world": "Suspended Alexander Calder brass-wire kinetic mobile hanging in crisp architectural sunlight against Mexican cobalt and marigold plaster walls; footage plays inside a swinging central brass-eyelet die-cut medallion casting a real wall shadow.",
+    "color_theory": "Luis Barrag\u00e1n architectural sun-drenched palette \u2014 Mexican cobalt blue, blazing marigold plaster, hot-pink and turquoise painted tinplate, and gleaming brass wire.",
+    "diegetic_typography": "Cut-and-painted hot-pink and turquoise Mexican folk tin banners reading 'HEAL WITH SYMBOLS' / 'PSYCHOMAGIC'."
+  },
+  {
+    "episode_number": 9,
+    "slug": "09-richard-feynman",
+    "name": "Richard Feynman",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "FunToImagine",
+      "url": "https://archive.org/details/FunToImagine",
+      "file": "Richard P Feynman - FUN TO IMAGINE (full).mp4",
+      "title": "Richard Feynman: Fun to Imagine | Using physics to explain how the world works",
+      "mb": 298.3,
+      "length": "4129.46"
+    },
+    "archive_org_backups": [
+      {
+        "id": "the-complete-fun-to-imagine-with-richard-feynman",
+        "url": "https://archive.org/details/the-complete-fun-to-imagine-with-richard-feynman",
+        "file": "The complete FUN TO IMAGINE with Richard Feynman [P1ww1IXRfTA].mp4",
+        "title": "The Complete FUN TO IMAGINE With Richard Feynman",
+        "mb": 375.4,
+        "length": "4009.21"
+      },
+      {
+        "id": "ThePleasureOfFindingThingsOut_201809",
+        "url": "https://archive.org/details/ThePleasureOfFindingThingsOut_201809",
+        "file": "NOVA.S10E02.The.Pleasure.of.Finding.Things.Out.1983.VHSRip.AAC2.0.x264-astro.mp4",
+        "title": "The Pleasure of Finding Things Out",
+        "mb": 553.9,
+        "length": "3374.31"
+      }
+    ],
+    "hero_frame_file": "leg2_09_feynman.jpg",
+    "physical_world": "90-degree top-down backlit classroom overhead projector (OHP) glass bed layered with clear Vis-\u00e0-Vis Feynman-diagram acetates, a crystal prism casting a real spectrum, and translucent drafting triangles; footage sits inside a hand-cut translucent cutout taped onto the OHP glass.",
+    "color_theory": "Blinding sunlit-white OHP glass stage illuminated by a crystal prism rainbow, translucent drafting-tool cyan and amber, and sharp black/blue dry-erase acetate ink.",
+    "diegetic_typography": "Hand-lettered translucent OHP Vis-\u00e0-Vis marker directly on clear acetate: 'FUN TO IMAGINE'."
+  },
+  {
+    "episode_number": 10,
+    "slug": "10-marshall-mcluhan",
+    "name": "Marshall McLuhan",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "thisismarshallmcluhanthemediumisthemessage",
+      "url": "https://archive.org/details/thisismarshallmcluhanthemediumisthemessage",
+      "file": "thisismarshallmcluhanthemediumisthemessagereel1/thisismarshallmcluhanthemediumisthemessagereel2.mp4",
+      "title": "This is Marshall McLuhan: The Medium is the Message",
+      "mb": 169.9,
+      "length": "1718.02"
+    },
+    "archive_org_backups": [
+      {
+        "id": "5378259eb9af4c9ea3d1fdd6cc8a60c8",
+        "url": "https://archive.org/details/5378259eb9af4c9ea3d1fdd6cc8a60c8",
+        "file": "5378259E-B9AF-4C9E-A3D1-FDD6CC8A60C8.mp4",
+        "title": "Marshall McLuhan 1967 Open Mind Surgery - Full lecture - Fordham University Tapes #3",
+        "mb": 189.4,
+        "length": "1913.28"
+      }
+    ],
+    "hero_frame_file": "leg2_10_mcluhan.jpg",
+    "physical_world": "1960s Swiss-Pop CMYK brutalist print grid with floating cyan and magenta acrylic blocks colliding directly with a brushed-aluminum broadcast control switcher, live analog VU meter, and illuminated ON AIR buttons.",
+    "color_theory": "1960s Swiss-Pop graphic print voltage \u2014 pure process cyan, hot magenta, signal yellow, brushed broadcast aluminum, monochrome halftone photography, and glowing red/amber switcher lamps.",
+    "diegetic_typography": "Bold 1960s Swiss grotesque poster headline 'THE MEDIUM IS THE MASSAGE' paired with illuminated broadcast deck indicators ('ON AIR')."
+  },
+  {
+    "episode_number": 11,
+    "slug": "11-david-bohm",
+    "name": "David Bohm",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "infinite-potential-the-life-and-ideas-of-david-bohm-documentary",
+      "url": "https://archive.org/details/infinite-potential-the-life-and-ideas-of-david-bohm-documentary",
+      "file": "Infinite Potential - The Life and Ideas of David Bohm (Documentary).mp4",
+      "title": "Infinite Potential - The Life And Ideas Of David Bohm (Documentary)",
+      "mb": 458.2,
+      "length": "4292.64"
+    },
+    "archive_org_backups": [
+      {
+        "id": "Transformations-PartOneTheRediscoveryOfNature",
+        "url": "https://archive.org/details/Transformations-PartOneTheRediscoveryOfNature",
+        "file": "Yesvideo_512kb.mp4",
+        "title": "Transformations - Part One: The Rediscovery of Nature",
+        "mb": 156.6,
+        "length": "2040.75"
+      }
+    ],
+    "hero_frame_file": "leg2_11_bohm.jpg",
+    "physical_world": "Three standing vertical thick beveled laser-etched acrylic plates clamped onto a brushed-aluminum optical bench breadboard rail with a violet laser beam, front moir\u00e9 interference pane, and rear holographic diffraction vortex; footage sits on the middle crystal plate.",
+    "color_theory": "Optical-lab clarity \u2014 crystal-clear beveled acrylic, brushed anodized aluminum, coherent optical violet beam, and crisp prismatic holographic rainbow diffraction.",
+    "diegetic_typography": "Laser-etched frost-white glass lettering 'THE UNDIVIDED WHOLE' + riveted brushed-metal bench plate 'IMPLICATE // 1985'."
+  },
+  {
+    "episode_number": 12,
+    "slug": "12-rupert-sheldrake",
+    "name": "Rupert Sheldrake",
+    "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "TheScienceDelusionTEDTalk_RupertSheldrake",
+      "url": "https://archive.org/details/TheScienceDelusionTEDTalk_RupertSheldrake",
+      "file": "TED Talks The Science Delusion - Rupert Sheldrake (TEDx Whitechapel).mp4",
+      "title": "The Science Delusion | Rupert Sheldrake | TED Talks",
+      "mb": 51.8,
+      "length": "1099.42"
+    },
+    "archive_org_backups": [
+      {
+        "id": "MatthewClappAGloriousAccidentRupertSheldrake",
+        "url": "https://archive.org/details/MatthewClappAGloriousAccidentRupertSheldrake",
+        "file": "Rupert_Sheldrake_512kb.mp4",
+        "title": "A Glorious Accident - Rupert Sheldrake",
+        "mb": 27.9,
+        "length": "402.63"
+      },
+      {
+        "id": "RupertSheldrakeAndBruceLipton-AQuestBeyondTheLimitsOfTheOrdinary",
+        "url": "https://archive.org/details/RupertSheldrakeAndBruceLipton-AQuestBeyondTheLimitsOfTheOrdinary",
+        "file": "RupertSheldrakeAndBruceLipton-August10th2007.mp4",
+        "title": "Rupert Sheldrake and Bruce Lipton - A Quest Beyond the Limits of the Ordinary",
+        "mb": 537.2,
+        "length": "5825.07"
+      }
+    ],
+    "hero_frame_file": "leg2_12_sheldrake.jpg",
+    "physical_world": "Overhead biology light-table arranged with six backlit glass Petri dishes (mycelium, crystals, Chladni sand, starling murmurations, morphic ripples, fern frond) orbiting a central machined matte-black and brass convex microscope eyepiece lens where footage plays.",
+    "color_theory": "Clean backlit laboratory white light-table contrasting bioluminescent emerald, turquoise, sapphire, and amber Petri specimens against matte-black anodized steel and machined brass.",
+    "diegetic_typography": "Peel-and-stick clinical thermal barcode lab stickers: 'NATURE HAS MEMORY' & 'MORPHIC // SAMPLE 94'."
+  },
+  {
+    "episode_number": 13,
+    "slug": "13-itzhak-bentov",
+    "name": "Itzhak Bentov",
+    "wing": "Wing I \u2014 Reality Hackers, Mystics & Esoteric Visionaries",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "from-atom-to-cosmos-itzhak-bentov-1978-360p",
+      "url": "https://archive.org/details/from-atom-to-cosmos-itzhak-bentov-1978-360p",
+      "file": "From Atom to Cosmos  Itzhak Bentov 1978_360p.mp4",
+      "title": "From Atom To Cosmos Itzhak Bentov 1978",
+      "mb": 229.6,
+      "length": "6482.8"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_01_bentov.jpg",
+    "physical_world": "1978 basement biomedical inventor's electronics workbench with overlapping translucent cyan architectural blueprint vellum, a clear glass torus coil, a swinging brass metronome pendulum, and red translucent acetate sine-wave rulers; footage plays inside a round phosphor-green oscilloscope bezel bolted into brushed steel.",
+    "color_theory": "Electric cyan drafting blueprint glow, emerald oscilloscope phosphor, deep cobalt shadow, brushed instrument steel, and hot-red declassified rubber-stamp ink.",
+    "diegetic_typography": "Translucent red-ink military dossier stamp 'DECLASSIFIED // 7.5 Hz' + crisp white-on-cyan technical drafting-template lettering 'STALKING THE WILD PENDULUM'."
+  },
+  {
+    "episode_number": 14,
+    "slug": "14-robert-anton-wilson",
+    "name": "Robert Anton Wilson",
+    "wing": "Wing I \u2014 Reality Hackers, Mystics & Esoteric Visionaries",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "youtube-KQRJ7mK4lZo",
+      "url": "https://archive.org/details/youtube-KQRJ7mK4lZo",
+      "file": "KQRJ7mK4lZo.mp4",
+      "title": "Robert Anton Wilson Explains Everything",
+      "mb": 838.5,
+      "length": "21780.13"
+    },
+    "archive_org_backups": [
+      {
+        "id": "T.LearyAndR.A.Wilson",
+        "url": "https://archive.org/details/T.LearyAndR.A.Wilson",
+        "file": "T. Leary and R. A. Wilson.mp4",
+        "title": "Timothy Leary and Robert Anton Wilson",
+        "mb": 649.3,
+        "length": "6600.6"
+      }
+    ],
+    "hero_frame_file": "n24_02_raw.jpg",
+    "physical_world": "1970s counterculture Risograph print-shop colliding with a vertical arcade pinball backglass featuring gleaming chrome steel bumpers, lit tungsten bulbs, red translucent casino dice (23), ripped zine clippings on clear acrylic risers, and a miniature Fnord warning bell; footage sits in the central backlit acrylic bonus window.",
+    "color_theory": "Arcade pinball magenta, high-voltage lemon-yellow, backlit turquoise backglass, warm tungsten bulb amber, and mirror-chrome specular highlights.",
+    "diegetic_typography": "Backlit amber segmented score-reel digits ('23 \u00b7 23 \u00b7 23') + layered Risograph sticker screenprint type 'MAYBE LOGIC' / 'REALITY TUNNEL'."
+  },
+  {
+    "episode_number": 15,
+    "slug": "15-philip-k-dick",
+    "name": "Philip K. Dick",
+    "wing": "Wing I \u2014 Reality Hackers, Mystics & Esoteric Visionaries",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "PhilipKDickSpeechExcerpts",
+      "url": "https://archive.org/details/PhilipKDickSpeechExcerpts",
+      "file": "PhilipKDick_1977_512kb.mp4",
+      "title": "Philip K Dick Speech Excerpts",
+      "mb": 21.1,
+      "length": "285.95"
+    },
+    "archive_org_backups": [
+      {
+        "id": "Rare_1979_Philip_K._Dick_interview_2011",
+        "url": "https://archive.org/details/Rare_1979_Philip_K._Dick_interview_2011",
+        "file": "Rare 1979 Philip K. Dick interview (2011).mp4",
+        "title": "Rare 1979 Philip K. Dick interview (2011)",
+        "mb": 635.0,
+        "length": "6888.04"
+      }
+    ],
+    "hero_frame_file": "n24_03_pkd.jpg",
+    "physical_world": "Sun-bleached 1970s Saul Bass geometric paperback cardstock flats layered with a mechanical Solari split-flap board, unspooled amber magnetic cassette/reel tape, and a yellow IBM Selectric typewritten manuscript sheet.",
+    "color_theory": "1970s Saul Bass studio daylight color theory \u2014 burnt tangerine, deep ultramarine, turquoise cardstock flats, warm amber magnetic tape reels, and canary-yellow Selectric paper.",
+    "diegetic_typography": "Mechanical Solari split-flap display ('SIMULATED REALITY') + yellow IBM Selectric typewritten manuscript header ('METZ // 1977')."
+  },
+  {
+    "episode_number": 16,
+    "slug": "16-grant-morrison",
+    "name": "Grant Morrison",
+    "wing": "Wing I \u2014 Reality Hackers, Mystics & Esoteric Visionaries",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "youtube-uXBePJ42kdE",
+      "url": "https://archive.org/details/youtube-uXBePJ42kdE",
+      "file": "uXBePJ42kdE.mp4",
+      "title": "Grant Morrison - Discussion of Magic - Omega Institute, 2005",
+      "mb": 64.3,
+      "length": "4885.78"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_04_morrison.jpg",
+    "physical_world": "Glasgow underground comic-and-stencil studio lightbox wall with three stacked laser-cut Perspex sigil stencils bolted on chrome hex standoffs casting multi-color shadows, glossy spray-paint droplets on foreground glass, and clear geometric sigil acetates; footage plays inside a jagged hand-cut acrylic aperture.",
+    "color_theory": "High-contrast punk screenprint palette \u2014 blinding acid-yellow, electric hot-magenta, process cyan Perspex overlays, ultramarine shadow, and stark gloss black.",
+    "diegetic_typography": "Aerosol stencil-cut lettering sprayed straight onto frosted glass ('HYPERSIGIL') + glossy embossed chrome sticker badge ('CHAOS MAGIC 101')."
+  },
+  {
+    "episode_number": 17,
+    "slug": "17-jacques-vallee",
+    "name": "Jacques Vall\u00e9e",
+    "wing": "Wing I \u2014 Reality Hackers, Mystics & Esoteric Visionaries",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "jacques-vallee-ufo-trinity-aliens-religions-consciousness",
+      "url": "https://archive.org/details/jacques-vallee-ufo-trinity-aliens-religions-consciousness",
+      "file": "Jacques Vall\u00e9e \uff02UFO, Trinity, Aliens, Religions, Consciousness\uff02 [XHsroufqesk].mp4",
+      "title": "Jacques Vall\u00e9e - UFO, Trinity, Aliens, Religions, Consciousness",
+      "mb": 811.8,
+      "length": "8620.42"
+    },
+    "archive_org_backups": [
+      {
+        "id": "jacques-vallee-ufos-and-the-case-against-extraterrestrial-origins",
+        "url": "https://archive.org/details/jacques-vallee-ufos-and-the-case-against-extraterrestrial-origins",
+        "file": "Jacques Vall\u00e9e, UFOs, and the Case against Extraterrestrial Origins - Think Anomalous.mp4",
+        "title": "Jacques Vall\u00e9e, UFOs, And The Case Against Extraterrestrial Origins - Think Anomalous",
+        "mb": 117.1,
+        "length": "1299.35"
+      }
+    ],
+    "hero_frame_file": "n24_05_vallee.jpg",
+    "physical_world": "1970s French astrophysicist's archival microfiche glass viewer layered with translucent emerald and sapphire acetate star-charts, vintage French silver-gelatin forest photography, crimson push-pins linked by signal-orange threads, and a heavy magnifying glass over an antique sky-ship woodcut.",
+    "color_theory": "Luminous emerald microfiche glass, deep French cobalt sky, blazing signal-orange trajectory threads, crimson dossier wax/pins, and crisp archival silver-white.",
+    "diegetic_typography": "Microfiche film header strip typography ('FILE 047 // CONTROL SYSTEM') + backlit frosted-glass grotesque ('THE TRICKSTER IN THE SKY')."
+  },
+  {
+    "episode_number": 18,
+    "slug": "18-aldous-huxley",
+    "name": "Aldous Huxley",
+    "wing": "Wing I \u2014 Reality Hackers, Mystics & Esoteric Visionaries",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "youtube-alasBxZsb40",
+      "url": "https://archive.org/details/youtube-alasBxZsb40",
+      "file": "alasBxZsb40.mp4",
+      "title": "Aldous Huxley interviewed by Mike Wallace : 1958 (Full)",
+      "mb": 155.9,
+      "length": "1692.46"
+    },
+    "archive_org_backups": [
+      {
+        "id": "aldous-huxley-the-dictatorship-of-the-future",
+        "url": "https://archive.org/details/aldous-huxley-the-dictatorship-of-the-future",
+        "file": "Aldous Huxley, The Dictatorship of The Future.mp4",
+        "title": "Aldous Huxley, The Dictatorship Of The Future",
+        "mb": 7.0,
+        "length": "166.93"
+      }
+    ],
+    "hero_frame_file": "n24_06_huxley.jpg",
+    "physical_world": "Sunlit clinical glass laboratory shelf uniting Huxley's 1958 B&W broadcast interview inside a central beveled crystal apothecary bell-jar surrounded by backlit blown-glass pharmacy bottles, suspended translucent gelatin capsules, and a crystal lens casting a spectral flare.",
+    "color_theory": "Stained-glass apothecary jewel tones (cobalt, emerald, ruby, saffron) refracting luminous liquid caustics across white marble and crisp high-contrast 1958 B&W broadcast film.",
+    "diegetic_typography": "Embossed metallic-foil apothecary prescription label ('DOSE // 1958') + Swiss-condensed title etched into the crystal shelf ('DOORS OF PERCEPTION')."
+  },
+  {
+    "episode_number": 19,
+    "slug": "19-john-c-lilly",
+    "name": "John C. Lilly",
+    "wing": "Wing II \u2014 Psychedelic, Neurological & Consciousness Pioneers",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "youtube-SoVqacUUQc8",
+      "url": "https://archive.org/details/youtube-SoVqacUUQc8",
+      "file": "SoVqacUUQc8.mp4",
+      "title": "John C. Lilly - The Center of the Cyclone",
+      "mb": 195.7,
+      "length": "2688.58"
+    },
+    "archive_org_backups": [
+      {
+        "id": "youtube-PZ9cJ5wFqrk",
+        "url": "https://archive.org/details/youtube-PZ9cJ5wFqrk",
+        "file": "PZ9cJ5wFqrk.mp4",
+        "title": "John C. Lilly - The Scientist - Subtitled",
+        "mb": 153.2,
+        "length": "1620.22"
+      }
+    ],
+    "hero_frame_file": "n24_07_lilly.jpg",
+    "physical_world": "Virgin Islands marine isolation-tank laboratory centered on a heavy bolted submarine clear-acrylic porthole filled with rippling turquoise saltwater caustics, braided yellow waterproof hydrophone cables, a glass sonar sphere, and clear-acetate dolphin echolocation spectrograms.",
+    "color_theory": "Caribbean aquamarine caustic light, abyssal Pacific indigo, blazing marine scuba-gear yellow, and specular chrome submarine bolts.",
+    "diegetic_typography": "Embossed yellow marine depth-gauge stencil ('TANK DEPTH \u00b7 00m') + backlit underwater caustic lettering ('CENTER OF THE CYCLONE')."
+  },
+  {
+    "episode_number": 20,
+    "slug": "20-timothy-leary",
+    "name": "Timothy Leary",
+    "wing": "Wing II \u2014 Psychedelic, Neurological & Consciousness Pioneers",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "Timothy_Leary_Archives_157.dv",
+      "url": "https://archive.org/details/Timothy_Leary_Archives_157.dv",
+      "file": "157_512kb.mp4",
+      "title": "Interview with Timothy Leary at home in the 1990's",
+      "mb": 65.5,
+      "length": "946.15"
+    },
+    "archive_org_backups": [
+      {
+        "id": "learydvd_5_guest_on_mtv",
+        "url": "https://archive.org/details/learydvd_5_guest_on_mtv",
+        "file": "learydvd_5.mp4",
+        "title": "Timothy Leary as Guest on MTV",
+        "mb": 214.4,
+        "length": "2158.76"
+      }
+    ],
+    "hero_frame_file": "n24_08_leary.jpg",
+    "physical_world": "Dieter Rams / Braun industrial design colliding with 1990s frosted clear, tangerine, and cobalt translucent polycarbonate exploded cyber-hardware exposing gold PCB traces, precision springs, and a burned iridescent CD-R.",
+    "color_theory": "Dieter Rams studio daylight \u00d7 late-1990s translucent polycarbonate \u2014 frosted clear acrylic, vivid Braun tangerine, cobalt blue, gleaming gold circuit traces, and clean studio white.",
+    "diegetic_typography": "Industrial polycarbonate chassis sticker ('CIRCUIT 08') + hand-scrawled black Sharpie marker directly on a burned CD-R ('THE NEW HARDWARE')."
+  },
+  {
+    "episode_number": 21,
+    "slug": "21-stanislav-grof",
+    "name": "Stanislav Grof",
+    "wing": "Wing II \u2014 Psychedelic, Neurological & Consciousness Pioneers",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "Stanislav_Grof",
+      "url": "https://archive.org/details/Stanislav_Grof",
+      "file": "grof_end_512kb.mp4",
+      "title": "Stanislav Grof on the World Psychedelic Forum",
+      "mb": 126.2,
+      "length": "1898.68"
+    },
+    "archive_org_backups": [
+      {
+        "id": "the-way-of-the-psychonaut-stanislav-grofs-journey-of-consciousness-2020",
+        "url": "https://archive.org/details/the-way-of-the-psychonaut-stanislav-grofs-journey-of-consciousness-2020",
+        "file": "The Way of the Psychonaut: Stanislav Grofs Journey of Consciousness (2020).mp4",
+        "title": "The Way Of The Psychonaut: Stanislav Grofs Journey Of Consciousness (2020)",
+        "mb": 801.5,
+        "length": "5241.5"
+      }
+    ],
+    "hero_frame_file": "n24_09_grof.jpg",
+    "physical_world": "Clinical light-desk holding a chrome spiral-bound transparent medical anatomy atlas whose five lifted clear-acetate overlays reveal luminous cobalt nervous-system trees, arterial crimson vessels, golden breathwork waves, and watercolor ink blooms around an oval viewing aperture.",
+    "color_theory": "Radiant clinical white light-table, arterial vermilion-crimson, cobalt nerve-blue, and iridescent gold-and-violet transparent ink blooms.",
+    "diegetic_typography": "Protruding right-edge medical plate index tabs ('PLATE I \u00b7 BREATH', 'PLATE II \u00b7 PSYCHE') + sharp modern editorial title ('MAP OF THE PSYCHE')."
+  },
+  {
+    "episode_number": 22,
+    "slug": "22-jiddu-krishnamurti",
+    "name": "Jiddu Krishnamurti",
+    "wing": "Wing II \u2014 Psychedelic, Neurological & Consciousness Pioneers",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "JidduKrishnamurtFreedomFromTheKnown",
+      "url": "https://archive.org/details/JidduKrishnamurtFreedomFromTheKnown",
+      "file": "Audiobook _ Freedom From The Known by Jiddu Krishnamurti.mp4",
+      "title": "Freedom From The Known by Jiddu Krishnamurti",
+      "mb": 395.2,
+      "length": "14898.02"
+    },
+    "archive_org_backups": [
+      {
+        "id": "Present_-_Huston_Smith_and_His_Interview_with_J._Krishnamurti",
+        "url": "https://archive.org/details/Present_-_Huston_Smith_and_His_Interview_with_J._Krishnamurti",
+        "file": "Present_-_Huston_Smith_and_His_Interview_with_J._Krishnamurti.mp4",
+        "title": "Present! - Huston Smith and His Interview with J. Krishnamurti",
+        "mb": 42.8,
+        "length": "435.7"
+      }
+    ],
+    "hero_frame_file": "n24_10_krishnamurti.jpg",
+    "physical_world": "Sunlit open-air Ojai / Rishi Valley architectural concrete-and-plaster pavilion with a suspended triangular beveled mirror hanging on hair-thin stainless tension cables alongside four floating angled prism-glass shards reflecting cobalt sky and silver-green eucalyptus leaves.",
+    "color_theory": "Blinding sunlit alabaster plaster, hyper-saturated California desert-sky cobalt, razor-sharp spectral prism flares, and liquid silver beveled mirror edges.",
+    "diegetic_typography": "Ultra-clean sandblasted frosted-glass lettering floating on a clear foreground acrylic pane: 'THE OBSERVER IS THE OBSERVED'."
+  },
+  {
+    "episode_number": 23,
+    "slug": "23-thich-nhat-hanh",
+    "name": "Thich Nhat Hanh",
+    "wing": "Wing II \u2014 Psychedelic, Neurological & Consciousness Pioneers",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "ThchNhtHnhBcChnAnLcWalkWithMe2017",
+      "url": "https://archive.org/details/ThchNhtHnhBcChnAnLcWalkWithMe2017",
+      "file": "Th\u00edch Nh\u1ea5t H\u1ea1nh - B\u01b0\u1edbc ch\u00e2n an l\u1ea1c - Walk with Me 2017.mp4",
+      "title": "Th\u00edch Nh\u1ea5t H\u1ea1nh B\u01b0\u1edbc Ch\u00e2n An L\u1ea1c Walk With Me 2017",
+      "mb": 557.3,
+      "length": "5637.18"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_11_thich.jpg",
+    "physical_world": "Rain-fresh sunlit Plum Village calligraphy press table featuring a backlit deckle-edge mulberry washi paper window over sky-blue light, real 3D rain droplets on foreground glass, pressed translucent lotus petals and skeletonized bodhi leaves in glass slides, and a wet black sumi ink brushstroke.",
+    "color_theory": "Morning sunlight cream washi, translucent lotus-petal magenta, backlit jade bodhi-leaf green, cerulean rain reflections, and glossy black sumi ink.",
+    "diegetic_typography": "Wet black sumi-ink modern brushwork paired with razor-sharp minimal spaced capitals: 'A CLOUD IN THIS PAPER'."
+  },
+  {
+    "episode_number": 24,
+    "slug": "24-oliver-sacks",
+    "name": "Oliver Sacks",
+    "wing": "Wing II \u2014 Psychedelic, Neurological & Consciousness Pioneers",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "OliverSacks_2009",
+      "url": "https://archive.org/details/OliverSacks_2009",
+      "file": "OliverSacks_2009.mp4",
+      "title": "Oliver Sacks: What hallucination reveals about our minds",
+      "mb": 125.5,
+      "length": "1128.32"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_12_sacks.jpg",
+    "physical_world": "Greenwich Village neurologist's hospital film-viewer light-wall clipped with translucent blue/cyan MRI brain-slice transparencies beside a clear-acrylic specimen tray holding Venetian glass marbles, iridescent bismuth crystals, a golden tuning fork, and bright clinical chart tabs.",
+    "color_theory": "Hospital-lightbox cobalt and cyan-blue, iridescent bismuth rainbow, blazing clinical chart-orange tabs, golden brass tuning fork, and crisp white backlight.",
+    "diegetic_typography": "Radiology film white-stencil corner imprint ('SCAN 09 // PERCEPTION') + warm contemporary editorial serif/sans headline ('REALITY IS HALLUCINATED')."
+  },
+  {
+    "episode_number": 25,
+    "slug": "25-carl-sagan",
+    "name": "Carl Sagan",
+    "wing": "Wing III \u2014 Cosmos, Fractals, Cybernetics & Mind Architecture",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "CosmosAPersonalVoyage",
+      "url": "https://archive.org/details/CosmosAPersonalVoyage",
+      "file": "1980 Cosmos (A Personal Voyage) - Ep 13 Who Speaks for Earth.ia.mp4",
+      "title": "Cosmos: A Personal Voyage (with Carl Sagan)",
+      "mb": 1000.0,
+      "length": "3734.36"
+    },
+    "archive_org_backups": [
+      {
+        "id": "episode-11-the-persistence-of-memory",
+        "url": "https://archive.org/details/episode-11-the-persistence-of-memory",
+        "file": "Episode 11 The Persistence of Memory.ia.mp4",
+        "title": "Cosmos PBS Carl Sagan",
+        "mb": 960.7,
+        "length": "3517.83"
+      }
+    ],
+    "hero_frame_file": "n24_13_sagan.jpg",
+    "physical_world": "1980 JPL / Cornell observatory console centered on a spinning engraved Voyager Golden Record beneath a ruby-tipped sapphire stylus, circular beveled telescope eyepiece video window, floating cobalt 35mm observatory star-plates, and a tiny translucent sapphire Pale Blue Dot marble.",
+    "color_theory": "Mirror-polished Voyager spun gold, deep observatory sapphire-cobalt, crisp cyan star-plate light, ruby stylus flare, and velvety obsidian contrast.",
+    "diegetic_typography": "Laser-engraved golden-record rim telemetry ('VOYAGER \u00b7 1977') + clean luminous spaced grotesque ('WE ARE STAR STUFF')."
+  },
+  {
+    "episode_number": 26,
+    "slug": "26-benoit-mandelbrot",
+    "name": "Benoit Mandelbrot",
+    "wing": "Wing III \u2014 Cosmos, Fractals, Cybernetics & Mind Architecture",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "BenoitMandelbrot_2010",
+      "url": "https://archive.org/details/BenoitMandelbrot_2010",
+      "file": "BenoitMandelbrot_2010.mp4",
+      "title": "Benoit Mandelbrot: Fractals and the art of roughness",
+      "mb": 113.4,
+      "length": "1026.53"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_14_mandelbrot.jpg",
+    "physical_world": "Architectural model-maker's drafting light-table stacked with 15 laser-cut layers of clear, turquoise, cobalt, and amber Perspex forming a 3D physical Mandelbrot coastline reef around a central beveled crystal-glass video aperture, flanked by brass dividers on a blue millimeter cutting mat.",
+    "color_theory": "Edge-lit turquoise acrylic, blazing sunset-amber Perspex, deep drafting-mat cobalt, brushed brass dividers, and crisp white technical gridlines.",
+    "diegetic_typography": "Etched clear-acrylic architectural scale legend ('SCALE 1:\u221e') + razor-sharp geometric sans ('THE GEOMETRY OF CHAOS')."
+  },
+  {
+    "episode_number": 27,
+    "slug": "27-buckminster-fuller",
+    "name": "Buckminster Fuller",
+    "wing": "Wing III \u2014 Cosmos, Fractals, Cybernetics & Mind Architecture",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "buckminsterfullereverythingiknow01",
+      "url": "https://archive.org/details/buckminsterfullereverythingiknow01",
+      "file": "01141.mp4",
+      "title": "Buckminster Fuller - Everything I Know - Part 1",
+      "mb": 51.2,
+      "length": "523.79"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_15_fuller.jpg",
+    "physical_world": "Sunlit 1960s mid-century architectural studio suspended with a floating tensegrity polyhedron of clear iridescent acrylic struts and steel tension cables, folded translucent cyan and vermilion Dymaxion icosahedron map panels, and a crystal-clear triangular geodesic video facet.",
+    "color_theory": "Mid-century International Orange studio sweep paired with crystal-clear iridescent acrylic, electric cyan, vermilion origami paper, and brushed aluminum.",
+    "diegetic_typography": "Mid-century architectural drafting stencil ('SYNERGETICS \u00b7 1975') + bold white dimensional Futura-style block letters ('SPACESHIP EARTH')."
+  },
+  {
+    "episode_number": 28,
+    "slug": "28-claude-shannon",
+    "name": "Claude Shannon",
+    "wing": "Wing III \u2014 Cosmos, Fractals, Cybernetics & Mind Architecture",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "1952-claude-shannon-theseus-bell-labs",
+      "url": "https://archive.org/details/1952-claude-shannon-theseus-bell-labs",
+      "file": "1952 Claude Shannon Theseus Bell Labs .mp4",
+      "title": "1952 Claude Shannon Theseus Bell Labs",
+      "mb": 29.4,
+      "length": "315.72"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_16_shannon.jpg",
+    "physical_world": "1952 Bell Labs seafoam-enamel electromechanical relay cabinet fitted with an 8-screw brass inspection viewer, matte Bakelite knobs, braided cloth jumper cords, a modular brass learning maze with mechanical mouse Theseus, and perforated punched ticker-tape.",
+    "color_theory": "1952 Bell Labs studio daylight industrial palette \u2014 seafoam enamel steel, brushed brass, matte-black Bakelite, signal-red and cobalt cloth jumper cords, and ivory ticker-tape.",
+    "diegetic_typography": "Riveted enamel cabinet nameplate ('INFORMATION \u00b7 1952') + perforated paper punched ticker-tape ribbon ('BIT BY BIT')."
+  },
+  {
+    "episode_number": 29,
+    "slug": "29-douglas-engelbart",
+    "name": "Douglas Engelbart",
+    "wing": "Wing III \u2014 Cosmos, Fractals, Cybernetics & Mind Architecture",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "motherofalldemos_reel1",
+      "url": "https://archive.org/details/motherofalldemos_reel1",
+      "file": "VIDEO_TS/VTS_01_2.mp4",
+      "title": "The Mother of All Demos (Reel 1)",
+      "mb": 89.3,
+      "length": "895.23"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_17_engelbart.jpg",
+    "physical_world": "1968 Mother of All Demos San Francisco presentation console featuring the original hand-carved wooden prototype mouse (with red button) and 5-key ivory-and-steel chorded keyset beneath three stacked green-tinted optical glass vector panes framing Engelbart's 1968 headset footage.",
+    "color_theory": "Crisp vector phosphor-green, blueprint cobalt studio desk, natural warm carved wood with signal-red push button, ivory keys, and smoked optical glass.",
+    "diegetic_typography": "Vector-drawn green wireframe line lettering ('DEC 9 \u00b7 1968') + bold backlit white sans ('AUGMENTING THE MIND')."
+  },
+  {
+    "episode_number": 30,
+    "slug": "30-douglas-hofstadter",
+    "name": "Douglas Hofstadter",
+    "wing": "Wing III \u2014 Cosmos, Fractals, Cybernetics & Mind Architecture",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "analogy-as-the-core-of-cognition",
+      "url": "https://archive.org/details/analogy-as-the-core-of-cognition",
+      "file": "Analogy as the Core of Cognition.mp4",
+      "title": "Douglas Hofstadter: Analogy as the Core of Cognition",
+      "mb": 208.8,
+      "length": "4117"
+    },
+    "archive_org_backups": [
+      {
+        "id": "douglas-hofstadter-the-nature-of-categories-and-concepts",
+        "url": "https://archive.org/details/douglas-hofstadter-the-nature-of-categories-and-concepts",
+        "file": "Douglas Hofstadter - The Nature of Categories and Concepts.mp4",
+        "title": "Douglas Hofstadter: The Nature of Categories and Concepts",
+        "mb": 517.9,
+        "length": "5355.24"
+      }
+    ],
+    "hero_frame_file": "n24_18_hofstadter.jpg",
+    "physical_world": "Playful G\u00f6del-Escher-Bach cognitive-science study desk anchored by a transparent hot-coral and cobalt optical mirror cube creating infinite recursive reflections of Hofstadter's footage, surrounded by interlocking translucent Escher staircase blocks, ceramic letterpress domino tiles, and brass treble-clef weights.",
+    "color_theory": "Hot coral-vermilion, deep optical sapphire, vivid cyan tabletop sweep, mirror-chrome infinite reflections, and crisp black-and-white ceramic letterpress.",
+    "diegetic_typography": "Glossy raised 3D acrylic mirrored/ambigram block letters ('I AM A STRANGE LOOP') + stamped archival library card tab ('GEB // RECURSION')."
+  },
+  {
+    "episode_number": 31,
+    "slug": "31-roger-penrose",
+    "name": "Roger Penrose",
+    "wing": "Wing III \u2014 Cosmos, Fractals, Cybernetics & Mind Architecture",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "The_Emperors_New_Mind_Roger_Penrose_-_VHS_rip",
+      "url": "https://archive.org/details/The_Emperors_New_Mind_Roger_Penrose_-_VHS_rip",
+      "file": "The_Emperors_New_Mind_Roger_Penrose_-_VHS_rip.mp4",
+      "title": "The Emperor's New Mind (Roger Penrose) VHSRip",
+      "mb": 284.1,
+      "length": "2874.06"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_19_penrose.jpg",
+    "physical_world": "Oxford mathematical desk fused with a backlit stained-glass studio filled with silver-soldered translucent Penrose kite-and-dart glass tiles (several elevated on clear acrylic risers for 3D parallax), a beveled hexagonal crystal video tile, a clear glass Penrose tribar, and hand-chalked slate.",
+    "color_theory": "Sunlit stained-glass jewel triad \u2014 sapphire, emerald, magenta, and molten amber-gold edged in silver solder against deep Oxford slate indigo.",
+    "diegetic_typography": "Silver-soldered architectural glass-plate lettering ('THE NON-COMPUTABLE MIND') + etched brass index plate ('APERIODIC \u00b7 1989')."
+  },
+  {
+    "episode_number": 32,
+    "slug": "32-iain-mcgilchrist",
+    "name": "Iain McGilchrist",
+    "wing": "Wing III \u2014 Cosmos, Fractals, Cybernetics & Mind Architecture",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "Iain_McGilchrist_-_The_Divided_Brain_and_the_Making_of_the_Western_World",
+      "url": "https://archive.org/details/Iain_McGilchrist_-_The_Divided_Brain_and_the_Making_of_the_Western_World",
+      "file": "Iain_McGilchrist_-_The_Divided_Brain_and_the_Making_of_the_Western_World.mp4",
+      "title": "Iain McGilchrist - The Divided Brain and the Making of the Western World",
+      "mb": 94.6,
+      "length": "1931.2"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_20_mcgilchrist.jpg",
+    "physical_world": "Split-material vertical diptych shadowbox cleanly divided down the center seam: left side cold anodized aluminum peg-grid, metric rulers, barcode tags, and bagged mechanical gears; right side luminous wet cobalt/vermilion oil paint on glass, sunlit amber resin holding a live emerald fern, and an iridescent songbird wing crossing the boundary.",
+    "color_theory": "Deliberate hemispheric split \u2014 stark anodized silver, sterile gray, and signal-red grid colliding with sunlit turquoise, vermilion, emerald, and molten gold.",
+    "diegetic_typography": "Left-side clinical thermal barcode font ('THE EMISSARY') colliding across the center glass seam with right-side hand-brushed gilded glass lettering ('THE MASTER')."
+  },
+  {
+    "episode_number": 33,
+    "slug": "33-ursula-k-le-guin",
+    "name": "Ursula K. Le Guin",
+    "wing": "Wing IV \u2014 Mythmakers, Visionary Filmmakers & Sonic Architects",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "Ursula_K._Le_Guin_reads_from_The_Wizard_of_Earthsea",
+      "url": "https://archive.org/details/Ursula_K._Le_Guin_reads_from_The_Wizard_of_Earthsea",
+      "file": "Ursula_K._Le_Guin_reads_from_The_Wizard_of_Earthsea.mp4",
+      "title": "Ursula K. Le Guin reads from \"The Wizard of Earthsea\"",
+      "mb": 419.5,
+      "length": "4239.11"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_21_leguin.jpg",
+    "physical_world": "Pacific Northwest writer's studio chart table built from six stacked bathymetric layers of frosted seafoam, turquoise, and sapphire glass forming backlit Earthsea archipelago islands, tumbled sea-glass pebbles, a gold fountain-pen nib with ultramarine ink, clear-vellum rune slips, and a brass ship's compass bezel framing her reading footage.",
+    "color_theory": "Backlit Oregon-coast sea-glass turquoise, seafoam green, deep Pacific cobalt, gleaming antique brass, ultramarine fountain ink, and pearl white.",
+    "diegetic_typography": "Gold-leaf calligraphic display capitals paired with sharp modern bookplate sans: 'SPEAK THE TRUE NAME'."
+  },
+  {
+    "episode_number": 34,
+    "slug": "34-werner-herzog",
+    "name": "Werner Herzog",
+    "wing": "Wing IV \u2014 Mythmakers, Visionary Filmmakers & Sonic Architects",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "Werner_Herzog_Part_2_The_Lecture",
+      "url": "https://archive.org/details/Werner_Herzog_Part_2_The_Lecture",
+      "file": "werner2_512kb.mp4",
+      "title": "Werner Herzog, Part 2: The Lecture",
+      "mb": 8.9,
+      "length": "129.69"
+    },
+    "archive_org_backups": [
+      {
+        "id": "youtube-3FzU2psceHk",
+        "url": "https://archive.org/details/youtube-3FzU2psceHk",
+        "file": "3FzU2psceHk.mp4",
+        "title": "Henry Rollins interviews Werner Herzog (2006) - swe subtitles",
+        "mb": 44.7,
+        "length": "458.96"
+      }
+    ],
+    "hero_frame_file": "n24_22_herzog.jpg",
+    "physical_world": "Heavy-metal 35mm cinema editing suite centered on an illuminated Moviola steel film-viewer gate with machined sprocket clamps, crinkled magma-orange and tropical-emerald theatrical lighting gels, glowing crimson celluloid strips, and a glass dome enclosing a miniature riverboat atop black volcanic basalt.",
+    "color_theory": "Brutalist theatrical contrast \u2014 volcanic magma-orange gel, tropical jungle-emerald gel, obsidian basalt black, tungsten amber, and cold machined gunmetal steel.",
+    "diegetic_typography": "Bold white cinema clapperboard grease-pencil & stamped German DIN grotesque ('ECSTATIC TRUTH') + 35mm film edge-code ('REEL 01 // HERZOG')."
+  },
+  {
+    "episode_number": 35,
+    "slug": "35-brian-eno",
+    "name": "Brian Eno",
+    "wing": "Wing IV \u2014 Mythmakers, Visionary Filmmakers & Sonic Architects",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "vts-01-1_20210125_1659",
+      "url": "https://archive.org/details/vts-01-1_20210125_1659",
+      "file": "VIDEO_TS/VTS_01_3.mp4",
+      "title": "Brian Eno - 1980-01-31 - UC Santa Cruz (Lecture) + KQED San Diego TV Video West Hotel Interview (Unknown Date)",
+      "mb": 123.6,
+      "length": "1286.79"
+    },
+    "archive_org_backups": [],
+    "hero_frame_file": "n24_23_eno.jpg",
+    "physical_world": "1980 sonic laboratory centered on a brushed-anodized EMS VCS3 modular synthesizer pin-matrix studded with translucent colored patch pins, coiled turquoise and tangerine silicone patch cables, three fanned jet-black Oblique Strategies prompt cards, and a backlit frosted-acrylic studio monitor bay.",
+    "color_theory": "Brushed industrial silver, gallery white, gloss black Oblique Strategies cards, and crisp Bauhaus-like synth-patch accents (turquoise, tangerine, signal-red, yellow).",
+    "diegetic_typography": "Silk-screened anodized synthesizer faceplate legends ('GENERATIVE // 1980') + crisp gallery-print card typography ('SYSTEMS THAT SURPRISE YOU')."
+  },
+  {
+    "episode_number": 36,
+    "slug": "36-john-cage",
+    "name": "John Cage",
+    "wing": "Wing IV \u2014 Mythmakers, Visionary Filmmakers & Sonic Architects",
+    "status": "hero_frame_ready",
+    "archive_org_primary": {
+      "id": "CTC_1989_08_20_V_c2",
+      "url": "https://archive.org/details/CTC_1989_08_20_V_c2",
+      "file": "ctc_1989_08_20_V_c2_6333-34_edit.mp4",
+      "title": "Composer to Composer Festival 1989: John Cage and Conlon Nancarrow in Conversation",
+      "mb": 474.1,
+      "length": "5115.86"
+    },
+    "archive_org_backups": [
+      {
+        "id": "john_cage_perugia_1992_last_interview",
+        "url": "https://archive.org/details/john_cage_perugia_1992_last_interview",
+        "file": null,
+        "title": "John Cage \u2014 1992 Perugia Last Interview",
+        "mb": null,
+        "length": null
+      }
+    ],
+    "hero_frame_file": "n24_24_cage.jpg",
+    "physical_world": "Sunlit New York avant-garde loft prepared-piano harp overlaid with three overlapping clear-acetate Fontana Mix graphic-score sheets (black ink curves, vermilion dots, cobalt time-grids), three translucent emerald-and-gold glass I Ching coins mid-toss, brass screws tucked between copper piano strings, and a beveled clear acrylic lens framing Cage's footage.",
+    "color_theory": "Radiant sunlit loft white, gleaming copper-and-gold grand piano strings, Bauhaus graphic-score cobalt and vermilion ink, and translucent emerald glass coins.",
+    "diegetic_typography": "1960s avant-garde concert-program Swiss grotesque printed directly onto the floating top clear acetate sheet: '4'33\" // EVERYTHING IS MUSIC'."
+  }
+]

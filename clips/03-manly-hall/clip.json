@@ -1,0 +1,79 @@
+{
+  "episode_number": 3,
+  "slug": "03-manly-hall",
+  "series": "archive-legends",
+  "speaker": "Manly P. Hall",
+  "title": "THE MIND THAT WE KNOW IS NOT THE MIND (Corpus Hermeticum — The Divine Pymander)",
+  "status": "rendered",
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "puppet_fps_range": [
+    8,
+    10
+  ],
+  "source": {
+    "archive_org_id": "HermesDoctrines",
+    "archive_org_url": "https://archive.org/details/HermesDoctrines",
+    "download_url": "https://archive.org/download/HermesDoctrines/Manly%20P.%20Hall%20-%20Doctrines%20of%20Hermes%20Trismegistus%20%281958%29.mp4",
+    "filename": "Manly P. Hall - Doctrines of Hermes Trismegistus (1958).mp4",
+    "lecture_title": "Seminar Series: Hermes Trismegistus — Lecture 5: The Principal Text, 'The Divine Pymander' (The Shepherd of Men — The Mystery of Universal Mind)",
+    "recording_date": "1958-06-01",
+    "recording_location": "Philosophical Research Society, Los Angeles, CA",
+    "restoration_note": "Restored audio (Manly Hall Society archive); RMS -16.8 dB, Peak -0.3 dB, crisp voice intelligibility.",
+    "media_type": "audio-lecture-with-nb3-puppet",
+    "live_video_verified": false,
+    "visual_inspection_note": "Inspected 3 frames (1s, 30s, 58s) from clip_raw.mp4 and 7 archive.org Manly P. Hall video items (HermesDoctrines, PythagoreanNumberTheory, PyramidInitiation, 33rd Degree Freemason, Easter 1986, Kabbalah Pt 3, Illusion of Time). All are restored PRS archival audio recordings over static title/illustration slides. Therefore Episode #03 uses an expressive multi-frame NB3 archival portrait puppetry rig behind the leaded beveled glass of the approved curio cabinet."
+  },
+  "timing": {
+    "start_sec": 28254.12,
+    "end_sec": 28314.80,
+    "duration_sec": 60.68,
+    "start_hms": "07:50:54.120",
+    "end_hms": "07:51:54.800",
+    "last_spoken_word_sec": 60.38,
+    "word_count": 116
+  },
+  "transcript_hook_quote": "The mind that we know is not the Mind. That what we call the source of thought is simply an aggregate of physical faculties and powers within us. That what we call the thinker is not the Thinker. What we call reason is not the Reason with a capital R. What we call the God concept is not the true God concept. That what we are trying to define and defile in the very process is utterly beyond us. An incredible thing that in its first impact terrifies and brings us to our knees, beseeching it to conceal something of its radiance from us, because it is beyond our knowledge and beyond our power to endure.",
+  "opening_hook_line": "The mind that we know is not the Mind.",
+  "hero_keyframe_approved": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/leg2_03_manly_hall.jpg",
+  "scratch_media_dir": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/",
+  "files": {
+    "words_json": "clips/03-manly-hall/words.json",
+    "subtitles_kinetic_srt": "clips/03-manly-hall/subtitles-kinetic.srt",
+    "beat_sheet": "clips/03-manly-hall/beat-sheet.md",
+    "nb3_asset_plan": "clips/03-manly-hall/nb3-asset-plan.md",
+    "hyperframes_index": "clips/03-manly-hall/hyperframes_index.html"
+  },
+  "structure": {
+    "archetype": "accelerating-curio-disassembly-to-optical-overload-to-shutter-blackout",
+    "non_freytag_rationale": "Rejects slow exposition. Opens mid-surge at 0.00s as the brass curio cabinet latch snaps open and Manly Hall's sepia portrait turns and blinks behind leaded beveled glass. Drives a staccato 5-negation percussion tour through physical museum drawers, swappable brass plaques, dip-pen vellum strike-throughs, and crimson wax seals (0–39s); ruptures the velvet cabinet back-wall at 40s into a sunlit 3D copperplate celestial engraving + optical quartz prism dispersion overload (40–49s); then executes an abrupt mechanical de-escalation as a velvet-lined brass museum shutter drops closed over the radiance (50–60.68s), clicking into a seamless loop back to 0.00s."
+  },
+  "palette_and_materiality": {
+    "zero_neon_rule": true,
+    "materials": [
+      "Brushed solid museum brass with slotted screws and dome rivets",
+      "Deep midnight navy-blue velvet cabinet lining",
+      "Beveled leaded museum glass with gallery-window daylight sheen",
+      "Backlit cathedral stained-glass Sephirot cabochons (aquamarine, sapphire, amethyst, ruby-crimson)",
+      "Iridescent emerald jewel-beetle elytra mosaic & crimson cloisonné Tudor rose",
+      "Engraved antique brass pocket astrolabe & turned plumb bob",
+      "Faceted emerald-amethyst quartz crystal prism with natural optical spectral dispersion",
+      "Cream cotton-rag museum index cards, iron-gall & cinnabar dip-pen ink, hot crimson sealing wax",
+      "Prussian-blue & 24k gold-leaf 17th-century copperplate celestial folio engraving"
+    ]
+  },
+  "style_blend": [
+    "Bespoke Physical Museum Curio Cabinet (Brushed Brass & Midnight Velvet)",
+    "Terry Gilliam / LittleBigPlanet Tactile 8–10 fps NB3 Archival Portrait Puppetry",
+    "Bolt Cinebot 60 fps 3D Parallax Drawer & Compartment Glides",
+    "Diegetic Museum Typography (Swappable Enameled Brass Plaques, Live Dip-Pen Strike-Throughs, Crimson Wax Seals)",
+    "Optical Glass & Stained-Glass Cathedral Light Refraction (Zero Neon)"
+  ],
+  "nb3_assets_queued": 11
+}

@@ -1,0 +1,80 @@
+{
+  "episode_number": 1,
+  "slug": "01-alan-moore",
+  "title": "MAGIC IS LANGUAGE: Why Alan Moore Declared Himself a Magician at 40",
+  "speaker": "Alan Moore",
+  "source": {
+    "provider": "archive.org",
+    "item_id": "youtube-MFHn-HzacxY",
+    "title": "The Mindscape of Alan Moore (2005, Dir. DeZ Vylenz)",
+    "filename": "MFHn-HzacxY.mp4",
+    "url": "https://archive.org/download/youtube-MFHn-HzacxY/MFHn-HzacxY.mp4",
+    "item_page": "https://archive.org/details/youtube-MFHn-HzacxY",
+    "backup_item_id": "vhsvault_Alan_Moore_Interview",
+    "native_resolution": "640x360",
+    "native_fps": 23.98
+  },
+  "start_sec": 1600.8,
+  "end_sec": 1654.8,
+  "duration_sec": 54.0,
+  "speech_end_sec": 52.4,
+  "start_hms": "00:26:40.80",
+  "end_hms": "00:27:34.80",
+  "hook_quote": "On my 40th birthday, rather than merely bore my friends by having anything as mundane as a midlife crisis, I decided it might be more interesting to actually terrify them by going completely mad and declaring myself to be a magician.",
+  "full_transcript": "On my 40th birthday, rather than merely bore my friends by having anything as mundane as a midlife crisis, I decided it might be more interesting to actually terrify them by going completely mad and declaring myself to be a magician. This had been something that had been coming for a while. It seemed to be a logical end step in my career as a writer. And the problem is that with magic, being, in many respects, a science of language, you have to be very careful what you say. Because if you suddenly declare yourself to be a magician without any knowledge of what that entails, then one day you are likely to wake up and to discover that that is exactly what you are.",
+  "aspect_ratio": "9:16",
+  "resolution_master": "2160x3840",
+  "fps_timeline": 60,
+  "fps_nb3_puppetry": "6-12",
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "structure": "deadpan-to-print-overload-to-deadpan-snap",
+  "bespoke_physical_world": "Watchmen 9-panel Bristol-board comic pop-up on matte charcoal drafting table with misaligned CMYK printing-film acetates, hand-torn paper depth rips, non-photo blue editorial pencil marginalia, crowquill comic lettering, flaming lithograph tarot cards, coiled emerald Glycon serpent, and crosshatched violet Victorian London spires.",
+  "palette": {
+    "drafting_board_charcoal": "#1C1E21",
+    "bristol_board_white": "#F4F1EA",
+    "india_ink_black": "#111214",
+    "process_vermilion": "#E23D28",
+    "halftone_rose_magenta": "#D9468F",
+    "litho_process_cyan": "#1FA3D4",
+    "offset_warm_gold": "#E8B931",
+    "glycon_emerald": "#2B9E5A",
+    "victorian_violet": "#5B4B8A",
+    "non_photo_blue_pencil": "#5AA9E6"
+  },
+  "style_blend": [
+    "watchmen-9-panel-comic-popup",
+    "cmyk-acetate-misregistration",
+    "editorial-drafting-table-craft",
+    "paper-rip-mixed-media-collage",
+    "nb3-stop-motion-puppetry",
+    "speed-ramp-z-axis-dive",
+    "deadpan-to-brainrot-to-deadpan"
+  ],
+  "hero_keyframe_ref": "leg2_01_alan_moore.jpg",
+  "files": {
+    "words_json": "clips/01-alan-moore/words.json",
+    "kinetic_srt": "clips/01-alan-moore/subtitles-kinetic.srt",
+    "beat_sheet": "clips/01-alan-moore/beat-sheet.md",
+    "nb3_asset_plan": "clips/01-alan-moore/nb3-asset-plan.md",
+    "hyperframes_index": "clips/01-alan-moore/hyperframes_index.html"
+  },
+  "footage_verification": {
+    "verified_stills": [
+      "frame_01.jpg (t=3.0s — Thoth Tarot 'The Magus' card dissolving directly into Alan Moore's face)",
+      "frame_02.jpg (t=16.0s — crisp talking-head close-up, direct eye contact, 'The Magus' card angled behind shoulder)",
+      "frame_03.jpg (t=33.0s — dead-center symmetrical portrait over Enochian geometric letter grid)",
+      "frame_04.jpg (t=48.0s — tight lean-in close-up, piercing stare over antique occult seals)"
+    ],
+    "on_camera_coverage_pct": 94,
+    "notes": "Zero awkward mid-sentence B-roll cuts; continuous hypnotic direct-to-lens delivery from 0:02.5 through 0:53.0."
+  },
+  "nb3_assets_queued": {
+    "asset_slots": 10,
+    "discrete_files": 16
+  },
+  "status": "rendered"
+}

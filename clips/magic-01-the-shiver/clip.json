@@ -1,0 +1,118 @@
+{
+  "slug": "magic-01-the-shiver",
+  "episode": 1,
+  "series": "magic",
+  "title": "THE SHIVER: The Mufasa Effect / Frisson / Numinosum",
+  "source_slug": "original-narration-steven",
+  "narration_by": "stevencasteel",
+  "duration_target_sec": 60,
+  "start_sec": 0.0,
+  "end_sec": 60.0,
+  "aspect_ratio": "9:16",
+  "resolution_master": "2160x3840",
+  "fps_timeline": 60,
+  "fps_nb3_puppetry": "6-12",
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "structure": "cold-cut-seamless-spiral-loop",
+  "loop_seam": {
+    "outro_line": "...you don't even believe in magic until someone whispers the right word, and—",
+    "intro_line": "—THAT shiver right behind your collarbones. You didn't ask for it.",
+    "visual_seam": "M6 extreme 16mm macro of the 65yo Indonesian elder's eye dilating with the roaring lion + lightning reflected in his iris snaps on a 1-frame blinding white flash straight back into M1's rain-drenched elder + roaring storm lion."
+  },
+  "style_blend": [
+    "natgeo-cinema-realism",
+    "liquid-gel-velocity",
+    "3d-blender-medical-hud",
+    "littlebigplanet-tactile-craft",
+    "frutiger-aero-2007",
+    "polished-brainrot-vhs-chrome",
+    "anime-op-impact-frame"
+  ],
+  "moments": [
+    {
+      "id": "M1",
+      "name": "Cold-Cut Storm Hook",
+      "start_sec": 0.0,
+      "end_sec": 4.0,
+      "palette": ["#1B1464", "#00E5FF", "#FF9100"],
+      "palette_names": ["Electric Indigo", "Electric Cyan", "Molten Amber"],
+      "style": "NatGeo Cinema + Liquid-Gel Velocity",
+      "text_overlay": "FRISSON · 0.3s",
+      "typography_medium": "Translucent 2007 Aqua-glass floating UI pill",
+      "casting": "Weathered 65yo Indonesian elder man + photorealistic NatGeo roaring lion",
+      "storyboard_frame": "sb_01_m1.jpg"
+    },
+    {
+      "id": "M2",
+      "name": "Clinical Brain-Scan Shock Cut",
+      "start_sec": 8.0,
+      "end_sec": 15.0,
+      "palette": ["#F8FAFC", "#7DD3FC", "#E11D48"],
+      "palette_names": ["Blinding Hospital White", "Ice Blue", "Surgical Crimson"],
+      "style": "Clean 3D Blender Medical Visualization + Tracked Vector HUD",
+      "text_overlay": "PILOERECTION // VAGUS NERVE",
+      "typography_medium": "Crisp surgical vector telemetry hairlines pinned in 3D space",
+      "casting": "Translucent 3D frosted-glass anatomical human silhouette (non-racialized)",
+      "storyboard_frame": "sb_01_m2.jpg"
+    },
+    {
+      "id": "M3",
+      "name": "Childhood Shadow-Puppet Myth",
+      "start_sec": 19.0,
+      "end_sec": 28.0,
+      "palette": ["#FF6B00", "#FF3E6C", "#00D2D3"],
+      "palette_names": ["Warm Tangerine", "Hot Coral", "Electric Turquoise"],
+      "style": "LittleBigPlanet Tactile Felt & Cardboard Toy Theater",
+      "text_overlay": null,
+      "typography_medium": "NONE (pure visual breather)",
+      "casting": "Joyful wide-eyed 10yo Javanese boy + stitched-felt lion & hyena stick puppets",
+      "storyboard_frame": "sb_01_m3.jpg"
+    },
+    {
+      "id": "M4",
+      "name": "Pure Frutiger Aero Acoustic Chamber",
+      "start_sec": 31.0,
+      "end_sec": 40.0,
+      "palette": ["#00D4FF", "#00C875", "#E0F7FA"],
+      "palette_names": ["Sunlit Aqua", "Luminous Emerald", "Iridescent Crystal"],
+      "style": "Pure 2007 Frutiger Aero Glossy Gel & Water Caustics",
+      "text_overlay": null,
+      "typography_medium": "NONE (pure visual breather)",
+      "casting": "None (pure floating architectural liquid-glass acoustic sanctuary)",
+      "storyboard_frame": "sb_01_m4.jpg"
+    },
+    {
+      "id": "M5",
+      "name": "Polished Mystic Brainrot Overload",
+      "start_sec": 43.0,
+      "end_sec": 51.0,
+      "palette": ["#6D28D9", "#A3FF12", "#FF0099"],
+      "palette_names": ["Electric Ultraviolet", "Acid Lime", "Hot Magenta"],
+      "style": "Polished Brainrot + VHS RGB Glitch + 3D Chrome",
+      "text_overlay": "SAY IT AGAIN!!",
+      "typography_medium": "Extruded 3D chrome & acid-lime metallic bubble lettering bursting out of a shattered Aqua-glass popup",
+      "casting": "Classical white Greek marble statue bust",
+      "storyboard_frame": "sb_01_m5.jpg"
+    },
+    {
+      "id": "M6",
+      "name": "Seamless Loop Snap",
+      "start_sec": 54.0,
+      "end_sec": 60.0,
+      "palette": ["#050508", "#FFD700", "#F0F9FF"],
+      "palette_names": ["Pitch Obsidian Black", "Blinding Gold", "Glacial White"],
+      "style": "Anime OP Extreme Macro Impact Frame",
+      "text_overlay": null,
+      "typography_medium": "NONE (pure visceral impact snap into M1)",
+      "casting": "Extreme 16mm macro eye of the 65yo Indonesian elder from M1",
+      "storyboard_frame": "sb_01_m6.jpg"
+    }
+  ],
+  "status": "scripted",
+  "storyboard_path": "clips/magic-01-the-shiver/storyboard.md",
+  "notes": "Episode 01 of the Magic series. Zero brown parchment/scrapbook anywhere; every consecutive moment violently jumps both visual medium and color palette."
+}

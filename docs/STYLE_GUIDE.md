@@ -1,53 +1,68 @@
 # Visual & Editing Style Guide
 
-**clip-forge** produces **~60-second vertical videos** (9:16 for YouTube Shorts, TikTok, and X) under **@stevencasteel**.
+**clip-forge** produces **~60-second vertical videos** (9:16 for YouTube Shorts, TikTok, and X) under **@stevencasteel** — **built specifically to stop a thumb dead on a phone screen in 0.3 seconds**.
 
-## Core Creative Direction
+## Aesthetic North Stars (Baseline Inspiration — NEVER a Cookie-Cutter Template!)
 
-The goal is **not** to copy a single template—it's to **fuse high-retention modern editing styles into an original, tactile aesthetic**:
+After multi-wave look-dev, we locked in the core **@stevencasteel** aesthetic principles — inspired by our breakthrough `T04` (Analog CRT + Crinkled Stage Cellophane) and `T03` (Concentric Depth Cutouts) benchmarks, while **inventing a fresh, bespoke physical graphic-design world for every new subject/video** so pieces never look stamped from the same template:
 
-1. **Photorealistic & Real-Looking Imagery First:** Lean heavily into crisp, real-looking generated images (transparent up to 8K assets from **Nano Banana 3** via AI Studio) and authentic archival/historical imagery rather than generic procedural vector graphics.
-2. **Living Collages Around Real Footage:** Anchor clips around real footage of the speaker (e.g., Terence McKenna) while animated cutouts, transforming objects, textures, and special effects orbit, morph, and react around them in sync with their words.
-3. **Expanding Intellectual Universe:** Start with Terence McKenna, then branch outward into the thinkers, texts, and ideas he references (Carl Jung, William Blake, John Dee, Giordano Bruno, Marshall McLuhan, Alfred North Whitehead, Philip K. Dick, Aldous Huxley, etc.) and beyond.
+1. **Bespoke Physical World Per Piece (Anti-Template Rule):** Never clone the same CRT bezel, ring layout, or title-bar recipe across different subjects! Match the physical medium and graphic-design tradition to the subject — e.g., a backlit 35mm photographer's lightbox + brass loupe, a suspended brass-wire Calder mobile, vertical Super-8 celluloid strips with glass cabochons, a Swiss-Pop broadcast switcher, a Japanese sliding shoji screen with water caustics, or a 3D theater proscenium stage.
+2. **Graphic-Design-School Craft & Tactile Skeuomorphism (ZERO Recurring Neon / Cheesy AI Cyberpunk!):**
+   - **Ban the AI neon/cyberpunk reflex.** Do NOT default to dark rooms with glowing lasers, blacklights, or neon-magenta/cyan sci-fi clichés.
+   - Shoot in **crisp studio daylight, gallery strobes, sunlit plaster, warm architectural light, or deliberate theatrical spots** using real physical materiality: painted wood, frosted/tinted acrylic, crinkled stage cellophane, molded Bakelite, glazed ceramic, brass, embossed foil, linen bookcloth, Risograph ink, glass refraction, letterpress metal, and cut paper.
+   - Ditch muted PBS/NPR/Vox brown parchment in favor of **strong, deliberate color theory** (Josef Albers, Saul Bass, Dieter Rams, Luis Barragán, Ikko Tanaka, Wim Crouwel, Memphis Milano — bold split-complementary, triadic, Bauhaus primaries, Klein blue + saffron + chalk, vermilion + celadon + lacquer black, chartreuse + plum + terracotta).
+3. **Production-First 4-Layer Animatable Architecture (Built to Actually Render as Video):** Every hero frame MUST be designed up front so it decomposes cleanly into four real production layers:
+   - **Live Archival Footage Layer:** Clean, crisp physical mask/window/cutout where `archive.org` video plays without warping artifacts.
+   - **3D / Parallax Depth Stack:** Discrete foreground/midground/background planes (Blender 3D geometry, Remotion 3D transforms, or Z-axis camera pushes at 60 fps).
+   - **NB3 Puppeted & Animated Stills:** Physical objects, hands, eyes, drawers, pages, dials, and props generated as Nano Banana 3 keyframes + in-betweens played at tactile 6–12 fps cadence.
+   - **Procedural Motion Graphics:** Code-driven Remotion/Canvas/Blender elements (audio-reactive waveforms, mechanical gauges, fractals, grid ticks, kinetic Whisper-synced typography) locked physically into the scene.
+4. **Strong Diegetic Typography (ZERO 1960s Hippie Fonts!):**
+   - **NEVER** use retro 1960s psychedelic bubble / Art-Nouveau throwback fonts or generic floating computer text.
+   - Type must be **diegetic to the character's world & graphic tradition**: Swiss timetable grids, letterpress lead blocks, silkscreened exhibition posters, stamped brass index plates, embossed luggage/library tags, Bauhaus stencil wood, cinema clapperboards, ceramic tiles, or precision anodized instrument faceplates.
+5. **People, Casting & Cultural Breadth (For Narrated / Non-Speaker Episodes):**
+   - Showcase a **wide variety of ages** (weathered elders, kids, teens, middle-aged artisans) across a **rich global breadth of cultures** (Indonesian / Balinese / Javanese, Southeast & East Asian, South Asian / Himalayan, Mediterranean, Andean, Eastern European, Nordic, Middle Eastern).
+   - **Channel boundary:** Avoid using African / Black subjects in channel imagery.
 
 ---
 
-## Reference Style Palette (Mix & Match)
+## Reference Style Palette (Take Huge Turns Every 1.5–3 Seconds)
 
-Agents should intentionally combine 2–3 of these styles per clip to create a fresh visual signature:
+Build around a bespoke physical-world collage backbone while pulling kinetic energy from these styles:
 
-### 1. Speed Ramp / Velocity ("Car Edit" Energy)
-- **Look & feel:** Robotic camera-arm (*Bolt cinebot*) energy—smooth orbits and push-ins aggressively sped up and slowed down on musical beats with whip pans, zoom-ins/zoom-outs, flash frames, and heavy motion blur.
-- **How we use it:** Dynamic camera sweeps across 2.5D/3D collage scenes, punchy transitions between real footage and photorealistic cutouts, and ironic/playful dramatic reveals.
+### 1. Speed Ramp / Velocity ("Car Edit" / Bolt Cinebot Energy)
+- **Look & feel:** Extreme wide-angle Z-axis dives through concentric cardstock depth rings, radial speed-ramp motion blur, whip pans, flash frames, and chromatic aberration edge-splits.
 
-### 2. Anime OP & 3D Manga Edits
-- **Look & feel:** High-energy beat-synced cuts, dramatic silhouettes, glowing highlights, bold title cards, and **3D manga parallax** (splitting static artwork/illustrations/engravings into foreground, midground, and background layers and moving a 3D camera through them with particles and shakes).
-- **How we use it:** Bringing historical woodcuts, alchemical engravings, book illustrations, and Nano Banana 3 cutouts to life in 3D depth.
+### 2. Skeuomorphism, Stage Cellophane & Liquid-Gel Transparency
+- **Look & feel:** Crinkled translucent stage-lighting cellophane taped over real footage & paper, convex crystal glass dome magnifiers warping ink beneath them, glossy aqua droplets, and sleek translucent glass pills.
 
-### 3. Vox / Johnny Harris / MagnatesMedia Editorial
-- **Look & feel:**
-  - *Vox / Johnny Harris:* Paper textures, animated maps, highlighted newspaper/book clippings, crisp sans-serif callouts, and smooth 2.5D zooms.
-  - *MagnatesMedia / Dark Documentary:* Moody dark palettes, 3D cameras gliding past floating archival photos/headlines, glowing accents, and cinematic sound design (risers, whooshes, film clicks).
-- **How we use it:** Grounding big philosophical or historical claims (e.g., introducing Havelock Ellis, John Dee, or *The I Ching*) with instant visual credibility.
+### 3. Polished Brainrot (Stimulation Overdose That Knows Where to Reign It In)
+- **Look & feel:** Analog split-screen retention (CRT footage top + rapidly evolving psychedelic collage & audio-reactive Timewave oscilloscope bottom), zero dead air, Terry Gilliam cutout echoes, bouncing kinetic stickers, VHS/datamosh tears — then pulling back cleanly when the core idea lands.
 
-### 4. Paper-Rip / Mixed-Media Collage
-- **Look & feel:** Cutout subjects layered over torn paper, halftone print textures, stop-motion jitter (8–12 fps tactile motion), and hand-drawn neon/chalk accents over real video.
-- **How we use it:** Our bread-and-butter bridge between real archival footage of Terence and 8K transparent photorealistic objects transforming around him.
+### 4. Anime OP Impact Frames & 3D Manga Parallax
+- **Look & feel:** High-contrast rim highlights, razor-sharp speed lines, and multi-plane depth splits turning engravings and cutouts into kinetic 3D worlds.
 
-### 5. Kinetic Typography & Camera Tricks
-- **Kinetic Typography:** Word-synced bold text hitting the screen on key phrases (powered by our word-level timestamps).
-- **Match-Cut / Center-Locked Edits:** Keeping an object or face locked in the center of the frame while backgrounds/eras rapidly flash-cut behind it.
-- **3D Camera Tracking / Floating HUD:** Pinning floating labels, dates, or glowing objects directly into real-world footage.
-- **Datamoshing / VHS / CRT:** Occasional analog textures, film burns, or pixel-melt transitions for surreal moments.
+### 5. LittleBigPlanet Tactile Miniatures & Real Cinema Collisions
+- **Look & feel:** Handmade tactile textures (cotton rag paper, gaffer tape, stitched cloth, foil, glass) colliding with real 16mm/Hi8/NatGeo photography.
 
-### 6. Brainrot (Intentional / Satirical Category)
-- **Look & feel:** Maximum sensory stimulation and ironic deadpan pacing—zero dead air (aggressive jump cuts), huge bouncy word-by-word captions with emojis, constant micro-zooms, split-screen "sludge" layouts, surreal AI-morphing fever-dream visuals, and recognizable soundboard stings (Vine boom, risers, glitch hits).
-- **How we use it:** Either as a dedicated satirical/hyper-stimulating video category, or borrowing its zero-dead-air pacing and absurd visual escalation to make dense philosophy wildly entertaining.
+### 6. 3D Camera Tracking, Vector HUD & Datamosh
+- **Look & feel:** Black-bar technical telemetry (`TIMEWAVE ZERO // 64-HEX`), glowing oscilloscope waveforms, and analog CRT/VHS glitches.
+
+---
+
+## Radical Intra-Video Variety (Do NOT Lock One Palette or Formula)
+
+1. **Jump Color Palettes & Layout Geometry *Inside* Every Video:** Alternate between `T04` analog split-screen CRT layouts, `T03` center-locked concentric shadowbox tunnels, `T01` live full-frame footage invaded by ripping acid cutouts, and `T05` UV blacklight Posca zine bursts so the viewer never gets visually fatigued.
+2. **Ditch Freytag's Pyramid (Anti-Formula Story Structures):** Rotate across Seamless Spiral Loops, Accelerating Parallel Mosaics, Deadpan → Brainrot → Deadpan, Inside-Out Expansion, Inverted Anti-Climax, and Chaos ↔ Void Call-and-Response.
+3. **Multi-Layer Creative Abstraction:** Treat found reference/archival imagery as an animatable springboard — push materiality, color, and composition several layers beyond literal stock inspiration while keeping raw photographic realism where visceral power demands it.
+4. **NB3 Mixed-Media Puppetry:** Use Nano Banana 3's multi-turn consistency to puppet characters and objects across **keyframes + in-betweens** (blinking, expression shifts, hands opening/grabbing/releasing props) played at **6–12 fps tactile stop-motion cadence** inside smooth **60 fps camera speed-ramps and concentric parallax**.
 
 ---
 
 ## Pacing & Format Targets (~60s Short-Form)
 - **Aspect ratio:** `9:16` (`1080x1920` or `2160x3840`)
-- **Hook (0–3s):** Immediate visual transformation + boldest line from the clip—no slow intros.
-- **Visual cadence:** New visual beat, layer reveal, camera move, or cutout transformation every **1.5–3 seconds**.
-- **Captions:** Driven by `*-words.json` / `*-subtitles-kinetic.srt` so key words land on the exact millisecond they're spoken.
+- **Thumb-Stop Hook (0–0.3s):** Instant visual velocity, hyper-saturated acid color contrast, and unmistakable multi-plane depth on Frame 1.
+- **Visual cadence:** Major visual/material turn, cellophane slide, cutout rip, or camera move every **1.5–3 seconds**.
+- **Captions:** Driven by `*-words.json` / `*-subtitles-kinetic.srt` (or Steven's narration transcript) so key words land on the exact millisecond they're spoken.
+
+
+
