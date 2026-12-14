@@ -1,0 +1,235 @@
+{
+  "episode_number": 1,
+  "slug": "01-alan-moore",
+  "hero_reference": "leg2_01_alan_moore.jpg",
+  "total_generated": 12,
+  "tiers_completed": [
+    "P0",
+    "P1"
+  ],
+  "deferred_p2": [
+    "AM-05b (mid-ignition optional)",
+    "AM-07 (halftone starbursts \u2014 can generate P2 or render procedurally)",
+    "AM-09 (desk props pack)",
+    "AM-10 (torn Bristol Z-dive ring)"
+  ],
+  "assets": [
+    {
+      "id": "AM-01",
+      "tier": "P0",
+      "file": "AM-01_empty_9panel_plate.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-01_empty_9panel_plate.jpg",
+      "width": 756,
+      "height": 1344,
+      "keying_mode": "chroma_green_center_hole",
+      "key_color": "#00FF00",
+      "beats": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B12",
+        "B13",
+        "B14",
+        "B20",
+        "B21",
+        "B22"
+      ],
+      "verified": true,
+      "notes": "Empty 9-panel Watchmen Bristol plate on matte charcoal board with ISSUE #01 \u00b7 IDEASPACE header and pure chromakey green ripped center hole for clip_raw.mp4 compositing."
+    },
+    {
+      "id": "AM-02",
+      "tier": "P0",
+      "file": "AM-02_cmyk_acetates.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-02_cmyk_acetates.jpg",
+      "width": 756,
+      "height": 1344,
+      "keying_mode": "multiply_on_white",
+      "key_color": "#FFFFFF",
+      "beats": [
+        "B02",
+        "B06",
+        "B11",
+        "B13",
+        "B17",
+        "B19"
+      ],
+      "verified": true,
+      "notes": "Misaligned translucent Cyan/Magenta/Yellow litho printing-film acetates with black crosshair registration marks, 133 LPI markings, and CMYK swatch bars on pure white for optical MULTIPLY compositing."
+    },
+    {
+      "id": "AM-08",
+      "tier": "P0",
+      "file": "AM-08_magic_is_language_banner.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-08_magic_is_language_banner.jpg",
+      "width": 1344,
+      "height": 756,
+      "keying_mode": "chroma_blue",
+      "key_color": "#0000FF",
+      "beats": [
+        "B13",
+        "B20",
+        "B21"
+      ],
+      "verified": true,
+      "notes": "Die-cut 3D comic banner MAGIC IS LANGUAGE (vermilion ink, white Bristol cut border, emerald halftone drop shadow) on pure chromakey blue."
+    },
+    {
+      "id": "AM-03a",
+      "tier": "P1",
+      "file": "AM-03a_hand_grip.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-03a_hand_grip.jpg",
+      "width": 1024,
+      "height": 1024,
+      "keying_mode": "chroma_green",
+      "key_color": "#00FF00",
+      "beats": [
+        "B04",
+        "B13",
+        "B20"
+      ],
+      "verified": true,
+      "notes": "Moore's weathered right hand, frayed gold brocade damask cuff, and four chunky occult silver skull rings gripping downward over torn paper edge (puppet frame 1)."
+    },
+    {
+      "id": "AM-03b",
+      "tier": "P1",
+      "file": "AM-03b_hand_crowquill.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-03b_hand_crowquill.jpg",
+      "width": 1024,
+      "height": 1024,
+      "keying_mode": "chroma_green",
+      "key_color": "#00FF00",
+      "beats": [
+        "B04",
+        "B10"
+      ],
+      "verified": true,
+      "notes": "Multi-turn chained from AM-03a: identical cuff/skin/rings gripping ink-loaded wooden Hunt-102 crowquill dip pen (puppet frame 2)."
+    },
+    {
+      "id": "AM-03c",
+      "tier": "P1",
+      "file": "AM-03c_hand_warning.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-03c_hand_warning.jpg",
+      "width": 1024,
+      "height": 1024,
+      "keying_mode": "chroma_green",
+      "key_color": "#00FF00",
+      "beats": [
+        "B07",
+        "B14"
+      ],
+      "verified": true,
+      "notes": "Multi-turn chained from AM-03a: identical cuff/skin/rings with curled fingers and raised thumb gesture (note: reads as dry ironic thumb-raise rather than index point; clean cutout on #00FF00)."
+    },
+    {
+      "id": "AM-04a",
+      "tier": "P1",
+      "file": "AM-04a_serpent_coiled.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-04a_serpent_coiled.jpg",
+      "width": 832,
+      "height": 1248,
+      "keying_mode": "chroma_blue",
+      "key_color": "#0000FF",
+      "beats": [
+        "B05",
+        "B21"
+      ],
+      "verified": true,
+      "notes": "1980s hand-inked emerald Glycon serpent coiled in vertical S-curve, mouth closed poised (puppet frame 1) on pure chromakey blue."
+    },
+    {
+      "id": "AM-04b",
+      "tier": "P1",
+      "file": "AM-04b_serpent_hiss.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-04b_serpent_hiss.jpg",
+      "width": 832,
+      "height": 1248,
+      "keying_mode": "chroma_blue",
+      "key_color": "#0000FF",
+      "beats": [
+        "B05",
+        "B12",
+        "B13",
+        "B20",
+        "B21"
+      ],
+      "verified": true,
+      "notes": "Multi-turn chained from AM-04a: pixel-locked identical S-curve body with jaws snapped open, white fangs bared, forked crimson tongue mid-hiss (puppet frame 2)."
+    },
+    {
+      "id": "AM-04c",
+      "tier": "P1",
+      "file": "AM-04c_serpent_lunge.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-04c_serpent_lunge.jpg",
+      "width": 832,
+      "height": 1248,
+      "keying_mode": "chroma_blue",
+      "key_color": "#0000FF",
+      "beats": [
+        "B12"
+      ],
+      "verified": true,
+      "notes": "Multi-turn chained from AM-04b: dramatic foreshortened forward strike lunge with India-ink motion speed-ticks (puppet frame 3)."
+    },
+    {
+      "id": "AM-05a",
+      "tier": "P1",
+      "file": "AM-05a_tarot_unlit.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-05a_tarot_unlit.jpg",
+      "width": 832,
+      "height": 1248,
+      "keying_mode": "chroma_green",
+      "key_color": "#00FF00",
+      "beats": [
+        "B01",
+        "B07"
+      ],
+      "verified": true,
+      "notes": "Antique crimson-vermilion & ochre-gold woodcut tarot card 'I \u00b7 THE MAGUS' unlit on pure chromakey green (puppet frame 1)."
+    },
+    {
+      "id": "AM-05c",
+      "tier": "P1",
+      "file": "AM-05c_tarot_flaming_cascade.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-05c_tarot_flaming_cascade.jpg",
+      "width": 832,
+      "height": 1248,
+      "keying_mode": "chroma_green",
+      "key_color": "#00FF00",
+      "beats": [
+        "B07",
+        "B13",
+        "B16",
+        "B20",
+        "B21"
+      ],
+      "verified": true,
+      "notes": "Multi-turn chained from AM-05a: 4-card cascade (XVII The Star, X Wheel of Fortune, I The Magus, IX The Hermit) engulfed in Ben-Day halftone comic flames on pure chromakey green."
+    },
+    {
+      "id": "AM-06",
+      "tier": "P1",
+      "file": "AM-06_victorian_london_spires.jpg",
+      "abs_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_01_alan_moore/nb3/AM-06_victorian_london_spires.jpg",
+      "width": 1344,
+      "height": 756,
+      "keying_mode": "chroma_green",
+      "key_color": "#00FF00",
+      "beats": [
+        "B02",
+        "B08",
+        "B13",
+        "B17",
+        "B20"
+      ],
+      "verified": true,
+      "notes": "Panoramic crosshatched violet Victorian Gothic London/Northampton cathedral spires, slate roofs, chimneys, and stone gargoyle flush along bottom with flat pure chromakey green sky."
+    }
+  ]
+}

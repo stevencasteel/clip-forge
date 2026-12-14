@@ -30,7 +30,12 @@ Welcome to **clip-forge**. This repo is designed so multiple AI agents across cl
 - **Avoid generic procedural-only motion graphics** (flat vector circles/bars) unless intentionally layered as a small accent (e.g., Vox-style callouts or HUD overlays).
 - **Blend styles deliberately** — see `docs/STYLE_GUIDE.md` for the approved palette (Speed Ramp/Velocity, Anime OP / 3D Manga, Vox / MagnatesMedia Editorial, Paper-Rip Mixed-Media Collage, 3D Tracking, and Brainrot).
 
-## 3. Git Hygiene
-- Never commit raw `.mp4`, `.mp3`, `.wav`, or 8K `.png` binaries (already ignored by `.gitignore`).
-- Always keep `catalog.json` valid JSON and up to date after adding a source or clip.
+## 3. Git Hygiene & Repo Backup Policy
+- **Back up finished creative assets in the repo** (no Google Drive required):
+  - `assets/hero-frames/` — verified bespoke hero frames (`01-*.jpg` .. `36-*.jpg`)
+  - `assets/nb3/<clip-slug>/` — verified NB3 plates, cutouts & puppet sheets
+  - `renders/<clip-slug>.mp4` — platform-ready `1080×1920` delivery `.mp4`s kept under **45 MB** (under GitHub's 50 MB warning / 100 MB hard limit) + `renders/qa/` contact sheets
+- **For `> 50 MB` archival-bitrate masters**, attach them directly to **GitHub Releases** (`gh release create`) on this repository (supports up to 2 GB/file without bloating Git history).
+- Never commit huge raw downloaded source videos/audio (`sources/**/raw/*.mp4`, `*.wav`, or 8K raw exports — already ignored by `.gitignore`).
+- Always keep `catalog.json` and `roster-36.json` valid JSON and up to date after adding a source or clip.
 - Use clear, descriptive commit messages (e.g., `Add mckenna-john-hazard-1998 transcript and kinetic SRT`).

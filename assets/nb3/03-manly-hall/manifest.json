@@ -1,0 +1,142 @@
+{
+  "episode_number": 3,
+  "slug": "03-manly-hall",
+  "reference_keyframe": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/leg2_03_manly_hall.jpg",
+  "output_dir": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3",
+  "total_assets": 11,
+  "zero_neon_verified": true,
+  "assets": [
+    {
+      "id": "NB3-03-01",
+      "tier": "P0",
+      "filename": "NB3-03-01_empty_cabinet.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3/NB3-03-01_empty_cabinet.jpg",
+      "aspect_ratio": "9:16",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 683754,
+      "verified": true,
+      "description": "Empty brushed-brass & midnight-velvet curio cabinet master plate matching leg2_03_manly_hall.jpg (SECRET TEACHINGS baseplate)"
+    },
+    {
+      "id": "NB3-03-02",
+      "tier": "P0",
+      "filename": "NB3-03-02_portrait_puppet_sheet.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3/NB3-03-02_portrait_puppet_sheet.jpg",
+      "aspect_ratio": "3:2",
+      "width": 1248,
+      "height": 832,
+      "size_bytes": 653334,
+      "verified": true,
+      "description": "6-state Manly P. Hall sepia archival portrait puppetry contact sheet (profile, blink, 3/4 vowel, 3/4 consonant, awe upward gaze, raised lecturer forefinger)"
+    },
+    {
+      "id": "NB3-03-03",
+      "tier": "P0",
+      "filename": "NB3-03-03_glass_and_shutter.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3/NB3-03-03_glass_and_shutter.jpg",
+      "aspect_ratio": "3:2",
+      "width": 1248,
+      "height": 832,
+      "size_bytes": 490678,
+      "verified": true,
+      "description": "3-part cabinet hardware kit: intact beveled glass pane, spiderweb-cracked beveled glass pane, velvet-brass blackout shutter (RADIANCE \u2014 VEILED)"
+    },
+    {
+      "id": "NB3-03-04",
+      "tier": "P0",
+      "filename": "NB3-03-04_sephirot_pair.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3/NB3-03-04_sephirot_pair.jpg",
+      "aspect_ratio": "4:3",
+      "width": 1152,
+      "height": 864,
+      "size_bytes": 872092,
+      "verified": true,
+      "description": "Aligned side-by-side stained-glass Sephirot Tree of Life pair: unlit museum ambient vs. full cathedral sunlight backlit"
+    },
+    {
+      "id": "NB3-03-05",
+      "tier": "P1",
+      "filename": "NB3-03-05_faculties_drawer.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3/NB3-03-05_faculties_drawer.jpg",
+      "aspect_ratio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 637210,
+      "verified": true,
+      "description": "Sliding brushed-brass & midnight-velvet drawer (SPECIMEN 01: FACULTIES) with Swiss brass gears, porcelain phrenology heads, beetle elytra, calipers"
+    },
+    {
+      "id": "NB3-03-06",
+      "tier": "P1",
+      "filename": "NB3-03-06_astrolabe_parts.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3/NB3-03-06_astrolabe_parts.jpg",
+      "aspect_ratio": "3:2",
+      "width": 1248,
+      "height": 832,
+      "size_bytes": 630896,
+      "verified": true,
+      "description": "3-part decomposed solid-brass pocket astrolabe (engraved mater baseplate, pierced rotating rete + alidade, turned plumb bob on chain)"
+    },
+    {
+      "id": "NB3-03-07",
+      "tier": "P1",
+      "filename": "NB3-03-07_quartz_prism_set.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3/NB3-03-07_quartz_prism_set.jpg",
+      "aspect_ratio": "3:2",
+      "width": 1248,
+      "height": 832,
+      "size_bytes": 620874,
+      "verified": true,
+      "description": "3-angle tilt set (-8\u00b0, 0\u00b0, +8\u00b0) of emerald-amethyst quartz crystal obelisk in 4-prong brass cradle with natural optical rainbow dispersion"
+    },
+    {
+      "id": "NB3-03-08",
+      "tier": "P1",
+      "filename": "NB3-03-08_rose_and_beetle.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3/NB3-03-08_rose_and_beetle.jpg",
+      "aspect_ratio": "3:2",
+      "width": 1248,
+      "height": 832,
+      "size_bytes": 570080,
+      "verified": true,
+      "description": "Jewel-beetle elytra mosaic plaque + 3-stage mechanical unfolding crimson cloisonn\u00e9 Rosicrucian rose revealing hammered 24k gold solar medallion"
+    },
+    {
+      "id": "NB3-03-09",
+      "tier": "P1",
+      "filename": "NB3-03-09_plaque_set.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3/NB3-03-09_plaque_set.jpg",
+      "aspect_ratio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 584214,
+      "verified": true,
+      "description": "Empty brushed-brass specimen label holder + 5 swappable royal-blue vitreous enameled plates (CASE IV \u2022 HERMETICA, NOT THE MIND, REASON \u2022 [R], BEYOND US, CONCEAL THE LIGHT)"
+    },
+    {
+      "id": "NB3-03-10",
+      "tier": "P1",
+      "filename": "NB3-03-10_card_and_wax_seal.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3/NB3-03-10_card_and_wax_seal.jpg",
+      "aspect_ratio": "3:2",
+      "width": 1248,
+      "height": 832,
+      "size_bytes": 566036,
+      "verified": true,
+      "description": "Cotton-rag index card (blank + DEFINE slashed to DEFILE), oblique dip pen, and 4-frame crimson wax seal stamping capital R onto navy-ribboned vellum tags"
+    },
+    {
+      "id": "NB3-03-11",
+      "tier": "P1",
+      "filename": "NB3-03-11_celestial_dragon_folio.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_03_manly_hall/nb3/NB3-03-11_celestial_dragon_folio.jpg",
+      "aspect_ratio": "9:16",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1154549,
+      "verified": true,
+      "description": "Sunlit 17th-century Prussian-blue & 24k gold-leaf copperplate engraving of the Winged Dragon of Universal Mind (UNIVERSAL MIND / CORPUS HERMETICUM)"
+    }
+  ]
+}

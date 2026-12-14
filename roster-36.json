@@ -26,7 +26,8 @@
     "hero_frame_file": "leg2_01_alan_moore.jpg",
     "physical_world": "Exploded 3D 9-panel comic pop-up colliding with misaligned CMYK printing-film acetates; talking-head footage sits in a ripped central 3D comic gutter with Moore's ringed hand breaking over the paper edge.",
     "color_theory": "Misregistered CMYK halftone print primaries (process cyan, magenta, yellow, registration ink black) over stark newsprint white and emerald-crimson spot accents.",
-    "diegetic_typography": "Hand-lettered comic masthead 'MAGIC IS LANGUAGE' + classic comic-book corner box 'ISSUE #01 \u00b7 IDEASPACE'."
+    "diegetic_typography": "Hand-lettered comic masthead 'MAGIC IS LANGUAGE' + classic comic-book corner box 'ISSUE #01 \u00b7 IDEASPACE'.",
+    "hero_frame_repo_path": "assets/hero-frames/01-alan-moore.jpg"
   },
   {
     "episode_number": 2,
@@ -63,7 +64,8 @@
     "hero_frame_file": "leg2_02_carl_jung.jpg",
     "physical_world": "Blinding ice-white backlit 35mm photographer's Kodachrome lightbox with a movable brass jeweler's loupe and ruby/cobalt optical glass filters; footage lives inside a mounted Kodachrome slide frame beneath the loupe.",
     "color_theory": "Blinding ice-white photographer's lightbox contrasting high-contrast monochrome archival film, ruby-red and cobalt-blue optical glass filters, warm brushed brass, and crimson grease pencil.",
-    "diegetic_typography": "Hand-scrawled red wax grease-pencil directly on the lightbox glass: 'I DON'T BELIEVE. / I KNOW.'"
+    "diegetic_typography": "Hand-scrawled red wax grease-pencil directly on the lightbox glass: 'I DON'T BELIEVE. / I KNOW.'",
+    "hero_frame_repo_path": "assets/hero-frames/02-carl-jung.jpg"
   },
   {
     "episode_number": 3,
@@ -108,7 +110,8 @@
     "hero_frame_file": "leg2_03_manly_hall.jpg",
     "physical_world": "Asymmetrical brushed-brass and midnight-velvet museum curio cabinet housing backlit stained-glass Sephirot diagrams and an emerald quartz prism; footage plays inside the upper leaded beveled-glass cabinet compartment.",
     "color_theory": "Deep midnight museum velvet paired with brushed antique brass, radiant emerald quartz refraction, and jewel-toned backlit stained glass (sapphire, amber, ruby).",
-    "diegetic_typography": "Stamped and riveted brushed-brass museum exhibition plate: 'SECRET TEACHINGS'."
+    "diegetic_typography": "Stamped and riveted brushed-brass museum exhibition plate: 'SECRET TEACHINGS'.",
+    "hero_frame_repo_path": "assets/hero-frames/03-manly-hall.jpg"
   },
   {
     "episode_number": 4,
@@ -145,7 +148,8 @@
     "hero_frame_file": "leg2_04_alan_watts.jpg",
     "physical_world": "Bleached white-cedar translucent sliding shoji paper screens bathed in projected liquid turquoise water caustics, metallic gold brushed enso, and layered Japanese woodblock waves; footage sits in the open center shoji bay.",
     "color_theory": "Bleached white cedar and rice-paper ivory energized by luminous liquid turquoise water caustics, metallic gold leaf enso, Prussian woodblock blue, and vermilion hanko red.",
-    "diegetic_typography": "Crisp Tokyo gallery grotesque sans 'YOU ARE THE UNIVERSE' paired with a stamped vermilion red hanko chop seal '\u7121\u70ba'."
+    "diegetic_typography": "Crisp Tokyo gallery grotesque sans 'YOU ARE THE UNIVERSE' paired with a stamped vermilion red hanko chop seal '\u7121\u70ba'.",
+    "hero_frame_repo_path": "assets/hero-frames/04-alan-watts.jpg"
   },
   {
     "episode_number": 5,
@@ -174,7 +178,8 @@
     "hero_frame_file": "leg2_05_joseph_campbell.jpg",
     "physical_world": "Miniature 3D theater proscenium stage illuminated by crisscrossing theatrical gel spotlights, hanging fly-wire myth cutouts, and Balinese wing flats; footage plays inside the center velvet stage opening.",
     "color_theory": "Theatrical triadic stage-gel lighting \u2014 electric magenta, saturated turquoise, and glowing saffron spotlights slicing across deep proscenium velvet shadows.",
-    "diegetic_typography": "Backlit miniature theater marquee header: 'THE HERO'S JOURNEY'."
+    "diegetic_typography": "Backlit miniature theater marquee header: 'THE HERO'S JOURNEY'.",
+    "hero_frame_repo_path": "assets/hero-frames/05-joseph-campbell.jpg"
   },
   {
     "episode_number": 6,
@@ -211,7 +216,8 @@
     "hero_frame_file": "leg2_06_ram_dass.jpg",
     "physical_world": "Backlit vertical 16mm/Super-8 Kodak celluloid film strips overlaid with glossy translucent refractive glass cabochon pebbles magnifying sprocket holes; footage occupies the center large-format film frame scrolling on beats.",
     "color_theory": "Warm backlit Kodak celluloid amber and daylight white refracted through glossy aqua, saffron, and magenta glass cabochons against crisp matte-black sprocket frames.",
-    "diegetic_typography": "Brushed calligraphic display 'BE HERE NOW' paired with embossed matte-black Dymo label tape 'REEL 1974 // PRANA'."
+    "diegetic_typography": "Brushed calligraphic display 'BE HERE NOW' paired with embossed matte-black Dymo label tape 'REEL 1974 // PRANA'.",
+    "hero_frame_repo_path": "assets/hero-frames/06-ram-dass.jpg"
   },
   {
     "episode_number": 7,
@@ -248,7 +254,8 @@
     "hero_frame_file": "leg2_07_david_lynch.jpg",
     "physical_world": "Fanned glossy Polaroid SX-70 instant-photo stack resting on crimson velvet and wrapped in hand-bent electric-blue and crimson glass neon tubes; footage plays inside the tilted hero Polaroid SX-70 window.",
     "color_theory": "Deep Twin Peaks crimson velvet and obsidian shadow electrified by hand-bent cobalt-blue and ruby-crimson glass neon against crisp glossy white Polaroid SX-70 frames.",
-    "diegetic_typography": "Crisp mechanical typewriter ink 'CATCH THE' paired with hand-bent glowing glass neon tubing 'BIG FISH'."
+    "diegetic_typography": "Crisp mechanical typewriter ink 'CATCH THE' paired with hand-bent glowing glass neon tubing 'BIG FISH'.",
+    "hero_frame_repo_path": "assets/hero-frames/07-david-lynch.jpg"
   },
   {
     "episode_number": 8,
@@ -285,7 +292,8 @@
     "hero_frame_file": "leg2_08_jodorowsky.jpg",
     "physical_world": "Suspended Alexander Calder brass-wire kinetic mobile hanging in crisp architectural sunlight against Mexican cobalt and marigold plaster walls; footage plays inside a swinging central brass-eyelet die-cut medallion casting a real wall shadow.",
     "color_theory": "Luis Barrag\u00e1n architectural sun-drenched palette \u2014 Mexican cobalt blue, blazing marigold plaster, hot-pink and turquoise painted tinplate, and gleaming brass wire.",
-    "diegetic_typography": "Cut-and-painted hot-pink and turquoise Mexican folk tin banners reading 'HEAL WITH SYMBOLS' / 'PSYCHOMAGIC'."
+    "diegetic_typography": "Cut-and-painted hot-pink and turquoise Mexican folk tin banners reading 'HEAL WITH SYMBOLS' / 'PSYCHOMAGIC'.",
+    "hero_frame_repo_path": "assets/hero-frames/08-alejandro-jodorowsky.jpg"
   },
   {
     "episode_number": 9,
@@ -322,7 +330,8 @@
     "hero_frame_file": "leg2_09_feynman.jpg",
     "physical_world": "90-degree top-down backlit classroom overhead projector (OHP) glass bed layered with clear Vis-\u00e0-Vis Feynman-diagram acetates, a crystal prism casting a real spectrum, and translucent drafting triangles; footage sits inside a hand-cut translucent cutout taped onto the OHP glass.",
     "color_theory": "Blinding sunlit-white OHP glass stage illuminated by a crystal prism rainbow, translucent drafting-tool cyan and amber, and sharp black/blue dry-erase acetate ink.",
-    "diegetic_typography": "Hand-lettered translucent OHP Vis-\u00e0-Vis marker directly on clear acetate: 'FUN TO IMAGINE'."
+    "diegetic_typography": "Hand-lettered translucent OHP Vis-\u00e0-Vis marker directly on clear acetate: 'FUN TO IMAGINE'.",
+    "hero_frame_repo_path": "assets/hero-frames/09-richard-feynman.jpg"
   },
   {
     "episode_number": 10,
@@ -351,7 +360,8 @@
     "hero_frame_file": "leg2_10_mcluhan.jpg",
     "physical_world": "1960s Swiss-Pop CMYK brutalist print grid with floating cyan and magenta acrylic blocks colliding directly with a brushed-aluminum broadcast control switcher, live analog VU meter, and illuminated ON AIR buttons.",
     "color_theory": "1960s Swiss-Pop graphic print voltage \u2014 pure process cyan, hot magenta, signal yellow, brushed broadcast aluminum, monochrome halftone photography, and glowing red/amber switcher lamps.",
-    "diegetic_typography": "Bold 1960s Swiss grotesque poster headline 'THE MEDIUM IS THE MASSAGE' paired with illuminated broadcast deck indicators ('ON AIR')."
+    "diegetic_typography": "Bold 1960s Swiss grotesque poster headline 'THE MEDIUM IS THE MASSAGE' paired with illuminated broadcast deck indicators ('ON AIR').",
+    "hero_frame_repo_path": "assets/hero-frames/10-marshall-mcluhan.jpg"
   },
   {
     "episode_number": 11,
@@ -380,7 +390,8 @@
     "hero_frame_file": "leg2_11_bohm.jpg",
     "physical_world": "Three standing vertical thick beveled laser-etched acrylic plates clamped onto a brushed-aluminum optical bench breadboard rail with a violet laser beam, front moir\u00e9 interference pane, and rear holographic diffraction vortex; footage sits on the middle crystal plate.",
     "color_theory": "Optical-lab clarity \u2014 crystal-clear beveled acrylic, brushed anodized aluminum, coherent optical violet beam, and crisp prismatic holographic rainbow diffraction.",
-    "diegetic_typography": "Laser-etched frost-white glass lettering 'THE UNDIVIDED WHOLE' + riveted brushed-metal bench plate 'IMPLICATE // 1985'."
+    "diegetic_typography": "Laser-etched frost-white glass lettering 'THE UNDIVIDED WHOLE' + riveted brushed-metal bench plate 'IMPLICATE // 1985'.",
+    "hero_frame_repo_path": "assets/hero-frames/11-david-bohm.jpg"
   },
   {
     "episode_number": 12,
@@ -417,7 +428,8 @@
     "hero_frame_file": "leg2_12_sheldrake.jpg",
     "physical_world": "Overhead biology light-table arranged with six backlit glass Petri dishes (mycelium, crystals, Chladni sand, starling murmurations, morphic ripples, fern frond) orbiting a central machined matte-black and brass convex microscope eyepiece lens where footage plays.",
     "color_theory": "Clean backlit laboratory white light-table contrasting bioluminescent emerald, turquoise, sapphire, and amber Petri specimens against matte-black anodized steel and machined brass.",
-    "diegetic_typography": "Peel-and-stick clinical thermal barcode lab stickers: 'NATURE HAS MEMORY' & 'MORPHIC // SAMPLE 94'."
+    "diegetic_typography": "Peel-and-stick clinical thermal barcode lab stickers: 'NATURE HAS MEMORY' & 'MORPHIC // SAMPLE 94'.",
+    "hero_frame_repo_path": "assets/hero-frames/12-rupert-sheldrake.jpg"
   },
   {
     "episode_number": 13,
@@ -437,7 +449,8 @@
     "hero_frame_file": "n24_01_bentov.jpg",
     "physical_world": "1978 basement biomedical inventor's electronics workbench with overlapping translucent cyan architectural blueprint vellum, a clear glass torus coil, a swinging brass metronome pendulum, and red translucent acetate sine-wave rulers; footage plays inside a round phosphor-green oscilloscope bezel bolted into brushed steel.",
     "color_theory": "Electric cyan drafting blueprint glow, emerald oscilloscope phosphor, deep cobalt shadow, brushed instrument steel, and hot-red declassified rubber-stamp ink.",
-    "diegetic_typography": "Translucent red-ink military dossier stamp 'DECLASSIFIED // 7.5 Hz' + crisp white-on-cyan technical drafting-template lettering 'STALKING THE WILD PENDULUM'."
+    "diegetic_typography": "Translucent red-ink military dossier stamp 'DECLASSIFIED // 7.5 Hz' + crisp white-on-cyan technical drafting-template lettering 'STALKING THE WILD PENDULUM'.",
+    "hero_frame_repo_path": "assets/hero-frames/13-itzhak-bentov.jpg"
   },
   {
     "episode_number": 14,
@@ -466,7 +479,8 @@
     "hero_frame_file": "n24_02_raw.jpg",
     "physical_world": "1970s counterculture Risograph print-shop colliding with a vertical arcade pinball backglass featuring gleaming chrome steel bumpers, lit tungsten bulbs, red translucent casino dice (23), ripped zine clippings on clear acrylic risers, and a miniature Fnord warning bell; footage sits in the central backlit acrylic bonus window.",
     "color_theory": "Arcade pinball magenta, high-voltage lemon-yellow, backlit turquoise backglass, warm tungsten bulb amber, and mirror-chrome specular highlights.",
-    "diegetic_typography": "Backlit amber segmented score-reel digits ('23 \u00b7 23 \u00b7 23') + layered Risograph sticker screenprint type 'MAYBE LOGIC' / 'REALITY TUNNEL'."
+    "diegetic_typography": "Backlit amber segmented score-reel digits ('23 \u00b7 23 \u00b7 23') + layered Risograph sticker screenprint type 'MAYBE LOGIC' / 'REALITY TUNNEL'.",
+    "hero_frame_repo_path": "assets/hero-frames/14-robert-anton-wilson.jpg"
   },
   {
     "episode_number": 15,
@@ -495,7 +509,8 @@
     "hero_frame_file": "n24_03_pkd.jpg",
     "physical_world": "Sun-bleached 1970s Saul Bass geometric paperback cardstock flats layered with a mechanical Solari split-flap board, unspooled amber magnetic cassette/reel tape, and a yellow IBM Selectric typewritten manuscript sheet.",
     "color_theory": "1970s Saul Bass studio daylight color theory \u2014 burnt tangerine, deep ultramarine, turquoise cardstock flats, warm amber magnetic tape reels, and canary-yellow Selectric paper.",
-    "diegetic_typography": "Mechanical Solari split-flap display ('SIMULATED REALITY') + yellow IBM Selectric typewritten manuscript header ('METZ // 1977')."
+    "diegetic_typography": "Mechanical Solari split-flap display ('SIMULATED REALITY') + yellow IBM Selectric typewritten manuscript header ('METZ // 1977').",
+    "hero_frame_repo_path": "assets/hero-frames/15-philip-k-dick.jpg"
   },
   {
     "episode_number": 16,
@@ -515,7 +530,8 @@
     "hero_frame_file": "n24_04_morrison.jpg",
     "physical_world": "Glasgow underground comic-and-stencil studio lightbox wall with three stacked laser-cut Perspex sigil stencils bolted on chrome hex standoffs casting multi-color shadows, glossy spray-paint droplets on foreground glass, and clear geometric sigil acetates; footage plays inside a jagged hand-cut acrylic aperture.",
     "color_theory": "High-contrast punk screenprint palette \u2014 blinding acid-yellow, electric hot-magenta, process cyan Perspex overlays, ultramarine shadow, and stark gloss black.",
-    "diegetic_typography": "Aerosol stencil-cut lettering sprayed straight onto frosted glass ('HYPERSIGIL') + glossy embossed chrome sticker badge ('CHAOS MAGIC 101')."
+    "diegetic_typography": "Aerosol stencil-cut lettering sprayed straight onto frosted glass ('HYPERSIGIL') + glossy embossed chrome sticker badge ('CHAOS MAGIC 101').",
+    "hero_frame_repo_path": "assets/hero-frames/16-grant-morrison.jpg"
   },
   {
     "episode_number": 17,
@@ -544,7 +560,8 @@
     "hero_frame_file": "n24_05_vallee.jpg",
     "physical_world": "1970s French astrophysicist's archival microfiche glass viewer layered with translucent emerald and sapphire acetate star-charts, vintage French silver-gelatin forest photography, crimson push-pins linked by signal-orange threads, and a heavy magnifying glass over an antique sky-ship woodcut.",
     "color_theory": "Luminous emerald microfiche glass, deep French cobalt sky, blazing signal-orange trajectory threads, crimson dossier wax/pins, and crisp archival silver-white.",
-    "diegetic_typography": "Microfiche film header strip typography ('FILE 047 // CONTROL SYSTEM') + backlit frosted-glass grotesque ('THE TRICKSTER IN THE SKY')."
+    "diegetic_typography": "Microfiche film header strip typography ('FILE 047 // CONTROL SYSTEM') + backlit frosted-glass grotesque ('THE TRICKSTER IN THE SKY').",
+    "hero_frame_repo_path": "assets/hero-frames/17-jacques-vallee.jpg"
   },
   {
     "episode_number": 18,
@@ -573,7 +590,8 @@
     "hero_frame_file": "n24_06_huxley.jpg",
     "physical_world": "Sunlit clinical glass laboratory shelf uniting Huxley's 1958 B&W broadcast interview inside a central beveled crystal apothecary bell-jar surrounded by backlit blown-glass pharmacy bottles, suspended translucent gelatin capsules, and a crystal lens casting a spectral flare.",
     "color_theory": "Stained-glass apothecary jewel tones (cobalt, emerald, ruby, saffron) refracting luminous liquid caustics across white marble and crisp high-contrast 1958 B&W broadcast film.",
-    "diegetic_typography": "Embossed metallic-foil apothecary prescription label ('DOSE // 1958') + Swiss-condensed title etched into the crystal shelf ('DOORS OF PERCEPTION')."
+    "diegetic_typography": "Embossed metallic-foil apothecary prescription label ('DOSE // 1958') + Swiss-condensed title etched into the crystal shelf ('DOORS OF PERCEPTION').",
+    "hero_frame_repo_path": "assets/hero-frames/18-aldous-huxley.jpg"
   },
   {
     "episode_number": 19,
@@ -602,7 +620,8 @@
     "hero_frame_file": "n24_07_lilly.jpg",
     "physical_world": "Virgin Islands marine isolation-tank laboratory centered on a heavy bolted submarine clear-acrylic porthole filled with rippling turquoise saltwater caustics, braided yellow waterproof hydrophone cables, a glass sonar sphere, and clear-acetate dolphin echolocation spectrograms.",
     "color_theory": "Caribbean aquamarine caustic light, abyssal Pacific indigo, blazing marine scuba-gear yellow, and specular chrome submarine bolts.",
-    "diegetic_typography": "Embossed yellow marine depth-gauge stencil ('TANK DEPTH \u00b7 00m') + backlit underwater caustic lettering ('CENTER OF THE CYCLONE')."
+    "diegetic_typography": "Embossed yellow marine depth-gauge stencil ('TANK DEPTH \u00b7 00m') + backlit underwater caustic lettering ('CENTER OF THE CYCLONE').",
+    "hero_frame_repo_path": "assets/hero-frames/19-john-c-lilly.jpg"
   },
   {
     "episode_number": 20,
@@ -631,7 +650,8 @@
     "hero_frame_file": "n24_08_leary.jpg",
     "physical_world": "Dieter Rams / Braun industrial design colliding with 1990s frosted clear, tangerine, and cobalt translucent polycarbonate exploded cyber-hardware exposing gold PCB traces, precision springs, and a burned iridescent CD-R.",
     "color_theory": "Dieter Rams studio daylight \u00d7 late-1990s translucent polycarbonate \u2014 frosted clear acrylic, vivid Braun tangerine, cobalt blue, gleaming gold circuit traces, and clean studio white.",
-    "diegetic_typography": "Industrial polycarbonate chassis sticker ('CIRCUIT 08') + hand-scrawled black Sharpie marker directly on a burned CD-R ('THE NEW HARDWARE')."
+    "diegetic_typography": "Industrial polycarbonate chassis sticker ('CIRCUIT 08') + hand-scrawled black Sharpie marker directly on a burned CD-R ('THE NEW HARDWARE').",
+    "hero_frame_repo_path": "assets/hero-frames/20-timothy-leary.jpg"
   },
   {
     "episode_number": 21,
@@ -660,7 +680,8 @@
     "hero_frame_file": "n24_09_grof.jpg",
     "physical_world": "Clinical light-desk holding a chrome spiral-bound transparent medical anatomy atlas whose five lifted clear-acetate overlays reveal luminous cobalt nervous-system trees, arterial crimson vessels, golden breathwork waves, and watercolor ink blooms around an oval viewing aperture.",
     "color_theory": "Radiant clinical white light-table, arterial vermilion-crimson, cobalt nerve-blue, and iridescent gold-and-violet transparent ink blooms.",
-    "diegetic_typography": "Protruding right-edge medical plate index tabs ('PLATE I \u00b7 BREATH', 'PLATE II \u00b7 PSYCHE') + sharp modern editorial title ('MAP OF THE PSYCHE')."
+    "diegetic_typography": "Protruding right-edge medical plate index tabs ('PLATE I \u00b7 BREATH', 'PLATE II \u00b7 PSYCHE') + sharp modern editorial title ('MAP OF THE PSYCHE').",
+    "hero_frame_repo_path": "assets/hero-frames/21-stanislav-grof.jpg"
   },
   {
     "episode_number": 22,
@@ -689,7 +710,8 @@
     "hero_frame_file": "n24_10_krishnamurti.jpg",
     "physical_world": "Sunlit open-air Ojai / Rishi Valley architectural concrete-and-plaster pavilion with a suspended triangular beveled mirror hanging on hair-thin stainless tension cables alongside four floating angled prism-glass shards reflecting cobalt sky and silver-green eucalyptus leaves.",
     "color_theory": "Blinding sunlit alabaster plaster, hyper-saturated California desert-sky cobalt, razor-sharp spectral prism flares, and liquid silver beveled mirror edges.",
-    "diegetic_typography": "Ultra-clean sandblasted frosted-glass lettering floating on a clear foreground acrylic pane: 'THE OBSERVER IS THE OBSERVED'."
+    "diegetic_typography": "Ultra-clean sandblasted frosted-glass lettering floating on a clear foreground acrylic pane: 'THE OBSERVER IS THE OBSERVED'.",
+    "hero_frame_repo_path": "assets/hero-frames/22-jiddu-krishnamurti.jpg"
   },
   {
     "episode_number": 23,
@@ -709,7 +731,8 @@
     "hero_frame_file": "n24_11_thich.jpg",
     "physical_world": "Rain-fresh sunlit Plum Village calligraphy press table featuring a backlit deckle-edge mulberry washi paper window over sky-blue light, real 3D rain droplets on foreground glass, pressed translucent lotus petals and skeletonized bodhi leaves in glass slides, and a wet black sumi ink brushstroke.",
     "color_theory": "Morning sunlight cream washi, translucent lotus-petal magenta, backlit jade bodhi-leaf green, cerulean rain reflections, and glossy black sumi ink.",
-    "diegetic_typography": "Wet black sumi-ink modern brushwork paired with razor-sharp minimal spaced capitals: 'A CLOUD IN THIS PAPER'."
+    "diegetic_typography": "Wet black sumi-ink modern brushwork paired with razor-sharp minimal spaced capitals: 'A CLOUD IN THIS PAPER'.",
+    "hero_frame_repo_path": "assets/hero-frames/23-thich-nhat-hanh.jpg"
   },
   {
     "episode_number": 24,
@@ -729,7 +752,8 @@
     "hero_frame_file": "n24_12_sacks.jpg",
     "physical_world": "Greenwich Village neurologist's hospital film-viewer light-wall clipped with translucent blue/cyan MRI brain-slice transparencies beside a clear-acrylic specimen tray holding Venetian glass marbles, iridescent bismuth crystals, a golden tuning fork, and bright clinical chart tabs.",
     "color_theory": "Hospital-lightbox cobalt and cyan-blue, iridescent bismuth rainbow, blazing clinical chart-orange tabs, golden brass tuning fork, and crisp white backlight.",
-    "diegetic_typography": "Radiology film white-stencil corner imprint ('SCAN 09 // PERCEPTION') + warm contemporary editorial serif/sans headline ('REALITY IS HALLUCINATED')."
+    "diegetic_typography": "Radiology film white-stencil corner imprint ('SCAN 09 // PERCEPTION') + warm contemporary editorial serif/sans headline ('REALITY IS HALLUCINATED').",
+    "hero_frame_repo_path": "assets/hero-frames/24-oliver-sacks.jpg"
   },
   {
     "episode_number": 25,
@@ -758,7 +782,8 @@
     "hero_frame_file": "n24_13_sagan.jpg",
     "physical_world": "1980 JPL / Cornell observatory console centered on a spinning engraved Voyager Golden Record beneath a ruby-tipped sapphire stylus, circular beveled telescope eyepiece video window, floating cobalt 35mm observatory star-plates, and a tiny translucent sapphire Pale Blue Dot marble.",
     "color_theory": "Mirror-polished Voyager spun gold, deep observatory sapphire-cobalt, crisp cyan star-plate light, ruby stylus flare, and velvety obsidian contrast.",
-    "diegetic_typography": "Laser-engraved golden-record rim telemetry ('VOYAGER \u00b7 1977') + clean luminous spaced grotesque ('WE ARE STAR STUFF')."
+    "diegetic_typography": "Laser-engraved golden-record rim telemetry ('VOYAGER \u00b7 1977') + clean luminous spaced grotesque ('WE ARE STAR STUFF').",
+    "hero_frame_repo_path": "assets/hero-frames/25-carl-sagan.jpg"
   },
   {
     "episode_number": 26,
@@ -778,7 +803,8 @@
     "hero_frame_file": "n24_14_mandelbrot.jpg",
     "physical_world": "Architectural model-maker's drafting light-table stacked with 15 laser-cut layers of clear, turquoise, cobalt, and amber Perspex forming a 3D physical Mandelbrot coastline reef around a central beveled crystal-glass video aperture, flanked by brass dividers on a blue millimeter cutting mat.",
     "color_theory": "Edge-lit turquoise acrylic, blazing sunset-amber Perspex, deep drafting-mat cobalt, brushed brass dividers, and crisp white technical gridlines.",
-    "diegetic_typography": "Etched clear-acrylic architectural scale legend ('SCALE 1:\u221e') + razor-sharp geometric sans ('THE GEOMETRY OF CHAOS')."
+    "diegetic_typography": "Etched clear-acrylic architectural scale legend ('SCALE 1:\u221e') + razor-sharp geometric sans ('THE GEOMETRY OF CHAOS').",
+    "hero_frame_repo_path": "assets/hero-frames/26-benoit-mandelbrot.jpg"
   },
   {
     "episode_number": 27,
@@ -798,7 +824,8 @@
     "hero_frame_file": "n24_15_fuller.jpg",
     "physical_world": "Sunlit 1960s mid-century architectural studio suspended with a floating tensegrity polyhedron of clear iridescent acrylic struts and steel tension cables, folded translucent cyan and vermilion Dymaxion icosahedron map panels, and a crystal-clear triangular geodesic video facet.",
     "color_theory": "Mid-century International Orange studio sweep paired with crystal-clear iridescent acrylic, electric cyan, vermilion origami paper, and brushed aluminum.",
-    "diegetic_typography": "Mid-century architectural drafting stencil ('SYNERGETICS \u00b7 1975') + bold white dimensional Futura-style block letters ('SPACESHIP EARTH')."
+    "diegetic_typography": "Mid-century architectural drafting stencil ('SYNERGETICS \u00b7 1975') + bold white dimensional Futura-style block letters ('SPACESHIP EARTH').",
+    "hero_frame_repo_path": "assets/hero-frames/27-buckminster-fuller.jpg"
   },
   {
     "episode_number": 28,
@@ -818,7 +845,8 @@
     "hero_frame_file": "n24_16_shannon.jpg",
     "physical_world": "1952 Bell Labs seafoam-enamel electromechanical relay cabinet fitted with an 8-screw brass inspection viewer, matte Bakelite knobs, braided cloth jumper cords, a modular brass learning maze with mechanical mouse Theseus, and perforated punched ticker-tape.",
     "color_theory": "1952 Bell Labs studio daylight industrial palette \u2014 seafoam enamel steel, brushed brass, matte-black Bakelite, signal-red and cobalt cloth jumper cords, and ivory ticker-tape.",
-    "diegetic_typography": "Riveted enamel cabinet nameplate ('INFORMATION \u00b7 1952') + perforated paper punched ticker-tape ribbon ('BIT BY BIT')."
+    "diegetic_typography": "Riveted enamel cabinet nameplate ('INFORMATION \u00b7 1952') + perforated paper punched ticker-tape ribbon ('BIT BY BIT').",
+    "hero_frame_repo_path": "assets/hero-frames/28-claude-shannon.jpg"
   },
   {
     "episode_number": 29,
@@ -838,7 +866,8 @@
     "hero_frame_file": "n24_17_engelbart.jpg",
     "physical_world": "1968 Mother of All Demos San Francisco presentation console featuring the original hand-carved wooden prototype mouse (with red button) and 5-key ivory-and-steel chorded keyset beneath three stacked green-tinted optical glass vector panes framing Engelbart's 1968 headset footage.",
     "color_theory": "Crisp vector phosphor-green, blueprint cobalt studio desk, natural warm carved wood with signal-red push button, ivory keys, and smoked optical glass.",
-    "diegetic_typography": "Vector-drawn green wireframe line lettering ('DEC 9 \u00b7 1968') + bold backlit white sans ('AUGMENTING THE MIND')."
+    "diegetic_typography": "Vector-drawn green wireframe line lettering ('DEC 9 \u00b7 1968') + bold backlit white sans ('AUGMENTING THE MIND').",
+    "hero_frame_repo_path": "assets/hero-frames/29-douglas-engelbart.jpg"
   },
   {
     "episode_number": 30,
@@ -867,7 +896,8 @@
     "hero_frame_file": "n24_18_hofstadter.jpg",
     "physical_world": "Playful G\u00f6del-Escher-Bach cognitive-science study desk anchored by a transparent hot-coral and cobalt optical mirror cube creating infinite recursive reflections of Hofstadter's footage, surrounded by interlocking translucent Escher staircase blocks, ceramic letterpress domino tiles, and brass treble-clef weights.",
     "color_theory": "Hot coral-vermilion, deep optical sapphire, vivid cyan tabletop sweep, mirror-chrome infinite reflections, and crisp black-and-white ceramic letterpress.",
-    "diegetic_typography": "Glossy raised 3D acrylic mirrored/ambigram block letters ('I AM A STRANGE LOOP') + stamped archival library card tab ('GEB // RECURSION')."
+    "diegetic_typography": "Glossy raised 3D acrylic mirrored/ambigram block letters ('I AM A STRANGE LOOP') + stamped archival library card tab ('GEB // RECURSION').",
+    "hero_frame_repo_path": "assets/hero-frames/30-douglas-hofstadter.jpg"
   },
   {
     "episode_number": 31,
@@ -887,7 +917,8 @@
     "hero_frame_file": "n24_19_penrose.jpg",
     "physical_world": "Oxford mathematical desk fused with a backlit stained-glass studio filled with silver-soldered translucent Penrose kite-and-dart glass tiles (several elevated on clear acrylic risers for 3D parallax), a beveled hexagonal crystal video tile, a clear glass Penrose tribar, and hand-chalked slate.",
     "color_theory": "Sunlit stained-glass jewel triad \u2014 sapphire, emerald, magenta, and molten amber-gold edged in silver solder against deep Oxford slate indigo.",
-    "diegetic_typography": "Silver-soldered architectural glass-plate lettering ('THE NON-COMPUTABLE MIND') + etched brass index plate ('APERIODIC \u00b7 1989')."
+    "diegetic_typography": "Silver-soldered architectural glass-plate lettering ('THE NON-COMPUTABLE MIND') + etched brass index plate ('APERIODIC \u00b7 1989').",
+    "hero_frame_repo_path": "assets/hero-frames/31-roger-penrose.jpg"
   },
   {
     "episode_number": 32,
@@ -907,7 +938,8 @@
     "hero_frame_file": "n24_20_mcgilchrist.jpg",
     "physical_world": "Split-material vertical diptych shadowbox cleanly divided down the center seam: left side cold anodized aluminum peg-grid, metric rulers, barcode tags, and bagged mechanical gears; right side luminous wet cobalt/vermilion oil paint on glass, sunlit amber resin holding a live emerald fern, and an iridescent songbird wing crossing the boundary.",
     "color_theory": "Deliberate hemispheric split \u2014 stark anodized silver, sterile gray, and signal-red grid colliding with sunlit turquoise, vermilion, emerald, and molten gold.",
-    "diegetic_typography": "Left-side clinical thermal barcode font ('THE EMISSARY') colliding across the center glass seam with right-side hand-brushed gilded glass lettering ('THE MASTER')."
+    "diegetic_typography": "Left-side clinical thermal barcode font ('THE EMISSARY') colliding across the center glass seam with right-side hand-brushed gilded glass lettering ('THE MASTER').",
+    "hero_frame_repo_path": "assets/hero-frames/32-iain-mcgilchrist.jpg"
   },
   {
     "episode_number": 33,
@@ -927,7 +959,8 @@
     "hero_frame_file": "n24_21_leguin.jpg",
     "physical_world": "Pacific Northwest writer's studio chart table built from six stacked bathymetric layers of frosted seafoam, turquoise, and sapphire glass forming backlit Earthsea archipelago islands, tumbled sea-glass pebbles, a gold fountain-pen nib with ultramarine ink, clear-vellum rune slips, and a brass ship's compass bezel framing her reading footage.",
     "color_theory": "Backlit Oregon-coast sea-glass turquoise, seafoam green, deep Pacific cobalt, gleaming antique brass, ultramarine fountain ink, and pearl white.",
-    "diegetic_typography": "Gold-leaf calligraphic display capitals paired with sharp modern bookplate sans: 'SPEAK THE TRUE NAME'."
+    "diegetic_typography": "Gold-leaf calligraphic display capitals paired with sharp modern bookplate sans: 'SPEAK THE TRUE NAME'.",
+    "hero_frame_repo_path": "assets/hero-frames/33-ursula-k-le-guin.jpg"
   },
   {
     "episode_number": 34,
@@ -956,7 +989,8 @@
     "hero_frame_file": "n24_22_herzog.jpg",
     "physical_world": "Heavy-metal 35mm cinema editing suite centered on an illuminated Moviola steel film-viewer gate with machined sprocket clamps, crinkled magma-orange and tropical-emerald theatrical lighting gels, glowing crimson celluloid strips, and a glass dome enclosing a miniature riverboat atop black volcanic basalt.",
     "color_theory": "Brutalist theatrical contrast \u2014 volcanic magma-orange gel, tropical jungle-emerald gel, obsidian basalt black, tungsten amber, and cold machined gunmetal steel.",
-    "diegetic_typography": "Bold white cinema clapperboard grease-pencil & stamped German DIN grotesque ('ECSTATIC TRUTH') + 35mm film edge-code ('REEL 01 // HERZOG')."
+    "diegetic_typography": "Bold white cinema clapperboard grease-pencil & stamped German DIN grotesque ('ECSTATIC TRUTH') + 35mm film edge-code ('REEL 01 // HERZOG').",
+    "hero_frame_repo_path": "assets/hero-frames/34-werner-herzog.jpg"
   },
   {
     "episode_number": 35,
@@ -976,7 +1010,8 @@
     "hero_frame_file": "n24_23_eno.jpg",
     "physical_world": "1980 sonic laboratory centered on a brushed-anodized EMS VCS3 modular synthesizer pin-matrix studded with translucent colored patch pins, coiled turquoise and tangerine silicone patch cables, three fanned jet-black Oblique Strategies prompt cards, and a backlit frosted-acrylic studio monitor bay.",
     "color_theory": "Brushed industrial silver, gallery white, gloss black Oblique Strategies cards, and crisp Bauhaus-like synth-patch accents (turquoise, tangerine, signal-red, yellow).",
-    "diegetic_typography": "Silk-screened anodized synthesizer faceplate legends ('GENERATIVE // 1980') + crisp gallery-print card typography ('SYSTEMS THAT SURPRISE YOU')."
+    "diegetic_typography": "Silk-screened anodized synthesizer faceplate legends ('GENERATIVE // 1980') + crisp gallery-print card typography ('SYSTEMS THAT SURPRISE YOU').",
+    "hero_frame_repo_path": "assets/hero-frames/35-brian-eno.jpg"
   },
   {
     "episode_number": 36,
@@ -1005,6 +1040,7 @@
     "hero_frame_file": "n24_24_cage.jpg",
     "physical_world": "Sunlit New York avant-garde loft prepared-piano harp overlaid with three overlapping clear-acetate Fontana Mix graphic-score sheets (black ink curves, vermilion dots, cobalt time-grids), three translucent emerald-and-gold glass I Ching coins mid-toss, brass screws tucked between copper piano strings, and a beveled clear acrylic lens framing Cage's footage.",
     "color_theory": "Radiant sunlit loft white, gleaming copper-and-gold grand piano strings, Bauhaus graphic-score cobalt and vermilion ink, and translucent emerald glass coins.",
-    "diegetic_typography": "1960s avant-garde concert-program Swiss grotesque printed directly onto the floating top clear acetate sheet: '4'33\" // EVERYTHING IS MUSIC'."
+    "diegetic_typography": "1960s avant-garde concert-program Swiss grotesque printed directly onto the floating top clear acetate sheet: '4'33\" // EVERYTHING IS MUSIC'.",
+    "hero_frame_repo_path": "assets/hero-frames/36-john-cage.jpg"
   }
 ]

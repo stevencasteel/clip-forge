@@ -15,9 +15,8 @@
 *.prproj
 *.drp
 
-# Local 8K/high-res generated image staging & exports
+# Local 8K/high-res scratch staging & raw captures
 **/media/
-**/renders/
 **/exports/
 **/assets_raw/
 *.png
@@ -27,6 +26,19 @@
 *.tiff
 !docs/**/*.png
 !docs/**/*.jpg
+
+# Backed-up project deliverables (kept under GitHub's 50 MB soft limit; >50 MB archival masters go to GitHub Releases)
+!assets/
+!assets/hero-frames/
+!assets/hero-frames/**/*.jpg
+!assets/hero-frames/**/*.png
+!assets/nb3/
+!assets/nb3/**/*.jpg
+!assets/nb3/**/*.png
+!renders/
+!renders/**/*.mp4
+!renders/**/*.png
+!renders/**/*.jpg
 
 # Python / Node / OS / Env
 __pycache__/

@@ -57,11 +57,15 @@
       "status": "ideation",
       "clip_path": "clips/magic-01-the-shiver/clip.json",
       "storyboard_path": "clips/magic-01-the-shiver/storyboard.md",
-      "platforms": ["youtube_shorts", "tiktok", "x"]
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ]
     },
     {
       "slug": "magic-02-same-river",
-      "title": "Different Maps, Same River (Prana · Qi · Ruach · Pneuma · Tao)",
+      "title": "Different Maps, Same River (Prana \u00b7 Qi \u00b7 Ruach \u00b7 Pneuma \u00b7 Tao)",
       "series": "magic",
       "source_slug": "original-narration-steven",
       "narration_by": "stevencasteel",
@@ -69,7 +73,11 @@
       "status": "ideation",
       "clip_path": "clips/magic-02-same-river/clip.json",
       "storyboard_path": "clips/magic-02-same-river/storyboard.md",
-      "platforms": ["youtube_shorts", "tiktok", "x"]
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ]
     },
     {
       "slug": "magic-03-synchronicity",
@@ -81,7 +89,11 @@
       "status": "ideation",
       "clip_path": "clips/magic-03-synchronicity/clip.json",
       "storyboard_path": "clips/magic-03-synchronicity/storyboard.md",
-      "platforms": ["youtube_shorts", "tiktok", "x"]
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ]
     },
     {
       "slug": "magic-04-thought-forms",
@@ -93,7 +105,11 @@
       "status": "ideation",
       "clip_path": "clips/magic-04-thought-forms/clip.json",
       "storyboard_path": "clips/magic-04-thought-forms/storyboard.md",
-      "platforms": ["youtube_shorts", "tiktok", "x"]
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ]
     },
     {
       "slug": "magic-05-as-above-so-below",
@@ -105,7 +121,11 @@
       "status": "ideation",
       "clip_path": "clips/magic-05-as-above-so-below/clip.json",
       "storyboard_path": "clips/magic-05-as-above-so-below/storyboard.md",
-      "platforms": ["youtube_shorts", "tiktok", "x"]
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ]
     },
     {
       "slug": "magic-06-the-space-between",
@@ -117,12 +137,16 @@
       "status": "ideation",
       "clip_path": "clips/magic-06-the-space-between/clip.json",
       "storyboard_path": "clips/magic-06-the-space-between/storyboard.md",
-      "platforms": ["youtube_shorts", "tiktok", "x"]
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ]
     },
     {
       "episode_number": 1,
       "slug": "01-alan-moore",
-      "title": "Alan Moore — Magic Is Language",
+      "title": "Alan Moore \u2014 Magic Is Language",
       "series": "unified-36",
       "source_url": "https://archive.org/details/youtube-MFHn-HzacxY",
       "duration_sec": 54.0,
@@ -131,12 +155,19 @@
       "beat_sheet_path": "clips/01-alan-moore/beat-sheet.md",
       "hyperframes_path": "clips/01-alan-moore/hyperframes_index.html",
       "nb3_asset_plan_path": "clips/01-alan-moore/nb3-asset-plan.md",
-      "platforms": ["youtube_shorts", "tiktok", "x"]
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ],
+      "render_repo_path": "renders/01-alan-moore.mp4",
+      "qa_sheet_repo_path": "renders/qa/01-alan-moore-qa-sheet.png",
+      "nb3_assets_repo_dir": "assets/nb3/01-alan-moore/"
     },
     {
       "episode_number": 2,
       "slug": "02-carl-jung",
-      "title": "Carl Jung — I Don't Believe. I Know.",
+      "title": "Carl Jung \u2014 I Don't Believe. I Know.",
       "series": "unified-36",
       "source_url": "https://archive.org/details/drcarlgustavjung",
       "duration_sec": 60.0,
@@ -145,12 +176,19 @@
       "beat_sheet_path": "clips/02-carl-jung/beat-sheet.md",
       "hyperframes_path": "clips/02-carl-jung/hyperframes_index.html",
       "nb3_asset_plan_path": "clips/02-carl-jung/nb3-asset-plan.md",
-      "platforms": ["youtube_shorts", "tiktok", "x"]
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ],
+      "render_repo_path": "renders/02-carl-jung.mp4",
+      "qa_sheet_repo_path": "renders/qa/02-carl-jung-qa-sheet.png",
+      "nb3_assets_repo_dir": "assets/nb3/02-carl-jung/"
     },
     {
       "episode_number": 3,
       "slug": "03-manly-hall",
-      "title": "Manly P. Hall — Not the Mind (Secret Teachings)",
+      "title": "Manly P. Hall \u2014 Not the Mind (Secret Teachings)",
       "series": "unified-36",
       "source_url": "https://archive.org/details/HermesDoctrines",
       "duration_sec": 60.68,
@@ -159,9 +197,15 @@
       "beat_sheet_path": "clips/03-manly-hall/beat-sheet.md",
       "hyperframes_path": "clips/03-manly-hall/hyperframes_index.html",
       "nb3_asset_plan_path": "clips/03-manly-hall/nb3-asset-plan.md",
-      "platforms": ["youtube_shorts", "tiktok", "x"]
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ],
+      "render_repo_path": "renders/03-manly-hall.mp4",
+      "qa_sheet_repo_path": "renders/qa/03-manly-hall-qa-sheet.png",
+      "nb3_assets_repo_dir": "assets/nb3/03-manly-hall/"
     }
   ],
   "roster_path": "roster-36.json"
 }
-

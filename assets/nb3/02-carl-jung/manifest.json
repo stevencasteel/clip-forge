@@ -1,0 +1,224 @@
+{
+  "episode_number": 2,
+  "slug": "02-carl-jung",
+  "engine": "gemini-nano-banana-3",
+  "total_assets": 12,
+  "p0_count": 5,
+  "p1_count": 7,
+  "output_dir": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3",
+  "assets": [
+    {
+      "id": "NB3-01",
+      "filename": "nb3_01_lightbox_plate.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_01_lightbox_plate.jpg",
+      "priority": "P0",
+      "width": 756,
+      "height": 1344,
+      "aspect_ratio": "9:16",
+      "compositing_mode": "opaque_master",
+      "key_color": null,
+      "description": "Empty blinding ice-white backlit 35mm lightbox with cyan-gray Swiss millimeter ruler borders",
+      "beats": [
+        "01-17"
+      ],
+      "visually_verified": true
+    },
+    {
+      "id": "NB3-02",
+      "filename": "nb3_02_hero_slide_mount.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_02_hero_slide_mount.jpg",
+      "priority": "P0",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1:1",
+      "compositing_mode": "chromakey_green",
+      "key_color": "#00FF00",
+      "description": "Empty-aperture silver-gray CARL JUNG / ZURICH 1959 35mm slide mount (outer + inner aperture keyed)",
+      "beats": [
+        "01-17"
+      ],
+      "visually_verified": true
+    },
+    {
+      "id": "NB3-03",
+      "filename": "nb3_03_brass_loupe.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_03_brass_loupe.jpg",
+      "priority": "P0",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1:1",
+      "compositing_mode": "chromakey_green",
+      "key_color": "#00FF00",
+      "description": "Heavy knurled solid-brass 10x jeweler loupe (outer + inner lens keyed for live 1.85x barrel magnification)",
+      "beats": [
+        "02",
+        "08",
+        "13",
+        "15-17"
+      ],
+      "visually_verified": true
+    },
+    {
+      "id": "NB3-05",
+      "filename": "nb3_05_ruby_filter.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_05_ruby_filter.jpg",
+      "priority": "P0",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1:1",
+      "compositing_mode": "multiply_white",
+      "key_color": "#FFFFFF",
+      "description": "Framed square ruby-red optical glass filter (#C81D11) on pure white for physical multiply blend",
+      "beats": [
+        "04",
+        "10-13",
+        "15-17"
+      ],
+      "visually_verified": true
+    },
+    {
+      "id": "NB3-06",
+      "filename": "nb3_06_cobalt_filter.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_06_cobalt_filter.jpg",
+      "priority": "P0",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1:1",
+      "compositing_mode": "multiply_white",
+      "key_color": "#FFFFFF",
+      "description": "Framed square cobalt-blue optical glass filter (#0052B4) on pure white for physical multiply blend",
+      "beats": [
+        "04",
+        "10",
+        "12-13",
+        "15-17"
+      ],
+      "visually_verified": true
+    },
+    {
+      "id": "NB3-04A",
+      "filename": "nb3_04a_hand_place_slide.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_04a_hand_place_slide.jpg",
+      "priority": "P1",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1:1",
+      "compositing_mode": "chromakey_green",
+      "key_color": "#00FF00",
+      "description": "Multi-turn Archivist Hand Puppet State A: weathered right hand pinching/placing slide corner (white cuff + houndstooth tweed)",
+      "beats": [
+        "01",
+        "09"
+      ],
+      "visually_verified": true
+    },
+    {
+      "id": "NB3-04B",
+      "filename": "nb3_04b_hand_slide_filter.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_04b_hand_slide_filter.jpg",
+      "priority": "P1",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1:1",
+      "compositing_mode": "chromakey_green",
+      "key_color": "#00FF00",
+      "description": "Multi-turn Archivist Hand Puppet State B: same hand in open curved pincer-push pose sliding loupe/glass filter",
+      "beats": [
+        "02",
+        "11",
+        "13",
+        "15"
+      ],
+      "visually_verified": true
+    },
+    {
+      "id": "NB3-04C",
+      "filename": "nb3_04c_hand_wax_pencil.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_04c_hand_wax_pencil.jpg",
+      "priority": "P1",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1:1",
+      "compositing_mode": "chromakey_green",
+      "key_color": "#00FF00",
+      "description": "Multi-turn Archivist Hand Puppet State C: same hand gripping red Chinagraph wax grease-pencil writing on glass",
+      "beats": [
+        "05",
+        "14",
+        "16"
+      ],
+      "visually_verified": true
+    },
+    {
+      "id": "NB3-07",
+      "filename": "nb3_07_slide_scarab.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_07_slide_scarab.jpg",
+      "priority": "P1",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1:1",
+      "compositing_mode": "chromakey_magenta",
+      "key_color": "#FF00FF",
+      "description": "Companion 35mm Kodachrome slide: iridescent emerald-gold scarab beetle (Cetonia aurata) on magenta chromakey",
+      "beats": [
+        "03",
+        "09",
+        "15-17"
+      ],
+      "visually_verified": true
+    },
+    {
+      "id": "NB3-08",
+      "filename": "nb3_08_slide_mandala.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_08_slide_mandala.jpg",
+      "priority": "P1",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1:1",
+      "compositing_mode": "chromakey_green",
+      "key_color": "#00FF00",
+      "description": "Companion 35mm Kodachrome slide: Red Book / stained-glass circular mandala on green chromakey",
+      "beats": [
+        "06",
+        "09",
+        "15-17"
+      ],
+      "visually_verified": true
+    },
+    {
+      "id": "NB3-09",
+      "filename": "nb3_09_slide_watchwork.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_09_slide_watchwork.jpg",
+      "priority": "P1",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1:1",
+      "compositing_mode": "chromakey_green",
+      "key_color": "#00FF00",
+      "description": "Companion 35mm Kodachrome slide: macro Swiss mechanical watch movement on green chromakey",
+      "beats": [
+        "03",
+        "09",
+        "15-17"
+      ],
+      "visually_verified": true
+    },
+    {
+      "id": "NB3-10",
+      "filename": "nb3_10_slide_alps.jpg",
+      "path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/c51dc017-b776-4a51-90aa-ea0aadbe2534/scratch/prod_02_carl_jung/nb3/nb3_10_slide_alps.jpg",
+      "priority": "P1",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1:1",
+      "compositing_mode": "chromakey_green",
+      "key_color": "#00FF00",
+      "description": "Companion 35mm Kodachrome slide: Bollingen snow-capped Swiss Alps peak on green chromakey",
+      "beats": [
+        "09",
+        "15-17"
+      ],
+      "visually_verified": true
+    }
+  ]
+}
