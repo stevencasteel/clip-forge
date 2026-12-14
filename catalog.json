@@ -205,6 +205,66 @@
       "render_repo_path": "renders/03-manly-hall.mp4",
       "qa_sheet_repo_path": "renders/qa/03-manly-hall-qa-sheet.png",
       "nb3_assets_repo_dir": "assets/nb3/03-manly-hall/"
+    },
+    {
+      "episode_number": 4,
+      "slug": "04-alan-watts",
+      "title": "Alan Watts \u2014 You Are the Universe (Mind and World Are Inseparable)",
+      "series": "unified-36",
+      "source_url": "https://archive.org/details/AlanWatts-TheSilentMind-Kqed-1959",
+      "duration_sec": 60.6,
+      "status": "rendered",
+      "clip_path": "clips/04-alan-watts/clip.json",
+      "beat_sheet_path": "clips/04-alan-watts/beat-sheet.md",
+      "hyperframes_path": "clips/04-alan-watts/hyperframes_index.html",
+      "render_repo_path": "renders/04-alan-watts.mp4",
+      "qa_sheet_repo_path": "renders/qa/04-alan-watts-qa-sheet.png",
+      "nb3_assets_repo_dir": "assets/nb3/04-alan-watts/",
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ]
+    },
+    {
+      "episode_number": 5,
+      "slug": "05-joseph-campbell",
+      "title": "Joseph Campbell \u2014 The Hero's Journey (Death & Resurrection Cycle)",
+      "series": "unified-36",
+      "source_url": "https://archive.org/details/youtube-pE8ciMkayVM",
+      "duration_sec": 62.83,
+      "status": "rendered",
+      "clip_path": "clips/05-joseph-campbell/clip.json",
+      "beat_sheet_path": "clips/05-joseph-campbell/beat-sheet.md",
+      "hyperframes_path": "clips/05-joseph-campbell/hyperframes_index.html",
+      "render_repo_path": "renders/05-joseph-campbell.mp4",
+      "qa_sheet_repo_path": "renders/qa/05-joseph-campbell-qa-sheet.png",
+      "nb3_assets_repo_dir": "assets/nb3/05-joseph-campbell/",
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ]
+    },
+    {
+      "episode_number": 6,
+      "slug": "06-ram-dass",
+      "title": "Ram Dass \u2014 Be Here Now (A Wonderful Servant, A Lousy Master)",
+      "series": "unified-36",
+      "source_url": "https://archive.org/details/ramdasstwodialogueswithjeffreymishlove1998",
+      "duration_sec": 57.0,
+      "status": "rendered",
+      "clip_path": "clips/06-ram-dass/clip.json",
+      "beat_sheet_path": "clips/06-ram-dass/beat-sheet.md",
+      "hyperframes_path": "clips/06-ram-dass/hyperframes_index.html",
+      "render_repo_path": "renders/06-ram-dass.mp4",
+      "qa_sheet_repo_path": "renders/qa/06-ram-dass-qa-sheet.png",
+      "nb3_assets_repo_dir": "assets/nb3/06-ram-dass/",
+      "platforms": [
+        "youtube_shorts",
+        "tiktok",
+        "x"
+      ]
     }
   ],
   "roster_path": "roster-36.json"

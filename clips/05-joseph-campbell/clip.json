@@ -1,0 +1,73 @@
+{
+  "episode_number": 5,
+  "slug": "05-joseph-campbell",
+  "title": "THE HERO'S JOURNEY: Death, Resurrection & Return",
+  "speaker": "Joseph Campbell",
+  "source": {
+    "provider": "archive.org",
+    "item_id": "youtube-pE8ciMkayVM",
+    "title": "Joseph Campbell and The Power of Myth \u2014 Ep. 1: The Hero's Adventure (PBS, 1988)",
+    "filename": "pE8ciMkayVM.mp4",
+    "url": "https://archive.org/download/youtube-pE8ciMkayVM/pE8ciMkayVM.mp4",
+    "item_page": "https://archive.org/details/youtube-pE8ciMkayVM",
+    "native_resolution": "854x480 (cropped 4:3 644x480 -> 960x720)",
+    "native_fps": 23.98
+  },
+  "start_sec": 431.45,
+  "end_sec": 494.28,
+  "duration_sec": 62.83,
+  "speech_end_sec": 62.46,
+  "start_hms": "00:07:11.45",
+  "end_hms": "00:08:14.28",
+  "hook_quote": "It's a cycle, it's a going and a return that the hero cycle represents.",
+  "full_transcript": "It's a cycle, it's a going and a return that the hero cycle represents. But then this can be seen also in the simple initiation ritual where a child has to give up his childhood and become an adult, has to die, you might say, to its infantile personality and psyche and come back as a self-responsible adult. It's a fundamental experience that everyone has to undergo. We're in our childhood for at least 14 years and then to get out of that posture of dependency, psychological dependency into one of psychological self-responsibility requires a death and resurrection and that is the basic motif of the hero journey. Leaving one condition, finding the source of life to bring you forth in a richer or more mature or other condition.",
+  "aspect_ratio": "9:16",
+  "resolution_master": "1080x1920",
+  "fps_timeline": 30,
+  "fps_nb3_puppetry": "8",
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "structure": "miniature-3d-proscenium-three-act-monomyth-cycle",
+  "bespoke_physical_world": "Victorian-meets-modern gilded miniature 3D proscenium theater stage with crimson velvet draw-curtains, overhead gel spotlight truss (magenta, turquoise, saffron, violet, amber), sunlit plank wood stage floor with brass footlights, suspended brass fly-wire celestial props (gilded sun, silver crescent moon, painted clouds, winged solar chariot), Balinese Barong guardian wing flats, gouache foreground mountain flats, weathered stagehand velvet-rope puppetry (8 fps), full-stage hand-painted linen Monomyth Wheel cyclorama drop-in, perforated vintage letterpress act ticket stubs, and live backlit ivory marquee lightbox.",
+  "palette": {
+    "velvet_crimson": "#7C131D",
+    "gilded_brass": "#C99B3B",
+    "proscenium_navy": "#121829",
+    "stage_wood": "#B57846",
+    "marquee_ivory": "#FAF4E4",
+    "marquee_ink": "#151310",
+    "marquee_crimson": "#A61C14",
+    "gel_magenta": "#E83E9B",
+    "gel_turquoise": "#29D3E6",
+    "gel_saffron": "#F5B841",
+    "indigo_ordeal": "#252D52"
+  },
+  "style_blend": [
+    "miniature-3d-proscenium-theater-stage",
+    "fly-wire-celestial-stagecraft",
+    "balinese-barong-and-gouache-wing-flats",
+    "translucent-gel-spotlight-cones",
+    "nb3-stagehand-rope-puppetry",
+    "letterpress-ticket-stubs-and-backlit-marquee"
+  ],
+  "hero_keyframe_ref": "assets/hero-frames/05-joseph-campbell.jpg",
+  "files": {
+    "words_json": "clips/05-joseph-campbell/words.json",
+    "kinetic_srt": "clips/05-joseph-campbell/subtitles-kinetic.srt",
+    "beat_sheet": "clips/05-joseph-campbell/beat-sheet.md",
+    "hyperframes_index": "clips/05-joseph-campbell/hyperframes_index.html"
+  },
+  "footage_verification": {
+    "on_camera_coverage_pct": 88,
+    "notes": "100% continuous uninterrupted PBS 1988 medium close-up of Joseph Campbell direct-to-lens in front of warm stained-glass bookshelves (zero Bill Moyers cutaways; first 0.20s behind closed velvet curtains holds Campbell's 431.65s frame); 7.3s mid-climax full-stage Monomyth Wheel cyclorama drop-in over 'death and resurrection / basic motif of the hero journey'."
+  },
+  "nb3_assets": {
+    "source_plates": 10,
+    "rgba_cutouts": 18,
+    "backup_dir": "assets/nb3/05-joseph-campbell/"
+  },
+  "status": "rendered"
+}

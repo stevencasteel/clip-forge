@@ -1,0 +1,70 @@
+{
+  "episode_number": 6,
+  "slug": "06-ram-dass",
+  "title": "BE HERE NOW: A Wonderful Servant, A Lousy Master",
+  "speaker": "Ram Dass",
+  "source": {
+    "provider": "archive.org",
+    "item_id": "ThinkingAllowed-RamDass-PoliticsAndSpirituality-1998",
+    "title": "Thinking Allowed — Ram Dass: Politics and Spirituality (Jeffrey Mishlove, 1998)",
+    "filename": "rd_mishlove_1998.mp4",
+    "native_resolution": "466x360",
+    "native_fps": 29.97
+  },
+  "start_sec": 492.38,
+  "end_sec": 549.38,
+  "duration_sec": 57.0,
+  "speech_end_sec": 54.78,
+  "start_hms": "00:08:12.38",
+  "end_hms": "00:09:09.38",
+  "hook_quote": "To me, the intellect is a very small system within a much larger context.",
+  "full_transcript": "To me, the intellect is a kind of a very small system within a much larger context. And to deny the context in which the intellect functions is to leave one little segment of nature trying to subsume everything under it. It's a lot like the drunk looking for the watch under the street lamp when he lost it up in the alley — 'But there's a light here,' and it's this sort of... What it also does is it makes the whole world object. The intellect makes the world object, because you always think about things. And that always puts you one thought away from where it is. So you're always an alien in your own universe when you mediate everything through your intellect. So the fun is to have your intellect, as Ramakrishna said: it's a wonderful servant, but it's a lousy master. And I think that's probably true.",
+  "aspect_ratio": "9:16",
+  "resolution_master": "1080x1920",
+  "fps_timeline": 30,
+  "fps_nb3_puppetry": "8",
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "structure": "backlit-16mm-light-table-celluloid-mandala-bloom",
+  "bespoke_physical_world": "Radiant backlit saffron, turquoise, and rose celluloid light-table illuminating a central vertical Kodak 16mm filmstrip gate framing warm Kodachrome-graded archival Ram Dass footage, flanked by opposing-parallax tilted archival filmstrips (mudras, temple bells, Himalayas, glowing lotus), four translucent ruby/aqua/amber/sapphire glass cabochon pebbles refracting light across sprocket holes, an 8 fps weathered hand squeezing a vintage teal Dymo mechanical label embosser punching crimson and teal embossed plastic tapes, a full-frame Jaipur saffron-gold lotus mandala stillness pause, and a brushed white-gold gouache BE HERE NOW hero lockup.",
+  "palette": {
+    "saffron_glow": "#F7C873",
+    "turquoise_backlight": "#6BD4DA",
+    "rose_backlight": "#F190A8",
+    "kodak_celluloid": "#141211",
+    "kodak_gold_edge": "#E6A94C",
+    "dymo_teal": "#126E7C",
+    "dymo_crimson": "#B81D24",
+    "ruby_cabochon": "#A81428",
+    "amber_cabochon": "#D98C1C",
+    "gouache_white_gold": "#FBF5E6"
+  },
+  "style_blend": [
+    "backlit-16mm-celluloid-light-table",
+    "opposing-parallax-archival-filmstrips",
+    "translucent-glass-cabochon-refraction",
+    "vintage-dymo-label-embosser-puppetry",
+    "saffron-lotus-mandala-stillness-pause",
+    "gouache-hand-lettered-hero-lockup"
+  ],
+  "hero_keyframe_ref": "assets/hero-frames/06-ram-dass.jpg",
+  "files": {
+    "words_json": "clips/06-ram-dass/words.json",
+    "kinetic_srt": "clips/06-ram-dass/subtitles-kinetic.srt",
+    "beat_sheet": "clips/06-ram-dass/beat-sheet.md",
+    "hyperframes_index": "clips/06-ram-dass/hyperframes_index.html"
+  },
+  "footage_verification": {
+    "on_camera_coverage_pct": 100,
+    "notes": "Continuous uninterrupted solo studio close-up of Ram Dass (Thinking Allowed, 1998) across all 55.24s of live footage plus 1.76s gentle closing smile hold; zero cutaways to interviewer."
+  },
+  "nb3_assets": {
+    "source_plates": 9,
+    "rgba_cutouts": 15,
+    "backup_dir": "assets/nb3/06-ram-dass/"
+  },
+  "status": "rendered"
+}

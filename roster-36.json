@@ -118,7 +118,7 @@
     "slug": "04-alan-watts",
     "name": "Alan Watts",
     "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
-    "status": "hero_frame_ready",
+    "status": "rendered",
     "archive_org_primary": {
       "id": "AlanWatts-Time-Kqed-1959",
       "url": "https://archive.org/details/AlanWatts-Time-Kqed-1959",
@@ -156,7 +156,7 @@
     "slug": "05-joseph-campbell",
     "name": "Joseph Campbell",
     "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
-    "status": "hero_frame_ready",
+    "status": "rendered",
     "archive_org_primary": {
       "id": "youtube-pE8ciMkayVM",
       "url": "https://archive.org/details/youtube-pE8ciMkayVM",
@@ -186,7 +186,7 @@
     "slug": "06-ram-dass",
     "name": "Ram Dass",
     "wing": "Wing 0 \u2014 Founding Legends (Pass-2 Bespoke)",
-    "status": "hero_frame_ready",
+    "status": "rendered",
     "archive_org_primary": {
       "id": "AConversationBetweenRamDassAndTerenceMckenna1992",
       "url": "https://archive.org/details/AConversationBetweenRamDassAndTerenceMckenna1992",

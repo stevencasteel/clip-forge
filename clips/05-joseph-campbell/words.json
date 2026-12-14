@@ -1,0 +1,647 @@
+[
+  {
+    "word": "It's",
+    "start": 0.0,
+    "end": 0.46
+  },
+  {
+    "word": "a",
+    "start": 0.46,
+    "end": 0.64
+  },
+  {
+    "word": "cycle,",
+    "start": 0.64,
+    "end": 1.0
+  },
+  {
+    "word": "it's",
+    "start": 1.34,
+    "end": 1.58
+  },
+  {
+    "word": "a",
+    "start": 1.58,
+    "end": 1.7
+  },
+  {
+    "word": "going",
+    "start": 1.7,
+    "end": 2.02
+  },
+  {
+    "word": "and",
+    "start": 2.02,
+    "end": 2.52
+  },
+  {
+    "word": "a",
+    "start": 2.52,
+    "end": 2.64
+  },
+  {
+    "word": "return",
+    "start": 2.64,
+    "end": 3.14
+  },
+  {
+    "word": "that",
+    "start": 3.14,
+    "end": 3.72
+  },
+  {
+    "word": "the",
+    "start": 3.72,
+    "end": 3.92
+  },
+  {
+    "word": "hero",
+    "start": 3.92,
+    "end": 4.1
+  },
+  {
+    "word": "cycle",
+    "start": 4.1,
+    "end": 4.42
+  },
+  {
+    "word": "represents.",
+    "start": 4.42,
+    "end": 5.06
+  },
+  {
+    "word": "But",
+    "start": 6.26,
+    "end": 6.44
+  },
+  {
+    "word": "then",
+    "start": 6.44,
+    "end": 6.72
+  },
+  {
+    "word": "this",
+    "start": 6.72,
+    "end": 7.1
+  },
+  {
+    "word": "can",
+    "start": 7.1,
+    "end": 7.36
+  },
+  {
+    "word": "be",
+    "start": 7.36,
+    "end": 7.54
+  },
+  {
+    "word": "seen",
+    "start": 7.54,
+    "end": 7.8
+  },
+  {
+    "word": "also",
+    "start": 7.8,
+    "end": 8.16
+  },
+  {
+    "word": "in",
+    "start": 8.16,
+    "end": 8.56
+  },
+  {
+    "word": "the",
+    "start": 8.56,
+    "end": 8.72
+  },
+  {
+    "word": "simple",
+    "start": 8.72,
+    "end": 9.04
+  },
+  {
+    "word": "initiation",
+    "start": 9.04,
+    "end": 9.64
+  },
+  {
+    "word": "ritual",
+    "start": 9.64,
+    "end": 10.26
+  },
+  {
+    "word": "where",
+    "start": 10.26,
+    "end": 11.14
+  },
+  {
+    "word": "a",
+    "start": 11.14,
+    "end": 11.36
+  },
+  {
+    "word": "child",
+    "start": 11.36,
+    "end": 11.8
+  },
+  {
+    "word": "has",
+    "start": 11.8,
+    "end": 12.12
+  },
+  {
+    "word": "to",
+    "start": 12.12,
+    "end": 12.32
+  },
+  {
+    "word": "give",
+    "start": 12.32,
+    "end": 12.48
+  },
+  {
+    "word": "up",
+    "start": 12.48,
+    "end": 12.66
+  },
+  {
+    "word": "his",
+    "start": 12.66,
+    "end": 12.94
+  },
+  {
+    "word": "childhood",
+    "start": 12.94,
+    "end": 13.52
+  },
+  {
+    "word": "and",
+    "start": 13.52,
+    "end": 14.02
+  },
+  {
+    "word": "become",
+    "start": 14.02,
+    "end": 14.28
+  },
+  {
+    "word": "an",
+    "start": 14.28,
+    "end": 14.46
+  },
+  {
+    "word": "adult,",
+    "start": 14.46,
+    "end": 14.94
+  },
+  {
+    "word": "has",
+    "start": 15.52,
+    "end": 15.74
+  },
+  {
+    "word": "to",
+    "start": 15.74,
+    "end": 16.04
+  },
+  {
+    "word": "die,",
+    "start": 16.04,
+    "end": 16.6
+  },
+  {
+    "word": "you",
+    "start": 16.72,
+    "end": 17.02
+  },
+  {
+    "word": "might",
+    "start": 17.02,
+    "end": 17.24
+  },
+  {
+    "word": "say,",
+    "start": 17.24,
+    "end": 17.56
+  },
+  {
+    "word": "to",
+    "start": 17.62,
+    "end": 17.84
+  },
+  {
+    "word": "its",
+    "start": 17.84,
+    "end": 18.02
+  },
+  {
+    "word": "infantile",
+    "start": 18.02,
+    "end": 18.92
+  },
+  {
+    "word": "personality",
+    "start": 18.92,
+    "end": 19.96
+  },
+  {
+    "word": "and",
+    "start": 19.96,
+    "end": 20.46
+  },
+  {
+    "word": "psyche",
+    "start": 20.46,
+    "end": 20.9
+  },
+  {
+    "word": "and",
+    "start": 20.9,
+    "end": 21.66
+  },
+  {
+    "word": "come",
+    "start": 21.66,
+    "end": 21.9
+  },
+  {
+    "word": "back",
+    "start": 21.9,
+    "end": 22.22
+  },
+  {
+    "word": "as",
+    "start": 22.22,
+    "end": 22.68
+  },
+  {
+    "word": "a",
+    "start": 22.68,
+    "end": 23.08
+  },
+  {
+    "word": "self-responsible",
+    "start": 23.08,
+    "end": 24.5
+  },
+  {
+    "word": "adult.",
+    "start": 24.5,
+    "end": 25.2
+  },
+  {
+    "word": "It's",
+    "start": 26.2,
+    "end": 26.68
+  },
+  {
+    "word": "a",
+    "start": 26.68,
+    "end": 26.8
+  },
+  {
+    "word": "fundamental",
+    "start": 26.8,
+    "end": 27.24
+  },
+  {
+    "word": "experience",
+    "start": 27.24,
+    "end": 27.94
+  },
+  {
+    "word": "that",
+    "start": 27.94,
+    "end": 28.16
+  },
+  {
+    "word": "everyone",
+    "start": 28.16,
+    "end": 28.44
+  },
+  {
+    "word": "has",
+    "start": 28.44,
+    "end": 28.82
+  },
+  {
+    "word": "to",
+    "start": 28.82,
+    "end": 29.04
+  },
+  {
+    "word": "undergo.",
+    "start": 29.04,
+    "end": 29.48
+  },
+  {
+    "word": "We're",
+    "start": 30.2,
+    "end": 30.66
+  },
+  {
+    "word": "in",
+    "start": 30.66,
+    "end": 30.96
+  },
+  {
+    "word": "our",
+    "start": 30.96,
+    "end": 31.18
+  },
+  {
+    "word": "childhood",
+    "start": 31.18,
+    "end": 31.84
+  },
+  {
+    "word": "for",
+    "start": 31.84,
+    "end": 32.82
+  },
+  {
+    "word": "at",
+    "start": 32.82,
+    "end": 33.34
+  },
+  {
+    "word": "least",
+    "start": 33.34,
+    "end": 33.58
+  },
+  {
+    "word": "14",
+    "start": 33.58,
+    "end": 34.16
+  },
+  {
+    "word": "years",
+    "start": 34.16,
+    "end": 34.66
+  },
+  {
+    "word": "and",
+    "start": 34.66,
+    "end": 35.6
+  },
+  {
+    "word": "then",
+    "start": 35.6,
+    "end": 35.96
+  },
+  {
+    "word": "to",
+    "start": 35.96,
+    "end": 36.12
+  },
+  {
+    "word": "get",
+    "start": 36.12,
+    "end": 36.28
+  },
+  {
+    "word": "out",
+    "start": 36.28,
+    "end": 36.52
+  },
+  {
+    "word": "of",
+    "start": 36.52,
+    "end": 36.68
+  },
+  {
+    "word": "that",
+    "start": 36.68,
+    "end": 36.94
+  },
+  {
+    "word": "posture",
+    "start": 36.94,
+    "end": 38.66
+  },
+  {
+    "word": "of",
+    "start": 38.66,
+    "end": 39.1
+  },
+  {
+    "word": "dependency,",
+    "start": 39.1,
+    "end": 39.9
+  },
+  {
+    "word": "psychological",
+    "start": 40.34,
+    "end": 40.76
+  },
+  {
+    "word": "dependency",
+    "start": 40.76,
+    "end": 41.62
+  },
+  {
+    "word": "into",
+    "start": 41.62,
+    "end": 42.52
+  },
+  {
+    "word": "one",
+    "start": 42.52,
+    "end": 42.74
+  },
+  {
+    "word": "of",
+    "start": 42.74,
+    "end": 42.96
+  },
+  {
+    "word": "psychological",
+    "start": 42.96,
+    "end": 43.94
+  },
+  {
+    "word": "self-responsibility",
+    "start": 43.94,
+    "end": 45.42
+  },
+  {
+    "word": "requires",
+    "start": 45.42,
+    "end": 46.24
+  },
+  {
+    "word": "a",
+    "start": 46.24,
+    "end": 46.52
+  },
+  {
+    "word": "death",
+    "start": 46.52,
+    "end": 46.86
+  },
+  {
+    "word": "and",
+    "start": 46.86,
+    "end": 47.5
+  },
+  {
+    "word": "resurrection",
+    "start": 47.5,
+    "end": 47.96
+  },
+  {
+    "word": "and",
+    "start": 47.96,
+    "end": 48.38
+  },
+  {
+    "word": "that",
+    "start": 48.38,
+    "end": 48.56
+  },
+  {
+    "word": "is",
+    "start": 48.56,
+    "end": 48.78
+  },
+  {
+    "word": "the",
+    "start": 48.78,
+    "end": 48.98
+  },
+  {
+    "word": "basic",
+    "start": 48.98,
+    "end": 49.28
+  },
+  {
+    "word": "motif",
+    "start": 49.28,
+    "end": 49.68
+  },
+  {
+    "word": "of",
+    "start": 49.68,
+    "end": 49.94
+  },
+  {
+    "word": "the",
+    "start": 49.94,
+    "end": 50.08
+  },
+  {
+    "word": "hero",
+    "start": 50.08,
+    "end": 50.32
+  },
+  {
+    "word": "journey.",
+    "start": 50.32,
+    "end": 50.74
+  },
+  {
+    "word": "Leaving",
+    "start": 50.74,
+    "end": 51.58
+  },
+  {
+    "word": "one",
+    "start": 51.58,
+    "end": 52.46
+  },
+  {
+    "word": "condition,",
+    "start": 52.46,
+    "end": 53.06
+  },
+  {
+    "word": "finding",
+    "start": 53.88,
+    "end": 54.36
+  },
+  {
+    "word": "the",
+    "start": 54.36,
+    "end": 54.86
+  },
+  {
+    "word": "source",
+    "start": 54.86,
+    "end": 55.28
+  },
+  {
+    "word": "of",
+    "start": 55.28,
+    "end": 55.5
+  },
+  {
+    "word": "life",
+    "start": 55.5,
+    "end": 55.74
+  },
+  {
+    "word": "to",
+    "start": 55.74,
+    "end": 56.04
+  },
+  {
+    "word": "bring",
+    "start": 56.04,
+    "end": 56.24
+  },
+  {
+    "word": "you",
+    "start": 56.24,
+    "end": 56.42
+  },
+  {
+    "word": "forth",
+    "start": 56.42,
+    "end": 56.74
+  },
+  {
+    "word": "in",
+    "start": 56.74,
+    "end": 57.62
+  },
+  {
+    "word": "a",
+    "start": 57.62,
+    "end": 58.14
+  },
+  {
+    "word": "richer",
+    "start": 58.14,
+    "end": 60.08
+  },
+  {
+    "word": "or",
+    "start": 60.08,
+    "end": 60.44
+  },
+  {
+    "word": "more",
+    "start": 60.44,
+    "end": 60.62
+  },
+  {
+    "word": "mature",
+    "start": 60.62,
+    "end": 61.12
+  },
+  {
+    "word": "or",
+    "start": 61.12,
+    "end": 61.64
+  },
+  {
+    "word": "other",
+    "start": 61.64,
+    "end": 62.12
+  },
+  {
+    "word": "condition.",
+    "start": 62.12,
+    "end": 62.46
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "episode": "06-ram-dass",
+  "hero_ref": "assets/hero-frames/06-ram-dass.jpg",
+  "rd02_aperture_1080x1920": {
+    "left": 322.9,
+    "top": 600.0,
+    "width": 431.4,
+    "height": 741.4
+  },
+  "assets": [
+    "RD-01_backlit_film_field.jpg",
+    "RD-02_hero_filmstrip_frame.jpg",
+    "RD-03_side_filmstrips_pair.jpg",
+    "RD-04_glass_cabochons_set.jpg",
+    "RD-05a_hand_dymo_open.jpg",
+    "RD-05b_hand_dymo_squeeze.jpg",
+    "RD-06_dymo_tapes_sheet.jpg",
+    "RD-07_be_here_now_gouache.jpg",
+    "RD-08_saffron_lotus_mandala_slide.jpg"
+  ]
+}

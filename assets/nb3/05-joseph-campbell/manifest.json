@@ -1,0 +1,88 @@
+{
+  "episode_number": 5,
+  "slug": "05-joseph-campbell",
+  "title": "Joseph Campbell — The Hero's Journey",
+  "hero_keyframe": "assets/hero-frames/05-joseph-campbell.jpg",
+  "aspect_master": "9:16",
+  "assets": [
+    {
+      "id": "JC-01",
+      "file": "JC-01_proscenium_empty_stage.jpg",
+      "aspect": "9:16",
+      "key": "green_aperture_only",
+      "role": "Victorian-meets-modern gilded proscenium arch, overhead truss with 5 gel spotlights, sunlit wood plank stage floor with brass footlights, blank cream backlit marquee lightbox, pure #00FF00 center aperture."
+    },
+    {
+      "id": "JC-02",
+      "file": "JC-02_velvet_curtains_pair.jpg",
+      "aspect": "1:1",
+      "key": "green",
+      "sprites": ["curtain_left.png", "curtain_right.png"],
+      "role": "Heavy pleated deep crimson velvet stage draw-curtains with gold braided fringe and rope tieback tassels."
+    },
+    {
+      "id": "JC-03",
+      "file": "JC-03_flywire_sun_moon.jpg",
+      "aspect": "1:1",
+      "key": "green",
+      "sprites": ["prop_sun.png", "prop_moon.png", "prop_cloud_left.png", "prop_cloud_right.png"],
+      "role": "Hanging hand-painted gilded wooden sunburst sun & silver-slate crescent moon on brass fly-wires, plus two hand-painted theatrical flat clouds."
+    },
+    {
+      "id": "JC-04",
+      "file": "JC-04_flywire_chariot.jpg",
+      "aspect": "1:1",
+      "key": "green",
+      "sprites": ["prop_chariot.png"],
+      "role": "Carved golden mythological winged solar chariot cutout suspended on two thin brass fly-wires."
+    },
+    {
+      "id": "JC-05",
+      "file": "JC-05_balinese_barong_wings.jpg",
+      "aspect": "3:2",
+      "key": "green",
+      "sprites": ["wing_barong_left.png", "wing_barong_right.png"],
+      "role": "Left & right painted cardboard miniature theater wing flats featuring Balinese Barong guardian masks and fluted classical columns."
+    },
+    {
+      "id": "JC-06",
+      "file": "JC-06_ticket_stubs_sheet.jpg",
+      "aspect": "3:2",
+      "key": "green",
+      "sprites": ["ticket_act1.png", "ticket_act2.png", "ticket_act3.png"],
+      "role": "Three vintage perforated letterpress theater ticket stubs: ACT I · CALL (crimson), ACT II · ORDEAL (indigo), ACT III · RETURN (saffron)."
+    },
+    {
+      "id": "JC-07",
+      "file": "JC-07_hero_wheel_backdrop.jpg",
+      "aspect": "9:16",
+      "key": "none_full_plate",
+      "sprites": ["backdrop_monomyth.jpg"],
+      "role": "Dramatic full-stage hand-painted linen scenic backdrop of the circular Monomyth Hero's Journey wheel (sunburst ascent, compass labyrinth, crescent moon abyss)."
+    },
+    {
+      "id": "JC-08",
+      "file": "JC-08_stagehand_rope_hand.jpg",
+      "aspect": "1:1",
+      "key": "green",
+      "sprites": ["puppet_rope_1.png"],
+      "role": "Stagehand puppet frame 1: weathered hand & dark canvas cuff gripping braided crimson-and-gold fly-rig pull-rope (rest position)."
+    },
+    {
+      "id": "JC-09",
+      "file": "JC-09_mountain_flats.jpg",
+      "aspect": "3:2",
+      "key": "green",
+      "sprites": ["mountain_left.png", "mountain_right.png"],
+      "role": "Left & right painted cardboard foreground theater mountain flats in plum, magenta, and saffron gouache."
+    },
+    {
+      "id": "JC-10",
+      "file": "JC-10_stagehand_rope_tug.jpg",
+      "aspect": "1:1",
+      "key": "green",
+      "sprites": ["puppet_rope_2.png"],
+      "role": "Stagehand puppet frame 2: same hand pulling downward sharply on the braided crimson-and-gold fly-rig pull-rope (tug action state for 8 fps puppetry)."
+    }
+  ]
+}

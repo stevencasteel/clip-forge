@@ -1,0 +1,99 @@
+{
+  "episode": "04-alan-watts",
+  "hero_ref": "assets/hero-frames/04-alan-watts.jpg",
+  "palette": {
+    "bleached_cedar": "#D8C0A2",
+    "washi_cream": "#F4F1E8",
+    "cobalt_bay": "#0E4A84",
+    "water_caustic_cyan": "#74DCEB",
+    "gold_enso": "#DFB03A",
+    "persimmon_vermilion": "#E04826",
+    "prussian_indigo": "#113768",
+    "cinnabar_hanko": "#C83220"
+  },
+  "assets": [
+    {
+      "id": "AW-01",
+      "file": "AW-01_shoji_stage_empty.jpg",
+      "key": "green",
+      "outputs": [
+        "AW-01_shoji_stage.png"
+      ],
+      "aperture_1080x1920": [
+        444.3,
+        100.0,
+        382.9,
+        1647.1
+      ]
+    },
+    {
+      "id": "AW-02",
+      "file": "AW-02_shoji_doors_pair.jpg",
+      "key": "green",
+      "outputs": [
+        "AW-02_door_left.png",
+        "AW-02_door_right.png"
+      ]
+    },
+    {
+      "id": "AW-03",
+      "file": "AW-03_gold_enso_stages.jpg",
+      "key": "black",
+      "outputs": [
+        "AW-03_enso_1.png",
+        "AW-03_enso_2.png",
+        "AW-03_enso_3.png"
+      ]
+    },
+    {
+      "id": "AW-04",
+      "file": "AW-04_waves_layer1.jpg",
+      "key": "green",
+      "outputs": [
+        "AW-04_waves_fg.png"
+      ]
+    },
+    {
+      "id": "AW-05",
+      "file": "AW-05_waves_layer2.jpg",
+      "key": "green",
+      "outputs": [
+        "AW-05_waves_mid.png"
+      ]
+    },
+    {
+      "id": "AW-06",
+      "file": "AW-06_hand_sumi_brush.jpg",
+      "key": "green",
+      "outputs": [
+        "AW-06_hand_brush.png"
+      ]
+    },
+    {
+      "id": "AW-07",
+      "file": "AW-07_hand_hanko_stamp.jpg",
+      "key": "green",
+      "outputs": [
+        "AW-07_hand_hanko.png"
+      ]
+    },
+    {
+      "id": "AW-08",
+      "file": "AW-08_water_caustics_droplets.jpg",
+      "key": "screen",
+      "outputs": [
+        "AW-08_caustics_screen.jpg"
+      ]
+    },
+    {
+      "id": "AW-09",
+      "file": "AW-09_ikko_sensory_cutouts.jpg",
+      "key": "green",
+      "outputs": [
+        "AW-09_eye_sun.png",
+        "AW-09_zen_rock.png",
+        "AW-09_sound_conch.png"
+      ]
+    }
+  ]
+}

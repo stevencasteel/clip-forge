@@ -1,0 +1,667 @@
+[
+  {
+    "word": "The",
+    "start": 0.2,
+    "end": 0.3
+  },
+  {
+    "word": "sun",
+    "start": 0.3,
+    "end": 0.56
+  },
+  {
+    "word": "is",
+    "start": 0.56,
+    "end": 0.88
+  },
+  {
+    "word": "light",
+    "start": 0.88,
+    "end": 1.18
+  },
+  {
+    "word": "but",
+    "start": 1.18,
+    "end": 1.54
+  },
+  {
+    "word": "only",
+    "start": 1.54,
+    "end": 1.86
+  },
+  {
+    "word": "because",
+    "start": 1.86,
+    "end": 2.18
+  },
+  {
+    "word": "of",
+    "start": 2.18,
+    "end": 2.4
+  },
+  {
+    "word": "eyes.",
+    "start": 2.4,
+    "end": 2.9
+  },
+  {
+    "word": "Rocks",
+    "start": 4.12,
+    "end": 4.12
+  },
+  {
+    "word": "are",
+    "start": 4.12,
+    "end": 4.42
+  },
+  {
+    "word": "hard",
+    "start": 4.42,
+    "end": 4.92
+  },
+  {
+    "word": "but",
+    "start": 4.92,
+    "end": 5.32
+  },
+  {
+    "word": "only",
+    "start": 5.32,
+    "end": 5.6
+  },
+  {
+    "word": "because",
+    "start": 5.6,
+    "end": 5.98
+  },
+  {
+    "word": "of",
+    "start": 5.98,
+    "end": 6.2
+  },
+  {
+    "word": "soft",
+    "start": 6.2,
+    "end": 6.5
+  },
+  {
+    "word": "fingers.",
+    "start": 6.5,
+    "end": 7.0
+  },
+  {
+    "word": "Falling",
+    "start": 9.38,
+    "end": 9.38
+  },
+  {
+    "word": "rocks",
+    "start": 9.38,
+    "end": 9.76
+  },
+  {
+    "word": "are",
+    "start": 9.76,
+    "end": 10.0
+  },
+  {
+    "word": "noisy",
+    "start": 10.0,
+    "end": 10.44
+  },
+  {
+    "word": "but",
+    "start": 10.44,
+    "end": 11.28
+  },
+  {
+    "word": "only",
+    "start": 11.28,
+    "end": 11.6
+  },
+  {
+    "word": "because",
+    "start": 11.6,
+    "end": 12.02
+  },
+  {
+    "word": "of",
+    "start": 12.02,
+    "end": 12.66
+  },
+  {
+    "word": "sensitive",
+    "start": 12.66,
+    "end": 13.12
+  },
+  {
+    "word": "human",
+    "start": 13.12,
+    "end": 13.62
+  },
+  {
+    "word": "ears.",
+    "start": 13.62,
+    "end": 14.02
+  },
+  {
+    "word": "We",
+    "start": 15.14,
+    "end": 15.32
+  },
+  {
+    "word": "cannot",
+    "start": 15.32,
+    "end": 15.68
+  },
+  {
+    "word": "form",
+    "start": 15.68,
+    "end": 16.02
+  },
+  {
+    "word": "any",
+    "start": 16.02,
+    "end": 16.46
+  },
+  {
+    "word": "idea",
+    "start": 16.46,
+    "end": 16.96
+  },
+  {
+    "word": "at",
+    "start": 16.96,
+    "end": 17.2
+  },
+  {
+    "word": "all",
+    "start": 17.2,
+    "end": 17.6
+  },
+  {
+    "word": "of",
+    "start": 17.6,
+    "end": 18.28
+  },
+  {
+    "word": "what",
+    "start": 18.28,
+    "end": 18.48
+  },
+  {
+    "word": "the",
+    "start": 18.48,
+    "end": 18.66
+  },
+  {
+    "word": "world",
+    "start": 18.66,
+    "end": 18.9
+  },
+  {
+    "word": "would",
+    "start": 18.9,
+    "end": 19.1
+  },
+  {
+    "word": "be",
+    "start": 19.1,
+    "end": 19.26
+  },
+  {
+    "word": "like",
+    "start": 19.26,
+    "end": 19.78
+  },
+  {
+    "word": "without",
+    "start": 19.78,
+    "end": 20.86
+  },
+  {
+    "word": "an",
+    "start": 20.86,
+    "end": 21.22
+  },
+  {
+    "word": "observing",
+    "start": 21.22,
+    "end": 21.6
+  },
+  {
+    "word": "mind.",
+    "start": 21.6,
+    "end": 21.98
+  },
+  {
+    "word": "Even",
+    "start": 23.18,
+    "end": 23.38
+  },
+  {
+    "word": "such",
+    "start": 23.38,
+    "end": 23.62
+  },
+  {
+    "word": "things",
+    "start": 23.62,
+    "end": 23.96
+  },
+  {
+    "word": "as",
+    "start": 23.96,
+    "end": 24.42
+  },
+  {
+    "word": "duration,",
+    "start": 24.42,
+    "end": 25.84
+  },
+  {
+    "word": "the",
+    "start": 27.46,
+    "end": 27.74
+  },
+  {
+    "word": "span",
+    "start": 27.74,
+    "end": 28.04
+  },
+  {
+    "word": "of",
+    "start": 28.04,
+    "end": 28.18
+  },
+  {
+    "word": "time",
+    "start": 28.18,
+    "end": 28.56
+  },
+  {
+    "word": "depend",
+    "start": 28.56,
+    "end": 29.26
+  },
+  {
+    "word": "upon",
+    "start": 29.26,
+    "end": 29.64
+  },
+  {
+    "word": "the",
+    "start": 29.64,
+    "end": 29.8
+  },
+  {
+    "word": "human",
+    "start": 29.8,
+    "end": 30.04
+  },
+  {
+    "word": "mind",
+    "start": 30.04,
+    "end": 30.38
+  },
+  {
+    "word": "to",
+    "start": 30.38,
+    "end": 30.76
+  },
+  {
+    "word": "appreciate.",
+    "start": 30.76,
+    "end": 31.2
+  },
+  {
+    "word": "Space",
+    "start": 32.16,
+    "end": 32.74
+  },
+  {
+    "word": "depends",
+    "start": 32.74,
+    "end": 33.6
+  },
+  {
+    "word": "on",
+    "start": 33.6,
+    "end": 33.98
+  },
+  {
+    "word": "a",
+    "start": 33.98,
+    "end": 34.12
+  },
+  {
+    "word": "human",
+    "start": 34.12,
+    "end": 34.36
+  },
+  {
+    "word": "mind",
+    "start": 34.36,
+    "end": 34.82
+  },
+  {
+    "word": "to",
+    "start": 34.82,
+    "end": 35.38
+  },
+  {
+    "word": "observe",
+    "start": 35.38,
+    "end": 36.3
+  },
+  {
+    "word": "the",
+    "start": 36.3,
+    "end": 36.84
+  },
+  {
+    "word": "world",
+    "start": 36.84,
+    "end": 37.06
+  },
+  {
+    "word": "from",
+    "start": 37.06,
+    "end": 37.34
+  },
+  {
+    "word": "a",
+    "start": 37.34,
+    "end": 37.48
+  },
+  {
+    "word": "particular",
+    "start": 37.48,
+    "end": 37.82
+  },
+  {
+    "word": "position",
+    "start": 37.82,
+    "end": 38.34
+  },
+  {
+    "word": "and",
+    "start": 38.34,
+    "end": 38.62
+  },
+  {
+    "word": "so",
+    "start": 38.62,
+    "end": 38.84
+  },
+  {
+    "word": "know",
+    "start": 38.84,
+    "end": 39.06
+  },
+  {
+    "word": "that",
+    "start": 39.06,
+    "end": 39.26
+  },
+  {
+    "word": "there",
+    "start": 39.26,
+    "end": 39.44
+  },
+  {
+    "word": "are",
+    "start": 39.44,
+    "end": 39.58
+  },
+  {
+    "word": "things",
+    "start": 39.58,
+    "end": 39.82
+  },
+  {
+    "word": "which",
+    "start": 39.82,
+    "end": 40.3
+  },
+  {
+    "word": "are",
+    "start": 40.3,
+    "end": 40.48
+  },
+  {
+    "word": "distant",
+    "start": 40.48,
+    "end": 40.74
+  },
+  {
+    "word": "from",
+    "start": 40.74,
+    "end": 41.08
+  },
+  {
+    "word": "it.",
+    "start": 41.08,
+    "end": 41.28
+  },
+  {
+    "word": "Without",
+    "start": 42.2,
+    "end": 42.52
+  },
+  {
+    "word": "this",
+    "start": 42.52,
+    "end": 42.88
+  },
+  {
+    "word": "mind",
+    "start": 42.88,
+    "end": 43.3
+  },
+  {
+    "word": "there",
+    "start": 43.3,
+    "end": 44.28
+  },
+  {
+    "word": "could",
+    "start": 44.28,
+    "end": 44.48
+  },
+  {
+    "word": "not",
+    "start": 44.48,
+    "end": 44.66
+  },
+  {
+    "word": "be",
+    "start": 44.66,
+    "end": 44.88
+  },
+  {
+    "word": "any",
+    "start": 44.88,
+    "end": 45.14
+  },
+  {
+    "word": "world",
+    "start": 45.14,
+    "end": 45.44
+  },
+  {
+    "word": "that",
+    "start": 45.44,
+    "end": 45.66
+  },
+  {
+    "word": "we",
+    "start": 45.66,
+    "end": 45.82
+  },
+  {
+    "word": "could",
+    "start": 45.82,
+    "end": 45.98
+  },
+  {
+    "word": "think",
+    "start": 45.98,
+    "end": 46.2
+  },
+  {
+    "word": "about",
+    "start": 46.2,
+    "end": 46.42
+  },
+  {
+    "word": "or",
+    "start": 46.42,
+    "end": 46.72
+  },
+  {
+    "word": "conceive",
+    "start": 46.72,
+    "end": 47.18
+  },
+  {
+    "word": "or",
+    "start": 47.18,
+    "end": 47.4
+  },
+  {
+    "word": "imagine",
+    "start": 47.4,
+    "end": 47.8
+  },
+  {
+    "word": "in",
+    "start": 47.8,
+    "end": 48.3
+  },
+  {
+    "word": "any",
+    "start": 48.3,
+    "end": 48.56
+  },
+  {
+    "word": "way",
+    "start": 48.56,
+    "end": 48.76
+  },
+  {
+    "word": "whatsoever.",
+    "start": 48.76,
+    "end": 49.18
+  },
+  {
+    "word": "And",
+    "start": 50.06,
+    "end": 50.08
+  },
+  {
+    "word": "so",
+    "start": 50.08,
+    "end": 50.26
+  },
+  {
+    "word": "this",
+    "start": 50.26,
+    "end": 50.48
+  },
+  {
+    "word": "shows",
+    "start": 50.48,
+    "end": 50.78
+  },
+  {
+    "word": "in",
+    "start": 50.78,
+    "end": 51.18
+  },
+  {
+    "word": "a",
+    "start": 51.18,
+    "end": 51.3
+  },
+  {
+    "word": "very",
+    "start": 51.3,
+    "end": 51.52
+  },
+  {
+    "word": "clear",
+    "start": 51.52,
+    "end": 51.76
+  },
+  {
+    "word": "way",
+    "start": 51.76,
+    "end": 52.14
+  },
+  {
+    "word": "that",
+    "start": 52.14,
+    "end": 52.96
+  },
+  {
+    "word": "our",
+    "start": 52.96,
+    "end": 53.48
+  },
+  {
+    "word": "mind",
+    "start": 53.48,
+    "end": 53.82
+  },
+  {
+    "word": "and",
+    "start": 53.82,
+    "end": 54.18
+  },
+  {
+    "word": "the",
+    "start": 54.18,
+    "end": 54.3
+  },
+  {
+    "word": "external",
+    "start": 54.3,
+    "end": 54.68
+  },
+  {
+    "word": "world",
+    "start": 54.68,
+    "end": 55.2
+  },
+  {
+    "word": "go",
+    "start": 55.2,
+    "end": 56.0
+  },
+  {
+    "word": "together.",
+    "start": 56.0,
+    "end": 56.44
+  },
+  {
+    "word": "They",
+    "start": 57.64,
+    "end": 57.9
+  },
+  {
+    "word": "are",
+    "start": 57.9,
+    "end": 58.32
+  },
+  {
+    "word": "inseparable",
+    "start": 58.32,
+    "end": 59.6
+  },
+  {
+    "word": "differences.",
+    "start": 59.6,
+    "end": 60.24
+  }
+]

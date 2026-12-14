@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+<title>Episode 06 — Ram Dass: Be Here Now</title>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/camera-rig.js"></script>
+<script src="assets/caption-engine.js"></script>
+<style>
+  @font-face {
+    font-family: "JetBrains Mono";
+    src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype");
+    font-weight: 700 800;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Inter";
+    src: url("assets/fonts/Inter-Bold.ttf") format("truetype");
+    font-weight: 700 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Archivo Black";
+    src: url("assets/fonts/ArchivoBlack.ttf") format("truetype");
+    font-weight: 400 900;
+    font-style: normal;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html, body {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #f5d8a8;
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  #root {
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #f5d8a8;
+  }
+
+  #camera-rig {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    transform-origin: 540px 960px;
+    will-change: transform;
+  }
+
+  /* ==============================================================
+     LAYER 0: BACKLIT SAFFRON / TURQUOISE / ROSE LIGHT-TABLE (RD-01)
+     ============================================================== */
+  #bg-light-table {
+    position: absolute;
+    left: -32px;
+    top: -56px;
+    width: 1144px;
+    height: 2032px;
+    object-fit: cover;
+    display: block;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  #light-table-glow {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background: radial-gradient(
+      ellipse 64% 48% at 50% 49%,
+      rgba(255, 245, 212, 0.34) 0%,
+      rgba(252, 200, 118, 0.14) 52%,
+      rgba(220, 110, 138, 0.08) 100%
+    );
+    
+    opacity: 0.36;
+  }
+
+  /* Subtle warm tungsten streetlamp pool for Beat 07-08 */
+  #streetlamp-vignette {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+    pointer-events: none;
+    background: radial-gradient(
+      ellipse 42% 34% at 50% 49%,
+      rgba(255, 224, 140, 0.18) 0%,
+      rgba(36, 18, 8, 0.42) 66%,
+      rgba(14, 8, 6, 0.72) 100%
+    );
+    opacity: 0;
+  }
+
+  /* ==============================================================
+     LAYER 1: OPPOSING-PARALLAX ARCHIVAL SIDE FILMSTRIPS (RD-03)
+     ============================================================== */
+  .side-strip-col {
+    position: absolute;
+    top: -620px;
+    width: 282px;
+    height: 3120px;
+    z-index: 6;
+    pointer-events: none;
+    will-change: transform, opacity;
+  }
+  #strip-left-wrap {
+    left: -18px;
+    transform-origin: 141px 1560px;
+  }
+  #strip-right-wrap {
+    left: 816px;
+    transform-origin: 141px 1560px;
+  }
+  .side-strip-track {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 282px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    will-change: transform;
+  }
+  .side-strip-img {
+    width: 282px;
+    height: 1003px;
+    display: block;
+  }
+
+  /* ==============================================================
+     LAYER 2: CENTRAL KODAK 16MM HERO FILMSTRIP + LIVE RAM DASS GATE
+     Exact measured RD-02 gate at 1080x1920:
+       Inner transparent hole: left=345.7, top=654.3, w=388.6, h=587.1
+       Left sprocket ends at 334.3; right sprocket starts at 745.7
+       Video gate box: left=340, top=650, width=400, height=596 (zero sprocket bleed!)
+     ============================================================== */
+  #hero-film-rig {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    z-index: 12;
+    transform-origin: 540px 960px;
+    will-change: transform;
+  }
+
+  #gate-backdrop {
+    position: absolute;
+    left: 340px;
+    top: 650px;
+    width: 400px;
+    height: 596px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #0b0907 0%, #14100b 45%, #0c0a07 100%);
+    z-index: 12;
+  }
+
+  /* Live Ram Dass footage inside the 16mm film gate (NO CSS filter on video!) */
+  #ram-dass-video {
+    position: absolute;
+    left: -95px;
+    bottom: 0px;
+    width: 590px;
+    height: 472px;
+    object-fit: cover;
+    display: block;
+    z-index: 13;
+  }
+
+  /* Warm dark Kodachrome edge softness over the top/bottom studio seam */
+  #gate-inner-vignette {
+    position: absolute;
+    inset: 0;
+    z-index: 14;
+    pointer-events: none;
+    background:
+      linear-gradient(180deg, #0b0907 0%, rgba(11, 9, 7, 0.85) 14%, rgba(11, 9, 7, 0) 28%, rgba(11, 9, 7, 0) 86%, rgba(11, 9, 7, 0.55) 100%),
+      radial-gradient(ellipse 84% 78% at 50% 56%, rgba(255, 224, 160, 0.05) 55%, rgba(12, 8, 5, 0.42) 100%);
+  }
+
+  /* Subtle warm amber celluloid splice glint on gate advance */
+  #gate-flash {
+    position: absolute;
+    inset: 0;
+    z-index: 14;
+    pointer-events: none;
+    background: radial-gradient(circle at 50% 50%, rgba(255, 232, 168, 0.72) 0%, rgba(255, 168, 72, 0.30) 65%, rgba(255, 130, 50, 0) 100%);
+    
+    opacity: 0;
+  }
+
+  #hero-filmstrip-frame {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1080px;
+    height: 1920px;
+    display: block;
+    z-index: 15;
+    pointer-events: none;
+  }
+
+  /* Subtle diegetic Kodak editorial registration crosshair ticks (Beat 10) */
+  #editorial-ticks {
+    position: absolute;
+    left: 256px;
+    top: 626px;
+    width: 568px;
+    height: 644px;
+    z-index: 16;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  /* ==============================================================
+     LAYER 3: TRANSLUCENT BOROSILICATE GLASS CABOCHONS (RD-04)
+     ============================================================== */
+  .cabochon {
+    position: absolute;
+    z-index: 26;
+    pointer-events: none;
+    will-change: transform, opacity;
+  }
+  #cab-ruby-tl     { left: 112px; top: 96px;   width: 196px; height: 196px; }
+  #cab-aqua-tr     { left: 678px; top: 82px;   width: 204px; height: 204px; }
+  #cab-aqua-ml     { left: -42px; top: 556px;  width: 178px; height: 178px; }
+  #cab-amber-mr    { left: 936px; top: 982px;  width: 178px; height: 178px; }
+  #cab-amber-bl    { left: -30px; top: 1152px; width: 174px; height: 174px; }
+  #cab-ruby-bl     { left: 32px;  top: 1624px; width: 184px; height: 184px; }
+  #cab-sapphire-br { left: 904px; top: 1582px; width: 186px; height: 186px; }
+
+  /* ==============================================================
+     LAYER 4: MID-VIDEO SAFFRON LOTUS MANDALA STILLNESS SLIDE (RD-08)
+     ============================================================== */
+  #mandala-wrap {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    z-index: 34;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+    will-change: transform, opacity;
+  }
+  #mandala-img {
+    position: absolute;
+    left: -54px;
+    top: -96px;
+    width: 1188px;
+    height: 2112px;
+    object-fit: cover;
+    display: block;
+    transform-origin: 594px 1056px;
+    will-change: transform;
+  }
+  #mandala-halo {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 50%, rgba(255, 240, 185, 0.28) 0%, rgba(255, 200, 90, 0.06) 44%, rgba(65, 20, 8, 0.24) 100%);
+    pointer-events: none;
+  }
+
+  /* ==============================================================
+     LAYER 5: 8 FPS VINTAGE TEAL DYMO EMBOSSER HAND (RD-05a/b)
+     Flush to right viewport edge so wrist NEVER floats!
+     ============================================================== */
+  #dymo-hand-rig {
+    position: absolute;
+    right: -18px;
+    top: 1078px;
+    width: 600px;
+    height: 600px;
+    z-index: 44;
+    pointer-events: none;
+    transform-origin: 95% 85%;
+    will-change: transform, opacity;
+  }
+  .dymo-hand-frame {
+    position: absolute;
+    inset: 0;
+    width: 600px;
+    height: 600px;
+    object-fit: contain;
+    display: block;
+  }
+
+  /* ==============================================================
+     LAYER 6: EMBOSSED DYMO TAPES (RD-06a/b/c) & GOUACHE TITLE (RD-07)
+     ============================================================== */
+  #gouache-hook {
+    position: absolute;
+    left: 110px;
+    top: 238px;
+    width: 860px;
+    height: auto;
+    z-index: 48;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  #gouache-finale {
+    position: absolute;
+    left: 78px;
+    top: 1344px;
+    width: 924px;
+    height: auto;
+    z-index: 50;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  #tape-reel-top {
+    position: absolute;
+    left: 132px;
+    top: 444px;
+    width: 486px;
+    height: auto;
+    z-index: 48;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  #tape-loving-top {
+    position: absolute;
+    left: 266px;
+    top: 176px;
+    width: 548px;
+    height: auto;
+    z-index: 48;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  #tape-be-here-mid {
+    position: absolute;
+    left: 288px;
+    top: 1308px;
+    width: 504px;
+    height: auto;
+    z-index: 48;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  /* Hero Finale Dual Embossed Tapes matching 06-ram-dass.jpg */
+  #tape-finale-left {
+    position: absolute;
+    left: 112px;
+    top: 1564px;
+    width: 492px;
+    height: auto;
+    z-index: 50;
+    pointer-events: none;
+    opacity: 0;
+  }
+  #tape-finale-right {
+    position: absolute;
+    left: 598px;
+    top: 1554px;
+    width: 374px;
+    height: auto;
+    z-index: 50;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  /* ==============================================================
+     LAYER 7: WCAG-AA KINETIC DYMO CAPTION DOCK
+     Clean flex centering (no CSS transform conflict with GSAP!)
+     ============================================================== */
+  #caption-dock {
+    position: absolute;
+    left: 88px;
+    right: 88px;
+    bottom: 224px;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 66;
+  }
+  #caption-dock.ml-preset-dymo-strip .ml-cap-card {
+    position: absolute;
+    left: auto;
+    top: auto;
+    transform: none;
+    max-width: 860px;
+    width: max-content;
+    padding: 15px 30px 16px 30px;
+    background: linear-gradient(180deg, #242120 0%, #141211 48%, #0E0C0B 100%);
+    border: 2px solid #4A4038;
+    border-radius: 3px;
+    box-shadow:
+      inset 0 2px 0 rgba(255, 240, 210, 0.24),
+      inset 0 -2px 0 rgba(0, 0, 0, 0.72),
+      0 14px 28px rgba(20, 8, 4, 0.58);
+  }
+  #caption-dock.ml-preset-dymo-strip .ml-cap-meta {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #E8C988;
+    margin-bottom: 6px;
+  }
+  #caption-dock.ml-preset-dymo-strip .ml-cap-word {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 35px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    margin: 0 11px;
+    color: #C4BEB6;
+  }
+  #caption-dock.ml-preset-dymo-strip .ml-cap-word.is-spoken {
+    color: #FFFDF8;
+  }
+  #caption-dock.ml-preset-dymo-strip .ml-cap-word.is-active {
+    color: #FFD95A;
+    transform: scale(1.06) translateY(-1px);
+  }
+  #caption-dock.ml-preset-dymo-strip .ml-cap-word.is-hot.is-spoken {
+    color: #FFE48A;
+  }
+  #caption-dock.ml-preset-dymo-strip .ml-cap-word.is-hot.is-active {
+    color: #FFD95A;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 5px;
+    transform: scale(1.08) translateY(-2px);
+  }
+</style>
+</head>
+<body>
+  <div id="root" data-composition-id="root" data-width="1080" data-height="1920" data-start="0" data-duration="57.0">
+    <div id="camera-rig" data-layout-allow-overflow>
+      <!-- LAYER 0: Backlit Light-Table Base -->
+      <img id="bg-light-table" src="assets/RD-01_backlit_film_field.jpg" alt="" data-layout-allow-overflow />
+      <div id="light-table-glow" data-layout-allow-overflow></div>
+
+      <!-- LAYER 1: Left & Right Opposing-Parallax Archival Filmstrips -->
+      <div id="strip-left-wrap" class="side-strip-col" data-layout-allow-overflow>
+        <div id="strip-left-track" class="side-strip-track" data-layout-allow-overflow>
+          <img class="side-strip-img" src="assets/RD-03_strip_left.png" alt="" />
+          <img class="side-strip-img" src="assets/RD-03_strip_left.png" alt="" />
+          <img class="side-strip-img" src="assets/RD-03_strip_left.png" alt="" />
+        </div>
+      </div>
+      <div id="strip-right-wrap" class="side-strip-col" data-layout-allow-overflow>
+        <div id="strip-right-track" class="side-strip-track" data-layout-allow-overflow>
+          <img class="side-strip-img" src="assets/RD-03_strip_right.png" alt="" />
+          <img class="side-strip-img" src="assets/RD-03_strip_right.png" alt="" />
+          <img class="side-strip-img" src="assets/RD-03_strip_right.png" alt="" />
+        </div>
+      </div>
+
+      <!-- LAYER 2: Center Kodak 16mm Filmstrip & Live Ram Dass Footage -->
+      <div id="hero-film-rig" data-layout-allow-overflow>
+        <div id="gate-backdrop" data-layout-allow-overflow>
+          <video id="ram-dass-video" class="clip" data-start="0" data-duration="57.0" muted playsinline preload="auto" src="assets/clip_raw.mp4"></video>
+          <div id="gate-inner-vignette"></div>
+          <div id="gate-flash"></div>
+        </div>
+        <img id="hero-filmstrip-frame" src="assets/RD-02_hero_filmstrip.png" alt="" data-layout-allow-overflow />
+
+        <!-- Subtle Editorial 16mm Registration Marks (Beat 10) -->
+        <svg id="editorial-ticks" viewBox="0 0 568 644" fill="none">
+          <path d="M 18 52 L 18 18 L 52 18" stroke="#F8D88A" stroke-width="3" stroke-linecap="square" />
+          <path d="M 550 52 L 550 18 L 516 18" stroke="#F8D88A" stroke-width="3" stroke-linecap="square" />
+          <path d="M 18 592 L 18 626 L 52 626" stroke="#F8D88A" stroke-width="3" stroke-linecap="square" />
+          <path d="M 550 592 L 550 626 L 516 626" stroke="#F8D88A" stroke-width="3" stroke-linecap="square" />
+          <text x="64" y="34" fill="#F8D88A" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" letter-spacing="4">KODAK 16MM // GATE 06</text>
+        </svg>
+      </div>
+
+      <!-- Streetlamp Warm Pool Overlay (Beat 07-08) -->
+      <div id="streetlamp-vignette" data-layout-allow-overflow></div>
+
+      <!-- LAYER 3: Translucent Glass Cabochon Pebbles -->
+      <img id="cab-ruby-tl"     class="cabochon" src="assets/RD-04_cabochon_ruby.png" alt="" data-layout-allow-overflow />
+      <img id="cab-aqua-tr"     class="cabochon" src="assets/RD-04_cabochon_aqua.png" alt="" data-layout-allow-overflow />
+      <img id="cab-aqua-ml"     class="cabochon" src="assets/RD-04_cabochon_aqua.png" alt="" data-layout-allow-overflow />
+      <img id="cab-amber-mr"    class="cabochon" src="assets/RD-04_cabochon_amber.png" alt="" data-layout-allow-overflow />
+      <img id="cab-amber-bl"    class="cabochon" src="assets/RD-04_cabochon_amber.png" alt="" data-layout-allow-overflow />
+      <img id="cab-ruby-bl"     class="cabochon" src="assets/RD-04_cabochon_ruby.png" alt="" data-layout-allow-overflow />
+      <img id="cab-sapphire-br" class="cabochon" src="assets/RD-04_cabochon_sapphire.png" alt="" data-layout-allow-overflow />
+
+      <!-- LAYER 4: Mid-Video Saffron Lotus Mandala Stillness Slide (RD-08) -->
+      <div id="mandala-wrap" data-layout-allow-overflow>
+        <img id="mandala-img" src="assets/RD-08_saffron_lotus_mandala_slide.jpg" alt="" data-layout-allow-overflow />
+        <div id="mandala-halo"></div>
+      </div>
+
+      <!-- LAYER 5: Vintage Teal Dymo Embosser Hand (8 fps open <-> squeeze) -->
+      <div id="dymo-hand-rig" data-layout-allow-overflow>
+        <img id="dymo-open" class="dymo-hand-frame" src="assets/RD-05a_hand_dymo_open.png" alt="" />
+        <img id="dymo-squeeze" class="dymo-hand-frame" src="assets/RD-05b_hand_dymo_squeeze.png" alt="" />
+      </div>
+
+      <!-- LAYER 6: Embossed Dymo Tapes & Brushed White-Gold Gouache Title -->
+      <img id="gouache-hook"      src="assets/RD-07_be_here_now_gouache.png" alt="" data-layout-allow-overlap />
+      <img id="tape-reel-top"     src="assets/RD-06a_tape_reel_1974.png" alt="" data-layout-allow-overlap />
+      <img id="tape-loving-top"   src="assets/RD-06c_tape_loving_awareness.png" alt="" data-layout-allow-overlap />
+      <img id="tape-be-here-mid"  src="assets/RD-06b_tape_be_here_now.png" alt="" data-layout-allow-overlap />
+
+      <img id="gouache-finale"    src="assets/RD-07_be_here_now_gouache.png" alt="" data-layout-allow-overlap />
+      <img id="tape-finale-left"  src="assets/RD-06a_tape_reel_1974.png" alt="" data-layout-allow-overlap />
+      <img id="tape-finale-right" src="assets/RD-06b_tape_be_here_now.png" alt="" data-layout-allow-overlap />
+    </div>
+
+    <!-- LAYER 7: Kinetic Whisper-Synced Dymo Captions -->
+    <div id="caption-dock" data-layout-allow-safe-zone data-layout-allow-overlap></div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+      const WORDS = [{"word": "To", "start": 0.0, "end": 0.18}, {"word": "me,", "start": 0.18, "end": 0.4}, {"word": "the", "start": 0.6, "end": 0.6599999999999999}, {"word": "intellect", "start": 0.6, "end": 1.04}, {"word": "is", "start": 1.04, "end": 1.36}, {"word": "a", "start": 1.36, "end": 1.5}, {"word": "kind", "start": 1.5, "end": 1.68}, {"word": "of", "start": 1.68, "end": 1.92}, {"word": "a", "start": 1.92, "end": 3.06}, {"word": "very", "start": 3.06, "end": 4.34}, {"word": "small", "start": 4.34, "end": 4.88}, {"word": "system", "start": 4.88, "end": 5.5}, {"word": "within", "start": 5.5, "end": 5.84}, {"word": "a", "start": 5.84, "end": 6.0}, {"word": "much", "start": 6.0, "end": 6.32}, {"word": "larger", "start": 6.32, "end": 6.8}, {"word": "context.", "start": 6.8, "end": 7.34}, {"word": "And", "start": 7.76, "end": 7.819999999999999}, {"word": "to", "start": 7.78, "end": 8.04}, {"word": "deny", "start": 8.04, "end": 8.54}, {"word": "the", "start": 8.54, "end": 8.74}, {"word": "context", "start": 8.74, "end": 9.18}, {"word": "in", "start": 9.18, "end": 9.46}, {"word": "which", "start": 9.46, "end": 9.56}, {"word": "the", "start": 9.56, "end": 9.74}, {"word": "intellect", "start": 9.74, "end": 10.04}, {"word": "functions", "start": 10.04, "end": 10.62}, {"word": "is", "start": 11.3, "end": 11.78}, {"word": "to", "start": 11.78, "end": 12.16}, {"word": "leave", "start": 12.16, "end": 12.76}, {"word": "one", "start": 12.76, "end": 13.78}, {"word": "little", "start": 13.78, "end": 14.06}, {"word": "segment", "start": 14.06, "end": 14.56}, {"word": "of", "start": 14.56, "end": 15.66}, {"word": "nature", "start": 15.66, "end": 16.22}, {"word": "trying", "start": 17.06, "end": 17.54}, {"word": "to", "start": 17.54, "end": 17.68}, {"word": "subsume", "start": 17.68, "end": 18.22}, {"word": "everything", "start": 18.22, "end": 18.62}, {"word": "under", "start": 18.62, "end": 18.9}, {"word": "it.", "start": 18.9, "end": 19.02}, {"word": "It's", "start": 19.1, "end": 19.18}, {"word": "a", "start": 19.18, "end": 19.3}, {"word": "lot", "start": 19.3, "end": 19.52}, {"word": "like", "start": 19.52, "end": 19.76}, {"word": "the", "start": 19.76, "end": 19.94}, {"word": "drunk", "start": 19.94, "end": 20.16}, {"word": "looking", "start": 20.16, "end": 20.46}, {"word": "for", "start": 20.46, "end": 20.68}, {"word": "the", "start": 20.68, "end": 20.8}, {"word": "watch", "start": 20.8, "end": 21.04}, {"word": "under", "start": 21.04, "end": 21.2}, {"word": "the", "start": 21.2, "end": 21.38}, {"word": "street", "start": 21.38, "end": 21.62}, {"word": "lamp", "start": 21.62, "end": 21.96}, {"word": "when", "start": 22.36, "end": 22.6}, {"word": "he", "start": 22.6, "end": 22.74}, {"word": "lost", "start": 22.74, "end": 22.94}, {"word": "it", "start": 22.94, "end": 23.1}, {"word": "up", "start": 23.1, "end": 23.22}, {"word": "in", "start": 23.22, "end": 23.32}, {"word": "the", "start": 23.32, "end": 23.4}, {"word": "alley.", "start": 23.4, "end": 23.68}, {"word": "But", "start": 23.84, "end": 23.92}, {"word": "there's", "start": 23.92, "end": 24.1}, {"word": "a", "start": 24.1, "end": 24.2}, {"word": "light", "start": 24.2, "end": 24.38}, {"word": "here,", "start": 24.38, "end": 24.74}, {"word": "and", "start": 24.84, "end": 24.96}, {"word": "it's", "start": 24.96, "end": 25.14}, {"word": "this", "start": 25.14, "end": 25.3}, {"word": "sort", "start": 25.3, "end": 25.5}, {"word": "of.", "start": 25.5, "end": 25.74}, {"word": "What", "start": 26.4, "end": 26.96}, {"word": "it", "start": 26.96, "end": 27.52}, {"word": "also", "start": 27.52, "end": 27.78}, {"word": "does", "start": 27.78, "end": 28.2}, {"word": "is", "start": 28.2, "end": 28.4}, {"word": "it", "start": 28.4, "end": 28.52}, {"word": "makes", "start": 28.52, "end": 28.66}, {"word": "the", "start": 28.66, "end": 28.86}, {"word": "whole", "start": 28.86, "end": 28.98}, {"word": "world", "start": 28.98, "end": 29.14}, {"word": "object.", "start": 29.14, "end": 29.68}, {"word": "The", "start": 30.06, "end": 30.119999999999997}, {"word": "intellect", "start": 30.06, "end": 30.64}, {"word": "makes", "start": 30.64, "end": 31.0}, {"word": "the", "start": 31.0, "end": 31.22}, {"word": "world", "start": 31.22, "end": 31.48}, {"word": "object,", "start": 31.48, "end": 31.98}, {"word": "because", "start": 32.46, "end": 32.52}, {"word": "you", "start": 32.48, "end": 33.38}, {"word": "always", "start": 33.38, "end": 33.7}, {"word": "think", "start": 33.7, "end": 33.88}, {"word": "about", "start": 33.88, "end": 34.18}, {"word": "things.", "start": 34.18, "end": 34.58}, {"word": "And", "start": 35.2, "end": 35.3}, {"word": "that", "start": 35.3, "end": 35.42}, {"word": "always", "start": 35.42, "end": 35.62}, {"word": "puts", "start": 35.62, "end": 35.86}, {"word": "you", "start": 35.86, "end": 36.08}, {"word": "one", "start": 36.08, "end": 36.44}, {"word": "thought", "start": 36.44, "end": 36.82}, {"word": "away", "start": 36.82, "end": 37.16}, {"word": "from", "start": 37.16, "end": 37.4}, {"word": "where", "start": 37.4, "end": 37.58}, {"word": "it", "start": 37.58, "end": 37.72}, {"word": "is.", "start": 37.72, "end": 38.04}, {"word": "So", "start": 38.62, "end": 38.68}, {"word": "you're", "start": 38.62, "end": 39.56}, {"word": "always", "start": 39.56, "end": 39.88}, {"word": "an", "start": 39.88, "end": 40.16}, {"word": "alien", "start": 40.16, "end": 40.58}, {"word": "in", "start": 40.58, "end": 40.84}, {"word": "your", "start": 40.84, "end": 40.96}, {"word": "own", "start": 40.96, "end": 41.24}, {"word": "universe", "start": 41.24, "end": 41.68}, {"word": "when", "start": 41.68, "end": 42.24}, {"word": "you", "start": 42.24, "end": 42.98}, {"word": "mediate", "start": 42.98, "end": 43.52}, {"word": "everything", "start": 43.52, "end": 43.84}, {"word": "through", "start": 43.84, "end": 44.1}, {"word": "your", "start": 44.1, "end": 44.24}, {"word": "intellect.", "start": 44.24, "end": 44.62}, {"word": "So", "start": 45.62, "end": 45.8}, {"word": "the", "start": 45.8, "end": 46.0}, {"word": "fun", "start": 46.0, "end": 46.36}, {"word": "is", "start": 46.36, "end": 46.88}, {"word": "to", "start": 46.88, "end": 47.68}, {"word": "have", "start": 47.68, "end": 48.04}, {"word": "your", "start": 48.04, "end": 48.22}, {"word": "intellect,", "start": 48.22, "end": 48.7}, {"word": "as", "start": 48.86, "end": 49.0}, {"word": "Ramakrishna", "start": 49.0, "end": 49.7}, {"word": "said,", "start": 49.7, "end": 50.02}, {"word": "it's", "start": 50.3, "end": 50.7}, {"word": "a", "start": 50.7, "end": 50.82}, {"word": "wonderful", "start": 50.82, "end": 51.12}, {"word": "servant,", "start": 51.12, "end": 51.6}, {"word": "but", "start": 51.68, "end": 51.88}, {"word": "it's", "start": 51.88, "end": 52.08}, {"word": "a", "start": 52.08, "end": 52.3}, {"word": "lousy", "start": 52.3, "end": 52.48}, {"word": "master.", "start": 52.48, "end": 52.84}, {"word": "And", "start": 53.4, "end": 53.62}, {"word": "I", "start": 53.62, "end": 53.74}, {"word": "think", "start": 53.74, "end": 53.9}, {"word": "that's", "start": 53.9, "end": 54.16}, {"word": "probably", "start": 54.16, "end": 54.42}, {"word": "true.", "start": 54.42, "end": 54.78}];
+      const CHUNK_OFFSET = 0.0;
+      const CHUNK_DUR = 57.0;
+      const MASTER_DUR = 57.0;
+
+      // Build deterministic 57.00s master timeline
+      const master = gsap.timeline({ paused: true });
+      master.to({}, { duration: MASTER_DUR }, 0);
+
+      // --------------------------------------------------------------
+      // INITIAL STATES (All transforms set via GSAP, zero CSS conflicts)
+      // --------------------------------------------------------------
+      gsap.set("#strip-left-wrap",  { rotation: -3.6, x: 0 });
+      gsap.set("#strip-right-wrap", { rotation: 3.6, x: 0 });
+      gsap.set("#strip-left-track", { y: -120 });
+      gsap.set("#strip-right-track", { y: 260 });
+
+      gsap.set("#dymo-hand-rig", { x: 640, y: 80, rotation: 8, opacity: 1 });
+      gsap.set("#dymo-open", { opacity: 1 });
+      gsap.set("#dymo-squeeze", { opacity: 0 });
+
+      gsap.set("#gouache-hook", { opacity: 0, scale: 0.92, y: -18, rotation: -1.8 });
+      gsap.set("#tape-reel-top", { opacity: 0, x: -40, rotation: -2.4 });
+      gsap.set("#tape-loving-top", { opacity: 0, y: -22, rotation: -1.6 });
+      gsap.set("#tape-be-here-mid", { opacity: 0, scale: 0.9, rotation: -1.8 });
+
+      gsap.set("#gouache-finale", { opacity: 0, scale: 0.94, y: 24, rotation: -1.5 });
+      gsap.set("#tape-finale-left", { opacity: 0, x: -34, rotation: -2.4 });
+      gsap.set("#tape-finale-right", { opacity: 0, x: 34, rotation: -1.4 });
+
+      gsap.set("#mandala-wrap", { opacity: 0, y: 0 });
+      gsap.set("#mandala-img", { scale: 1.07, rotation: -2.5 });
+
+      // Initial cabochon hero resting positions (matching 06-ram-dass.jpg)
+      gsap.set("#cab-ruby-tl",     { x: -16, y: -14, scale: 0.96, opacity: 1 });
+      gsap.set("#cab-aqua-tr",     { x: 18,  y: -12, scale: 0.96, opacity: 1 });
+      gsap.set("#cab-aqua-ml",     { x: -24, y: 0,   scale: 0.94, opacity: 0.95 });
+      gsap.set("#cab-amber-mr",    { x: 24,  y: 12,  scale: 0.94, opacity: 0.95 });
+      gsap.set("#cab-amber-bl",    { x: -20, y: 18,  scale: 0.96, opacity: 0.95 });
+      gsap.set("#cab-ruby-bl",     { x: -18, y: 26,  scale: 0.96, opacity: 1 });
+      gsap.set("#cab-sapphire-br", { x: 24,  y: 22,  scale: 0.96, opacity: 1 });
+
+      // --------------------------------------------------------------
+      // 1. PAN-CLAMPED 2.5D CAMERA RIG (Zero black outer seams!)
+      // --------------------------------------------------------------
+      const cam = CameraRig.createCameraRig(master, "#camera-rig", { safetyPx: 4 });
+
+      // Beat 01: Instant thumb-stop light-table snap-on (0.00 - 0.72s)
+      cam.crashZoom(
+        { scale: 1.07, x: 0, y: 0, rotation: -0.9 },
+        { scale: 1.00, x: 0, y: 0, rotation: 0.0 },
+        0.00,
+        { duration: 0.72, ease: "power3.out" }
+      );
+      // Beat 02: "very small system" soft push-in
+      cam.whipPan({ scale: 1.07, x: 0, y: 12, rotation: 0.4 }, 2.30, { duration: 2.80, ease: "sine.inOut" });
+      // Beat 03: "within a much larger context" graceful pull-wide
+      cam.whipPan({ scale: 1.00, x: 0, y: 0, rotation: 0.0 }, 5.45, { duration: 1.85, ease: "power2.out" });
+      // Beat 04: Dymo hand entrance counter-tilt
+      cam.whipPan({ scale: 1.04, x: 18, y: -8, rotation: -0.7 }, 7.80, { duration: 1.60, ease: "power2.inOut" });
+      // Beat 05: "one little segment of nature" gentle drift
+      cam.whipPan({ scale: 1.06, x: -12, y: 10, rotation: 0.6 }, 11.40, { duration: 4.20, ease: "sine.inOut" });
+      // Beat 06: settle to center
+      cam.whipPan({ scale: 1.02, x: 0, y: 0, rotation: 0.0 }, 16.40, { duration: 2.20, ease: "power2.out" });
+      // Beat 07: RADICAL TURN #1 — drunk under the streetlamp push-in
+      cam.whipPan({ scale: 1.09, x: 0, y: 18, rotation: -0.5 }, 19.15, { duration: 2.30, ease: "power2.out" });
+      // Beat 08: "lost it up in the alley" playful alley lean
+      cam.whipPan({ scale: 1.09, x: -28, y: 10, rotation: 1.1 }, 22.10, { duration: 1.35, ease: "power2.out" });
+      // Beat 09: "But there's a light here!" bright springy return
+      cam.whipPan({ scale: 1.01, x: 0, y: 0, rotation: 0.0 }, 23.85, { duration: 1.40, ease: "power3.out" });
+      // Beat 10: editorial specimen stillness
+      cam.whipPan({ scale: 1.04, x: 0, y: 8, rotation: -0.3 }, 26.50, { duration: 2.80, ease: "sine.inOut" });
+      // Beat 11: "The intellect makes the world object" gate punch-in
+      cam.whipPan({ scale: 1.10, x: 0, y: 20, rotation: 0.4 }, 29.90, { duration: 1.90, ease: "power2.out" });
+      // Beat 12: Dymo hand burst #2
+      cam.whipPan({ scale: 1.04, x: 16, y: 4, rotation: -0.5 }, 32.30, { duration: 1.60, ease: "power2.out" });
+      // Beat 13: Mandala stillness reset to pure 1.00
+      cam.whipPan({ scale: 1.00, x: 0, y: 0, rotation: 0.0 }, 34.80, { duration: 0.70, ease: "power2.inOut" });
+      // Beat 14: "always an alien in your own universe" return snap
+      cam.whipPan({ scale: 1.06, x: 0, y: 14, rotation: 0.5 }, 38.45, { duration: 1.80, ease: "power2.out" });
+      // Beat 15: "mediate everything through your intellect" smooth pull-back
+      cam.whipPan({ scale: 1.01, x: 0, y: 0, rotation: -0.4 }, 41.80, { duration: 2.60, ease: "sine.inOut" });
+      // Beat 16-17: "as Ramakrishna said" confident lean
+      cam.whipPan({ scale: 1.05, x: 10, y: 8, rotation: 0.4 }, 46.20, { duration: 3.40, ease: "sine.inOut" });
+      // Beat 18: "wonderful servant, lousy master" punchline lock
+      cam.whipPan({ scale: 1.07, x: 0, y: 10, rotation: 0.0 }, 50.30, { duration: 1.35, ease: "power2.out" });
+      cam.shake(52.25, { intensityPx: 6, rotDeg: 0.45, duration: 0.28 });
+      // Beat 19-20: Majestic settle to 1.00 hero tableau lock!
+      cam.whipPan({ scale: 1.00, x: 0, y: 0, rotation: 0.0 }, 53.10, { duration: 1.75, ease: "power3.out" });
+
+      // --------------------------------------------------------------
+      // 2. CONTINUOUS OPPOSING-PARALLAX ARCHIVAL FILMSTRIPS (RD-03)
+      // --------------------------------------------------------------
+      master.to("#strip-left-track",  { y: 540, duration: MASTER_DUR, ease: "none" }, 0);
+      master.to("#strip-right-track", { y: -420, duration: MASTER_DUR, ease: "none" }, 0);
+
+      // Subtle lateral expansion on Beat 03 ("much larger context") + dim on Beat 07 (streetlamp)
+      master.to("#strip-left-wrap",  { x: -16, duration: 1.6, ease: "sine.inOut" }, 5.5);
+      master.to("#strip-right-wrap", { x: 16,  duration: 1.6, ease: "sine.inOut" }, 5.5);
+      master.to("#strip-left-wrap",  { x: 0,   duration: 1.6, ease: "sine.inOut" }, 7.6);
+      master.to("#strip-right-wrap", { x: 0,   duration: 1.6, ease: "sine.inOut" }, 7.6);
+
+      // Streetlamp spotlight dimming (Beat 07-08: 19.15s - 23.85s)
+      master.to("#streetlamp-vignette", { opacity: 0.86, duration: 0.65, ease: "power2.out" }, 19.15);
+      master.to(["#strip-left-wrap", "#strip-right-wrap"], { opacity: 0.56, duration: 0.65, ease: "power2.out" }, 19.15);
+      master.to("#streetlamp-vignette", { opacity: 0.0, duration: 0.55, ease: "power2.out" }, 23.85);
+      master.to(["#strip-left-wrap", "#strip-right-wrap"], { opacity: 1.0, duration: 0.55, ease: "power2.out" }, 23.85);
+
+      // Light-table breathing radiance
+      for (let t = 0; t < MASTER_DUR - 4; t += 4.8) {
+        master.to("#light-table-glow", { opacity: 0.46, duration: 2.4, ease: "sine.inOut" }, t);
+        master.to("#light-table-glow", { opacity: 0.24, duration: 2.4, ease: "sine.inOut" }, t + 2.4);
+      }
+
+      // --------------------------------------------------------------
+      // 3. AUTHENTIC 16MM FILM-GATE MICRO-JITTER & SPLICE GLINTS
+      // --------------------------------------------------------------
+      function scheduleGateAdvance(t) {
+        master.to("#hero-film-rig", { y: -7, duration: 0.05, ease: "power2.in" }, t);
+        master.to("#hero-film-rig", { y: 2,  duration: 0.06, ease: "power2.out" }, t + 0.05);
+        master.to("#hero-film-rig", { y: 0,  duration: 0.07, ease: "sine.out" }, t + 0.11);
+        master.fromTo("#gate-flash",
+          { opacity: 0 },
+          { opacity: 0.36, duration: 0.05, ease: "power1.out", immediateRender: false },
+          t
+        );
+        master.to("#gate-flash", { opacity: 0, duration: 0.16, ease: "power2.out" }, t + 0.05);
+      }
+      [0.08, 11.40, 19.15, 29.90, 38.45, 50.30].forEach(scheduleGateAdvance);
+
+      // Editorial Kodak registration ticks (Beat 10-11: 26.40s - 32.10s)
+      master.fromTo("#editorial-ticks",
+        { opacity: 0 },
+        { opacity: 0.85, duration: 0.35, ease: "power2.out", immediateRender: false },
+        26.40
+      );
+      master.to("#editorial-ticks", { opacity: 0, duration: 0.40, ease: "power2.in" }, 32.10);
+
+      // --------------------------------------------------------------
+      // 4. TRANSLUCENT GLASS CABOCHON PEBBLE CHOREOGRAPHY (RD-04)
+      // --------------------------------------------------------------
+      // Gentle physical glides along the sprocket rails across beats,
+      // then converging to the iconic 06-ram-dass.jpg hero positions at 51.5s!
+      master.to("#cab-ruby-tl", { x: 12, y: 18, rotation: 18, duration: 14, ease: "sine.inOut" }, 1.5);
+      master.to("#cab-ruby-tl", { x: -8, y: 36, rotation: 34, duration: 16, ease: "sine.inOut" }, 16.0);
+      master.to("#cab-ruby-tl", { x: 0,  y: 0,  rotation: 8,  scale: 1.0, duration: 4.0, ease: "power2.out" }, 50.5);
+
+      master.to("#cab-aqua-tr", { x: -10, y: 24, rotation: -16, duration: 13, ease: "sine.inOut" }, 2.2);
+      master.to("#cab-aqua-tr", { x: 14,  y: 44, rotation: -32, duration: 15, ease: "sine.inOut" }, 16.0);
+      master.to("#cab-aqua-tr", { x: 0,   y: 0,  rotation: -6,  scale: 1.0, duration: 4.0, ease: "power2.out" }, 50.5);
+
+      master.to("#cab-aqua-ml", { x: 12, y: 52, rotation: 22, duration: 15, ease: "sine.inOut" }, 4.0);
+      master.to("#cab-aqua-ml", { x: -4, y: -24, rotation: 8, duration: 18, ease: "sine.inOut" }, 20.0);
+      master.to("#cab-aqua-ml", { x: 0,  y: 0,  rotation: 0,  scale: 1.0, duration: 4.0, ease: "power2.out" }, 50.5);
+
+      master.to("#cab-amber-mr", { x: -16, y: -38, rotation: -24, duration: 16, ease: "sine.inOut" }, 5.5);
+      master.to("#cab-amber-mr", { x: 6,   y: 48,  rotation: 12,  duration: 18, ease: "sine.inOut" }, 22.0);
+      master.to("#cab-amber-mr", { x: 0,   y: 0,   rotation: 0,   scale: 1.0, duration: 4.0, ease: "power2.out" }, 50.5);
+
+      master.to("#cab-amber-bl", { x: 14, y: -42, rotation: 20, duration: 17, ease: "sine.inOut" }, 3.2);
+      master.to("#cab-amber-bl", { x: -6, y: 18,  rotation: -8, duration: 19, ease: "sine.inOut" }, 21.0);
+      master.to("#cab-amber-bl", { x: 0,  y: 0,   rotation: 0,  scale: 1.0, duration: 4.0, ease: "power2.out" }, 50.5);
+
+      master.to("#cab-ruby-bl", { x: 18, y: -22, rotation: -18, duration: 18, ease: "sine.inOut" }, 6.0);
+      master.to("#cab-ruby-bl", { x: 0,  y: 0,   rotation: 0,   scale: 1.0, duration: 4.0, ease: "power2.out" }, 50.5);
+
+      master.to("#cab-sapphire-br", { x: -18, y: -34, rotation: 24, duration: 16, ease: "sine.inOut" }, 7.0);
+      master.to("#cab-sapphire-br", { x: -8,  y: 16,  rotation: -10, duration: 18, ease: "sine.inOut" }, 24.0);
+      master.to("#cab-sapphire-br", { x: 0,   y: 0,   rotation: 0,  scale: 1.0, duration: 4.0, ease: "power2.out" }, 50.5);
+
+      // --------------------------------------------------------------
+      // 5. 8 FPS DYMO EMBOSSER HAND PUPPETRY (RD-05a <-> RD-05b)
+      //    Anchored flush to right edge; squeezes 8fps on key beats!
+      // --------------------------------------------------------------
+      function scheduleDymoBurst(startTime, squeezeCount, yOffset) {
+        const yPos = yOffset || 0;
+        // Slide in flush to right edge (x=0 -> wrist extends past right edge!)
+        master.fromTo("#dymo-hand-rig",
+          { x: 640, y: yPos + 70, rotation: 10 },
+          { x: 0, y: yPos, rotation: 0, duration: 0.36, ease: "power3.out", immediateRender: false },
+          startTime
+        );
+        // 8 fps open <-> squeeze clicks (0.125s per frame!)
+        let t = startTime + 0.42;
+        for (let i = 0; i < squeezeCount; i++) {
+          // Squeeze frame
+          master.set("#dymo-open", { opacity: 0 }, t);
+          master.set("#dymo-squeeze", { opacity: 1 }, t);
+          master.to("#dymo-hand-rig", { x: -10, y: yPos + 7, rotation: -2.4, duration: 0.04, ease: "power2.out" }, t);
+          // Open release frame (0.125s later = 8 fps!)
+          master.set("#dymo-squeeze", { opacity: 0 }, t + 0.125);
+          master.set("#dymo-open", { opacity: 1 }, t + 0.125);
+          master.to("#dymo-hand-rig", { x: 0, y: yPos, rotation: 0, duration: 0.06, ease: "power1.out" }, t + 0.125);
+          t += 0.28;
+        }
+        // Retract cleanly off right edge
+        master.to("#dymo-hand-rig",
+          { x: 640, y: yPos + 75, rotation: 10, duration: 0.38, ease: "power2.in" },
+          t + 0.14
+        );
+      }
+
+      // Beat 04: "deny the context" (3 squeezes)
+      scheduleDymoBurst(8.10, 3, -10);
+      // Beat 12: "always think about things" (3 squeezes punching BE HERE NOW tape!)
+      scheduleDymoBurst(32.15, 3, 25);
+      // Beat 17: "as Ramakrishna said" (2 squeezes preparing finale!)
+      scheduleDymoBurst(47.70, 2, 10);
+
+      // --------------------------------------------------------------
+      // 6. MID-VIDEO FULL-FRAME SAFFRON LOTUS MANDALA PAUSE (RD-08)
+      //    Beat 13-14: "one thought away from where it is." (34.95 - 38.45s)
+      // --------------------------------------------------------------
+      master.fromTo("#mandala-wrap",
+        { opacity: 0, y: 0 },
+        { opacity: 1, y: 0, duration: 0.48, ease: "power2.inOut", immediateRender: false },
+        34.95
+      );
+      master.fromTo("#mandala-img",
+        { scale: 1.07, rotation: -2.5 },
+        { scale: 1.00, rotation: 2.2, duration: 3.30, ease: "sine.inOut", immediateRender: false },
+        34.95
+      );
+      // Lift upward like a physical backlit glass projector slide at 38.15s!
+      master.to("#mandala-wrap",
+        { y: -1940, opacity: 0.2, duration: 0.52, ease: "power3.inOut" },
+        38.15
+      );
+      master.set("#mandala-wrap", { opacity: 0, y: 0 }, 38.70);
+
+      // --------------------------------------------------------------
+      // 7. GOUACHE HERO TITLES (RD-07) & EMBOSSED DYMO TAPES (RD-06a/b/c)
+      // --------------------------------------------------------------
+      // Opening 2.2s thumb-stop hook above the gate (0.00 - 2.25s)
+      master.fromTo("#gouache-hook",
+        { opacity: 0, scale: 0.92, y: -18, rotation: -1.8 },
+        { opacity: 1, scale: 1.0, y: 0, rotation: -1.4, duration: 0.42, ease: "power3.out", immediateRender: false },
+        0.04
+      );
+      master.fromTo("#tape-reel-top",
+        { opacity: 0, x: -36, rotation: -2.6 },
+        { opacity: 1, x: 0, rotation: -2.1, duration: 0.36, ease: "power3.out", immediateRender: false },
+        0.24
+      );
+      master.to("#gouache-hook",  { opacity: 0, y: -26, duration: 0.38, ease: "power2.in" }, 2.00);
+      master.to("#tape-reel-top", { opacity: 0, x: -30, duration: 0.34, ease: "power2.in" }, 1.95);
+
+      // Beat 04-05: Upper LOVING AWARENESS Dymo tape stamped by hand #1 (8.85 - 12.60s)
+      master.fromTo("#tape-loving-top",
+        { opacity: 0, y: -24, scale: 0.94, rotation: -1.8 },
+        { opacity: 1, y: 0, scale: 1.0, rotation: -1.2, duration: 0.24, ease: "back.out(1.8)", immediateRender: false },
+        8.85
+      );
+      master.to("#tape-loving-top", { opacity: 0, y: -18, duration: 0.36, ease: "power2.in" }, 12.60);
+
+      // Beat 12: Mid-clip crimson BE HERE NOW tape stamped by hand #2 (32.85 - 34.85s)
+      master.fromTo("#tape-be-here-mid",
+        { opacity: 0, scale: 0.90, y: 14, rotation: -2.2 },
+        { opacity: 1, scale: 1.0, y: 0, rotation: -1.4, duration: 0.22, ease: "back.out(2.0)", immediateRender: false },
+        32.85
+      );
+      master.to("#tape-be-here-mid", { opacity: 0, y: 12, duration: 0.25, ease: "power2.in" }, 34.78);
+
+      // Beat 16: Upper LOVING AWARENESS returns softly during warm grin (45.20 - 48.80s)
+      master.fromTo("#tape-loving-top",
+        { opacity: 0, y: -20, rotation: -1.6 },
+        { opacity: 1, y: 0, rotation: -1.1, duration: 0.30, ease: "power3.out", immediateRender: false },
+        45.20
+      );
+      master.to("#tape-loving-top", { opacity: 0, y: -16, duration: 0.35, ease: "power2.in" }, 48.80);
+
+      // Beat 19-20: ICONIC HERO TABLEAU LOCK matching 06-ram-dass.jpg!
+      // Brushed white-gold BE HERE NOW gouache sweeps in at 52.95s;
+      // Dual teal + crimson embossed tapes snap cleanly beneath at 55.02s right as captions clear!
+      master.fromTo("#gouache-finale",
+        { opacity: 0, scale: 0.92, y: 24, rotation: -1.8 },
+        { opacity: 1, scale: 1.0, y: 0, rotation: -1.2, duration: 0.56, ease: "power3.out", immediateRender: false },
+        52.95
+      );
+      master.fromTo("#tape-finale-left",
+        { opacity: 0, x: -38, rotation: -3.2 },
+        { opacity: 1, x: 0, rotation: -2.2, duration: 0.34, ease: "back.out(1.7)", immediateRender: false },
+        55.02
+      );
+      master.fromTo("#tape-finale-right",
+        { opacity: 0, x: 38, rotation: -2.2 },
+        { opacity: 1, x: 0, rotation: -1.3, duration: 0.34, ease: "back.out(1.7)", immediateRender: false },
+        55.16
+      );
+
+      // --------------------------------------------------------------
+      // 8. WHISPER-SYNCED KINETIC DYMO CAPTIONS (WCAG-AA)
+      // --------------------------------------------------------------
+      CaptionEngine.mountCaptions(master, "#caption-dock", WORDS, {
+        preset: "dymo-strip",
+        maxWords: 6,
+        maxChars: 34,
+        pauseSplitSec: 0.45,
+        hotWords: [
+          "intellect", "context", "nature", "drunk", "street", "lamp", "light",
+          "object", "thought", "away", "alien", "universe", "ramakrishna",
+          "wonderful", "servant", "lousy", "master", "true"
+        ],
+        meta: "RAM DASS // REEL 1974",
+        tailSec: 0.22,
+        gapSec: 0.05,
+        enterDur: 0.12,
+        exitDur: 0.10,
+        muteWindows: [{ start: 55.00, end: 57.50 }],
+        duration: MASTER_DUR
+      });
+
+      // Guarantee captions vanish cleanly before 55.02s finale tapes
+      master.to("#caption-dock", { opacity: 0, duration: 0.16, ease: "power2.in" }, 54.86);
+
+      // --------------------------------------------------------------
+      // 9. EXPORT ROOT TIMELINE (Master 0..57s OR exact Chunk window!)
+      // --------------------------------------------------------------
+      let rootTl = master;
+      if (CHUNK_OFFSET > 0 || CHUNK_DUR < MASTER_DUR) {
+        rootTl = gsap.timeline({ paused: true });
+        rootTl.add(
+          master.tweenFromTo(CHUNK_OFFSET, CHUNK_OFFSET + CHUNK_DUR, {
+            duration: CHUNK_DUR,
+            ease: "none"
+          }),
+          0
+        );
+      }
+
+      window.__timelines = { root: rootTl };
+      rootTl.seek(0);
+    })();
+  </script>
+</body>
+</html>

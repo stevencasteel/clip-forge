@@ -1,0 +1,1400 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>EP #04 — Alan Watts: You Are the Universe</title>
+  <script src="./assets/gsap.min.js"></script>
+  <style>
+    @font-face {
+      font-family: "Inter";
+      src: url("./assets/fonts/Inter-400.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Inter";
+      src: url("./assets/fonts/Inter-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "JetBrains Mono";
+      src: url("./assets/fonts/JetBrainsMono-400.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "JetBrains Mono";
+      src: url("./assets/fonts/JetBrainsMono-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "EB Garamond";
+      src: url("./assets/fonts/EBGaramond-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    :root {
+      --cedar: #D8C0A2;
+      --washi: #F4F1E8;
+      --cobalt: #0E4A84;
+      --cobalt-deep: #092C54;
+      --caustic: #74DCEB;
+      --gold: #DFB03A;
+      --vermilion: #E04826;
+      --indigo: #113768;
+      --cinnabar: #C83220;
+      --sumi: #14161A;
+      --font-sans: "Inter", "Liberation Sans", sans-serif;
+      --font-mono: "JetBrains Mono", "Liberation Mono", monospace;
+      --font-serif: "EB Garamond", "Noto Sans JP", serif;
+      --font-cjk: "Noto Sans JP", sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: var(--cobalt-deep);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    #root {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: radial-gradient(ellipse 95% 75% at 60% 36%, #1D74BC 0%, #0E4A84 54%, #08294E 100%);
+      perspective: 1450px;
+      perspective-origin: 540px 920px;
+      font-family: var(--font-sans);
+    }
+
+    /* Master 3D camera container */
+    #stage-3d {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      transform-style: preserve-3d;
+    }
+
+    /* LAYER 0: Sunlit cobalt sanctuary backdrop + soft caustic glow */
+    #cobalt-sanctuary {
+      position: absolute;
+      inset: -40px;
+      background:
+        radial-gradient(circle at 60% 34%, rgba(116, 220, 235, 0.34) 0%, rgba(22, 102, 168, 0.20) 36%, transparent 66%),
+        linear-gradient(180deg, #0D4B86 0%, #0C5696 42%, #083464 100%);
+      z-index: 2;
+    }
+
+    /* LAYER 1: Gold Zen Enso Progression (raised above Watts's head inside cobalt bay!) */
+    #enso-wrap {
+      position: absolute;
+      left: 410px;
+      top: 318px;
+      width: 450px;
+      height: 450px;
+      z-index: 9;
+      pointer-events: none;
+    }
+    #enso-rotor {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .enso-stage {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 0 20px rgba(223, 176, 58, 0.42));
+    }
+
+    /* LAYER 2: Live 1959 KQED Alan Watts Archival Footage */
+    #video-viewport {
+      position: absolute;
+      left: 365px;
+      top: 548px;
+      width: 540px;
+      height: 800px;
+      overflow: hidden;
+      z-index: 12;
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.68) 15%, #000 28%, #000 84%, transparent 100%);
+      mask-image: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.68) 15%, #000 28%, #000 84%, transparent 100%);
+    }
+    #watts-vid {
+      position: absolute;
+      left: -130px;
+      top: -15px;
+      width: 800px;
+      height: 800px;
+      object-fit: cover;
+      object-position: 50% 18%;
+    }
+    /* Subtle sunlit museum daylight cobalt toning (no CSS filter on <video>!) */
+    #vid-cobalt-wash {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(18, 96, 162, 0.30) 0%, rgba(28, 128, 188, 0.12) 44%, rgba(14, 58, 108, 0.34) 100%);
+      mix-blend-mode: soft-light;
+      pointer-events: none;
+    }
+    #vid-warm-rim {
+      position: absolute;
+      inset: 0;
+      box-shadow: inset 0 0 46px rgba(9, 44, 84, 0.55);
+      pointer-events: none;
+    }
+
+    /* LAYER 3: Architectural Bleached-Cedar Shoji Stage Frame (Aperture x=444..827) */
+    #shoji-stage-img {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+      object-fit: fill;
+      z-index: 20;
+      pointer-events: none;
+    }
+
+    /* LAYER 4: Independent Sliding Shoji Doors (AW-02 left & right) */
+    #door-left {
+      position: absolute;
+      left: 248px;
+      top: 98px;
+      width: 392px;
+      height: 1656px;
+      object-fit: fill;
+      z-index: 24;
+      pointer-events: none;
+      filter: drop-shadow(12px 0 22px rgba(10, 28, 52, 0.34));
+    }
+    #door-right {
+      position: absolute;
+      left: 634px;
+      top: 98px;
+      width: 392px;
+      height: 1656px;
+      object-fit: fill;
+      z-index: 24;
+      pointer-events: none;
+      filter: drop-shadow(-12px 0 22px rgba(10, 28, 52, 0.34));
+    }
+
+    /* LAYER 5: 3D Parallax Hokusai Cut-Paper Woodblock Waves */
+    #waves-mid-wrap {
+      position: absolute;
+      left: -130px;
+      bottom: 85px;
+      width: 1340px;
+      height: 754px;
+      z-index: 27;
+      pointer-events: none;
+    }
+    #waves-mid {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 -10px 18px rgba(8, 28, 54, 0.32));
+    }
+    #waves-fg-wrap {
+      position: absolute;
+      left: -160px;
+      bottom: -48px;
+      width: 1400px;
+      height: 788px;
+      z-index: 30;
+      pointer-events: none;
+    }
+    #waves-fg {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 -14px 26px rgba(10, 28, 54, 0.42));
+    }
+
+    /* LAYER 6: Sunlit Water Caustics & Refractive Glass Droplets (Softly feathered off Watts's face) */
+    #caustics-overlay {
+      position: absolute;
+      left: -40px;
+      top: -40px;
+      width: 1160px;
+      height: 2000px;
+      object-fit: cover;
+      mix-blend-mode: screen;
+      opacity: 0.32;
+      z-index: 32;
+      pointer-events: none;
+      -webkit-mask-image: radial-gradient(ellipse 28% 24% at 58% 49%, rgba(0,0,0,0.12) 0%, rgba(0,0,0,0.52) 58%, #000 100%);
+      mask-image: radial-gradient(ellipse 28% 24% at 58% 49%, rgba(0,0,0,0.12) 0%, rgba(0,0,0,0.52) 58%, #000 100%);
+    }
+
+    /* LAYER 7: Radical Graphic Turn Overlays (Japanese Exhibition Panels & Ikko Tanaka Poster) */
+    #diptych-strip {
+      position: absolute;
+      left: 0;
+      top: 104px;
+      width: 444px;
+      height: 1520px;
+      background: var(--indigo);
+      border-right: 12px solid var(--vermilion);
+      z-index: 26;
+      padding: 64px 34px;
+      color: var(--washi);
+      box-shadow: 18px 0 36px rgba(8, 22, 46, 0.42);
+    }
+    .strip-kicker {
+      font-family: var(--font-mono);
+      font-size: 16px;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+    .strip-head {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 56px;
+      line-height: 0.96;
+      letter-spacing: -0.02em;
+      color: var(--washi);
+      margin-bottom: 24px;
+    }
+    .strip-head span {
+      color: #FF6B47;
+      display: block;
+    }
+    .strip-rule {
+      width: 100%;
+      height: 4px;
+      background: var(--washi);
+      opacity: 0.3;
+      margin: 18px 0 26px;
+    }
+    .strip-note {
+      font-family: var(--font-mono);
+      font-size: 17px;
+      line-height: 1.55;
+      color: rgba(244, 241, 232, 0.88);
+    }
+
+    /* Washi Horology / Timetable Card (Beat 10-11: Duration / Span of Time) */
+    #washi-time-card {
+      position: absolute;
+      left: 58px;
+      top: 470px;
+      width: 356px;
+      height: 670px;
+      background: var(--washi);
+      border: 3px solid var(--indigo);
+      border-top: 14px solid var(--vermilion);
+      padding: 28px 26px;
+      z-index: 36;
+      box-shadow: 14px 20px 34px rgba(10, 26, 52, 0.36);
+      color: var(--sumi);
+    }
+    .time-card-jp {
+      font-family: var(--font-cjk);
+      font-size: 46px;
+      font-weight: 700;
+      color: #C43218;
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+    .time-card-en {
+      font-family: var(--font-mono);
+      font-size: 15px;
+      letter-spacing: 0.16em;
+      color: var(--indigo);
+      margin-bottom: 22px;
+    }
+
+    /* Spatial Perspective Crosshair & Ruler (Beat 12-14: Space / Particular Position) */
+    #space-hud {
+      position: absolute;
+      inset: 0;
+      z-index: 37;
+      pointer-events: none;
+    }
+
+    /* Ikko Tanaka Persimmon-Vermilion Exhibition Poster Cut (Beat 15-17: 42.0-49.4s) */
+    #ikko-poster {
+      position: absolute;
+      inset: 0;
+      z-index: 38;
+      pointer-events: none;
+    }
+    #ikko-left-wing {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 540px;
+      height: 1920px;
+      background: var(--vermilion);
+      clip-path: polygon(0 0, 100% 0, 100% 470px, 180px 470px, 180px 1190px, 100% 1190px, 100% 100%, 0 100%);
+    }
+    #ikko-right-wing {
+      position: absolute;
+      left: 540px;
+      top: 0;
+      width: 540px;
+      height: 1920px;
+      background: var(--indigo);
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 0 1190px, 360px 1190px, 360px 470px, 0 470px);
+    }
+    #ikko-frame-border {
+      position: absolute;
+      left: 172px;
+      top: 462px;
+      width: 736px;
+      height: 736px;
+      border: 10px solid var(--washi);
+      box-shadow: 0 24px 48px rgba(8, 20, 42, 0.45);
+    }
+    #ikko-poster-title {
+      position: absolute;
+      left: 72px;
+      top: 136px;
+      width: 936px;
+      text-align: left;
+      background: #0C2A52;
+      padding: 26px 34px;
+      border-left: 12px solid #F2C94C;
+      box-shadow: 0 18px 38px rgba(8, 20, 42, 0.42);
+    }
+    .ikko-line-1 {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 72px;
+      line-height: 0.98;
+      letter-spacing: -0.025em;
+      color: #FFFFFF;
+    }
+    .ikko-line-2 {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 72px;
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+      color: #F2C94C;
+    }
+    .ikko-sub {
+      margin-top: 14px;
+      font-family: var(--font-mono);
+      font-size: 17px;
+      letter-spacing: 0.22em;
+      color: rgba(244, 241, 232, 0.92);
+    }
+
+    /* LAYER 8: Ikko Tanaka Cut-Paper Sensory Props (Eye-Sun, Zen Rock, Sound Conch) */
+    .sensory-prop {
+      position: absolute;
+      z-index: 44;
+      pointer-events: none;
+      filter: drop-shadow(12px 20px 22px rgba(10, 26, 52, 0.36));
+    }
+    #prop-eye-sun {
+      left: 62px;
+      top: 560px;
+      width: 330px;
+      height: 330px;
+      object-fit: contain;
+    }
+    #prop-zen-rock {
+      left: 724px;
+      top: 630px;
+      width: 318px;
+      height: 318px;
+      object-fit: contain;
+    }
+    #prop-sound-conch {
+      left: 64px;
+      top: 740px;
+      width: 324px;
+      height: 324px;
+      object-fit: contain;
+    }
+
+    /* LAYER 9: Hero Tokyo Gallery Typography & Carved Cinnabar Hanko Chop Seal */
+    #hero-title-block {
+      position: absolute;
+      left: 80px;
+      top: 152px;
+      width: 688px;
+      padding: 20px 28px 22px;
+      background: linear-gradient(135deg, rgba(11, 38, 76, 0.92) 0%, rgba(14, 52, 98, 0.84) 100%);
+      border-left: 10px solid var(--vermilion);
+      box-shadow: 0 16px 34px rgba(8, 22, 46, 0.38);
+      z-index: 46;
+      pointer-events: none;
+    }
+    .hero-kicker {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.20em;
+      color: #F2C94C;
+      margin-bottom: 10px;
+    }
+    .hero-line-1 {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 86px;
+      line-height: 0.94;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+    }
+    .hero-line-2 {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 80px;
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+      color: #FF7552;
+    }
+
+    /* Carved Red Cinnabar Hanko Chop Seal (無為) */
+    #hanko-seal {
+      position: absolute;
+      left: 168px;
+      top: 454px;
+      width: 112px;
+      height: 112px;
+      z-index: 47;
+      pointer-events: none;
+    }
+
+    /* LAYER 10: Live SVG Diegetic Wet-Sumi Calligraphy Layer */
+    #sumi-svg-layer {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      z-index: 49;
+      pointer-events: none;
+    }
+
+    /* LAYER 11: NB3 Artisan Hands (Pixel-aligned tip/seal, sleeve always grounded off screen edge!) */
+    #hand-brush {
+      position: absolute;
+      left: 200px;
+      top: 418px;
+      width: 900px;
+      height: 780px;
+      object-fit: contain;
+      z-index: 54;
+      pointer-events: none;
+      filter: drop-shadow(14px 24px 26px rgba(10, 24, 48, 0.42));
+    }
+    #hand-hanko {
+      position: absolute;
+      left: -120px;
+      top: 170px;
+      width: 416px;
+      height: 386px;
+      object-fit: contain;
+      z-index: 55;
+      pointer-events: none;
+      filter: drop-shadow(16px 24px 28px rgba(10, 24, 48, 0.44));
+    }
+
+    /* LAYER 12: Whisper-Synced Tokyo Exhibition Kinetic Captions */
+    #caption-stage {
+      position: absolute;
+      left: 90px;
+      top: 1286px;
+      width: 900px;
+      height: 168px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 60;
+      pointer-events: none;
+    }
+    .cap-card {
+      position: absolute;
+      max-width: 880px;
+      padding: 18px 34px;
+      background: rgba(246, 243, 235, 0.95);
+      border-left: 10px solid var(--vermilion);
+      border-right: 3px solid rgba(17, 55, 104, 0.18);
+      box-shadow: 0 14px 32px rgba(8, 24, 48, 0.42);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 14px;
+      opacity: 0;
+    }
+    .cap-card.poster-mode {
+      background: rgba(17, 55, 104, 0.96);
+      border-left: 10px solid var(--gold);
+      border-right: 3px solid rgba(244, 241, 232, 0.25);
+    }
+    .cap-w {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 46px;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--sumi);
+      display: inline-block;
+    }
+    .cap-card.poster-mode .cap-w {
+      color: var(--washi);
+    }
+
+    /* Subtle gallery top telemetry strip */
+    .gallery-meta {
+      position: absolute;
+      top: 34px;
+      left: 56px;
+      right: 56px;
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 14px;
+      letter-spacing: 0.18em;
+      color: rgba(244, 241, 232, 0.72);
+      z-index: 62;
+      pointer-events: none;
+      text-shadow: 0 1px 4px rgba(10, 24, 48, 0.55);
+    }
+
+    /* Brief sunlit washi flash for radical visual turns */
+    #sun-flash {
+      position: absolute;
+      inset: 0;
+      background: #F7F4EC;
+      opacity: 0;
+      z-index: 70;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="root" data-width="1080" data-height="1920" data-start="0" data-duration="60.6">
+    <div class="gallery-meta" data-layout-ignore>
+      <span>EXHIBITION NO. 04 · ALAN WATTS</span>
+      <span>KQED 1959 · THE SILENT MIND</span>
+    </div>
+
+    <div id="stage-3d" data-layout-allow-overflow>
+      <!-- LAYER 0: Backlit Cobalt Sanctuary Bay -->
+      <div id="cobalt-sanctuary" data-layout-allow-overflow></div>
+
+      <!-- LAYER 1: Hand-Brushed Metallic Gold Zen Enso (3 Progression Stages; rotor isolated from translation) -->
+      <div id="enso-wrap" data-layout-allow-overlap data-layout-allow-overflow>
+        <div id="enso-rotor">
+          <img id="enso-1" class="enso-stage" src="./assets/AW-03_enso_1.png" alt="Gold Enso Stage 1" />
+          <img id="enso-2" class="enso-stage" src="./assets/AW-03_enso_2.png" alt="Gold Enso Stage 2" />
+          <img id="enso-3" class="enso-stage" src="./assets/AW-03_enso_3.png" alt="Gold Enso Stage 3" />
+        </div>
+      </div>
+
+      <!-- LAYER 2: Live 1959 KQED Alan Watts Footage inside Cobalt Bay -->
+      <div id="video-viewport" data-layout-allow-overflow data-layout-allow-overlap>
+        <video id="watts-vid" src="./assets/clip_raw.mp4" data-start="0" data-duration="60.6" muted playsinline data-layout-allow-overflow></video>
+        <div id="vid-cobalt-wash" data-layout-ignore></div>
+        <div id="vid-warm-rim" data-layout-ignore></div>
+      </div>
+
+      <!-- LAYER 3: Architectural Bleached White-Cedar Shoji Stage Frame -->
+      <img id="shoji-stage-img" src="./assets/AW-01_shoji_stage.png" alt="Bleached Cedar Shoji Frame" data-layout-allow-overlap />
+
+      <!-- LAYER 4: Sliding Translucent Shoji Doors (Animated Left & Right) -->
+      <img id="door-left" src="./assets/AW-02_door_left.png" alt="Left Sliding Shoji Door" data-layout-allow-overflow data-layout-allow-overlap />
+      <img id="door-right" src="./assets/AW-02_door_right.png" alt="Right Sliding Shoji Door" data-layout-allow-overflow data-layout-allow-overlap />
+
+      <!-- LAYER 5: 3D Parallax Hand-Cut Woodblock Paper Waves -->
+      <div id="waves-mid-wrap" data-layout-allow-overflow data-layout-allow-overlap>
+        <img id="waves-mid" src="./assets/AW-05_waves_mid.png" alt="Midground Woodblock Waves" />
+      </div>
+      <div id="waves-fg-wrap" data-layout-allow-overflow data-layout-allow-overlap>
+        <img id="waves-fg" src="./assets/AW-04_waves_fg.png" alt="Foreground Woodblock Waves" />
+      </div>
+
+      <!-- LAYER 6: Sunlit Water Caustics & Refractive Glass Water Droplets -->
+      <img id="caustics-overlay" src="./assets/AW-08_caustics_screen.jpg" alt="Sunlit Water Caustics" data-layout-allow-overflow data-layout-allow-overlap />
+
+      <!-- LAYER 7A: Exhibition Diptych Strip (Beat 05-06: Falling Rocks / Ears) -->
+      <div id="diptych-strip" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-safe-zone>
+        <div class="strip-kicker" data-layout-ignore>PERCEPTION STUDY // 03</div>
+        <div class="strip-head" data-layout-allow-safe-zone>SOUND<span data-layout-allow-safe-zone>NEEDS</span>EARS</div>
+        <div class="strip-rule"></div>
+        <div class="strip-note" data-layout-ignore>VIBRATION IN AIR<br/>BECOMES NOISE ONLY<br/>AT THE LIVING EARDRUM.</div>
+      </div>
+
+      <!-- LAYER 7B: Washi Timetable Horology Card (Beat 10-11: Duration / Time) -->
+      <div id="washi-time-card" data-layout-allow-overlap data-layout-allow-safe-zone>
+        <div class="time-card-jp" data-layout-allow-safe-zone>時間</div>
+        <div class="time-card-en" data-layout-ignore>DURATION // SPAN OF TIME</div>
+        <svg viewBox="0 0 280 430" width="280" height="430">
+          <circle cx="140" cy="145" r="112" fill="none" stroke="#113768" stroke-width="4" />
+          <circle cx="140" cy="145" r="96" fill="none" stroke="#113768" stroke-width="1.5" stroke-dasharray="4 8" />
+          <line x1="140" y1="33" x2="140" y2="52" stroke="#E04826" stroke-width="5" />
+          <line x1="252" y1="145" x2="233" y2="145" stroke="#113768" stroke-width="4" />
+          <line x1="140" y1="257" x2="140" y2="238" stroke="#113768" stroke-width="4" />
+          <line x1="28" y1="145" x2="47" y2="145" stroke="#113768" stroke-width="4" />
+          <g id="clock-hand-group">
+            <line x1="140" y1="145" x2="140" y2="58" stroke="#E04826" stroke-width="6" stroke-linecap="round" />
+            <circle cx="140" cy="145" r="9" fill="#113768" />
+          </g>
+          <text x="140" y="316" text-anchor="middle" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#113768" letter-spacing="3" data-layout-ignore>OBSERVER TIME</text>
+          <line x1="24" y1="342" x2="256" y2="342" stroke="#113768" stroke-width="2" opacity="0.35" />
+          <text x="24" y="378" font-family="JetBrains Mono" font-size="14" fill="#14161A" data-layout-ignore>00.00s</text>
+          <text x="256" y="378" text-anchor="end" font-family="JetBrains Mono" font-size="14" fill="#B82E14" data-layout-ignore>∞ NOW</text>
+          <rect x="24" y="394" width="232" height="10" fill="rgba(17,55,104,0.14)" />
+          <rect id="time-progress-bar" x="24" y="394" width="232" height="10" fill="#E04826" />
+        </svg>
+      </div>
+
+      <!-- LAYER 7C: Spatial Depth Crosshair & Architectural Ruler (Beat 12-14) -->
+      <svg id="space-hud" viewBox="0 0 1080 1920" data-layout-allow-overlap>
+        <g id="space-crosshair">
+          <line x1="518" y1="650" x2="518" y2="930" stroke="#E04826" stroke-width="3" stroke-dasharray="10 8" />
+          <line x1="368" y1="790" x2="668" y2="790" stroke="#E04826" stroke-width="3" stroke-dasharray="10 8" />
+          <circle cx="518" cy="790" r="108" fill="none" stroke="#F4F1E8" stroke-width="3" opacity="0.90" />
+          <circle cx="518" cy="790" r="14" fill="none" stroke="#E04826" stroke-width="4" />
+          <rect x="652" y="732" width="244" height="44" fill="#0E2E58" />
+          <text x="774" y="760" text-anchor="middle" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#F4F1E8" letter-spacing="2" data-layout-ignore>POS // ORIGIN</text>
+        </g>
+        <g id="space-ruler">
+          <line x1="90" y1="1240" x2="990" y2="1240" stroke="#F4F1E8" stroke-width="3" />
+          <line x1="90" y1="1224" x2="90" y2="1256" stroke="#E04826" stroke-width="4" />
+          <line x1="315" y1="1230" x2="315" y2="1250" stroke="#F4F1E8" stroke-width="3" />
+          <line x1="540" y1="1220" x2="540" y2="1260" stroke="#E04826" stroke-width="5" />
+          <line x1="765" y1="1230" x2="765" y2="1250" stroke="#F4F1E8" stroke-width="3" />
+          <line x1="990" y1="1224" x2="990" y2="1256" stroke="#E04826" stroke-width="4" />
+          <rect x="78" y="1186" width="84" height="30" rx="3" fill="#0E2E58" />
+          <text x="120" y="1207" text-anchor="middle" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#F4F1E8" data-layout-ignore>NEAR</text>
+          <rect x="430" y="1182" width="220" height="32" rx="3" fill="#0E2E58" />
+          <text x="540" y="1204" text-anchor="middle" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#F2C94C" data-layout-ignore>OBSERVING POINT</text>
+          <rect x="862" y="1186" width="142" height="30" rx="3" fill="#0E2E58" />
+          <text x="933" y="1207" text-anchor="middle" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#F4F1E8" data-layout-ignore>DISTANT ∞</text>
+        </g>
+      </svg>
+
+      <!-- LAYER 7D: Ikko Tanaka Persimmon-Vermilion & Indigo Exhibition Poster (Beat 15-17) -->
+      <div id="ikko-poster" data-layout-allow-overlap data-layout-allow-overflow>
+        <div id="ikko-left-wing"></div>
+        <div id="ikko-right-wing"></div>
+        <div id="ikko-frame-border"></div>
+        <div id="ikko-poster-title" data-layout-allow-safe-zone>
+          <div class="ikko-line-1" data-layout-allow-safe-zone>WITHOUT THIS MIND</div>
+          <div class="ikko-line-2" data-layout-allow-safe-zone>NO WORLD EXISTS</div>
+          <div class="ikko-sub" data-layout-allow-safe-zone data-layout-ignore>KYOTO MODERNIST FOLIO // 1959</div>
+        </div>
+      </div>
+
+      <!-- LAYER 8: Ikko Tanaka Hand-Cut Paper Sensory Props -->
+      <img id="prop-eye-sun" class="sensory-prop" src="./assets/AW-09_eye_sun.png" alt="Cut Paper Sunburst Eye" data-layout-allow-overlap />
+      <img id="prop-zen-rock" class="sensory-prop" src="./assets/AW-09_zen_rock.png" alt="Cut Paper Zen Stone" data-layout-allow-overlap />
+      <img id="prop-sound-conch" class="sensory-prop" src="./assets/AW-09_sound_conch.png" alt="Cut Paper Acoustic Conch" data-layout-allow-overlap />
+
+      <!-- LAYER 9: Hero Tokyo Gallery Title & Carved Cinnabar Hanko Seal -->
+      <div id="hero-title-block" data-layout-allow-overlap data-layout-allow-safe-zone>
+        <div class="hero-kicker" data-layout-allow-safe-zone data-layout-ignore>ALAN WATTS · 1959</div>
+        <div class="hero-line-1" data-layout-allow-safe-zone>YOU ARE</div>
+        <div class="hero-line-2" data-layout-allow-safe-zone>THE UNIVERSE</div>
+      </div>
+
+      <div id="hanko-seal" data-layout-allow-overlap data-layout-allow-safe-zone>
+        <svg viewBox="0 0 120 120" width="112" height="112">
+          <rect x="4" y="4" width="112" height="112" rx="10" fill="rgba(248, 245, 238, 0.96)" stroke="#C83220" stroke-width="6" />
+          <rect x="13" y="13" width="94" height="94" rx="5" fill="none" stroke="#C83220" stroke-width="2" stroke-dasharray="22 3 38 2" />
+          <text x="60" y="76" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="44" font-weight="700" fill="#C83220" letter-spacing="2" data-layout-allow-safe-zone>無為</text>
+        </svg>
+      </div>
+
+      <!-- LAYER 10: Live SVG Wet-Sumi Calligraphy Strokes & Acoustic Ripples -->
+      <svg id="sumi-svg-layer" viewBox="0 0 1080 1920" data-layout-allow-overlap>
+        <!-- Acoustic ripple rings around sound conch -->
+        <g id="conch-ripples">
+          <circle id="rip-1" cx="226" cy="902" r="145" fill="none" stroke="#F4F1E8" stroke-width="5" />
+          <circle id="rip-2" cx="226" cy="902" r="195" fill="none" stroke="#DFB03A" stroke-width="4" />
+          <circle id="rip-3" cx="226" cy="902" r="245" fill="none" stroke="#E04826" stroke-width="3" />
+        </g>
+        <!-- Wet sumi-ink brush sweep 1 ("soft fingers" — tracked pixel-exact to brush tip!) -->
+        <path id="sumi-stroke-1" d="M 218 1192 C 420 1152, 650 1160, 890 1186" fill="none" stroke="#14161A" stroke-width="18" stroke-linecap="round" opacity="0.90" />
+        <!-- Wet sumi-ink brush sweep 2 ("mind and the external world go together") -->
+        <path id="sumi-stroke-2" d="M 218 1178 C 430 1134, 670 1140, 910 1176" fill="none" stroke="#DFB03A" stroke-width="15" stroke-linecap="round" opacity="0.96" />
+        <!-- Hanko stamp crimson impact burst centered on (224, 510) -->
+        <g id="hanko-burst">
+          <circle cx="224" cy="510" r="68" fill="none" stroke="#C83220" stroke-width="6" />
+          <circle cx="224" cy="510" r="92" fill="none" stroke="#C83220" stroke-width="3" stroke-dasharray="14 10" />
+        </g>
+      </svg>
+
+      <!-- LAYER 11: NB3 Artisan Hands (Sumi Brush + Cinnabar Hanko Stamp) -->
+      <img id="hand-brush" src="./assets/AW-06_hand_brush.png" alt="Artisan Hand with Bamboo Sumi Brush" data-layout-allow-overflow data-layout-allow-overlap />
+      <img id="hand-hanko" src="./assets/AW-07_hand_hanko.png" alt="Artisan Hand with Cinnabar Hanko Seal" data-layout-allow-overflow data-layout-allow-overlap />
+    </div>
+
+    <!-- LAYER 12: Whisper-Synced Kinetic Exhibition Captions -->
+    <div id="caption-stage" data-track-kind="captions" data-layout-allow-overlap data-layout-allow-safe-zone>
+      <div class="cap-card" id="cap-g-0" data-layout-allow-overlap><span class="cap-w" id="cw-0-0">THE</span> <span class="cap-w" id="cw-0-1">SUN</span> <span class="cap-w" id="cw-0-2">IS</span> <span class="cap-w" id="cw-0-3">LIGHT</span></div>
+      <div class="cap-card" id="cap-g-1" data-layout-allow-overlap><span class="cap-w" id="cw-1-0">BUT</span> <span class="cap-w" id="cw-1-1">ONLY</span> <span class="cap-w" id="cw-1-2">BECAUSE</span> <span class="cap-w" id="cw-1-3">OF</span></div>
+      <div class="cap-card" id="cap-g-2" data-layout-allow-overlap><span class="cap-w" id="cw-2-0">EYES.</span></div>
+      <div class="cap-card" id="cap-g-3" data-layout-allow-overlap><span class="cap-w" id="cw-3-0">ROCKS</span> <span class="cap-w" id="cw-3-1">ARE</span> <span class="cap-w" id="cw-3-2">HARD</span> <span class="cap-w" id="cw-3-3">BUT</span></div>
+      <div class="cap-card" id="cap-g-4" data-layout-allow-overlap><span class="cap-w" id="cw-4-0">ONLY</span> <span class="cap-w" id="cw-4-1">BECAUSE</span> <span class="cap-w" id="cw-4-2">OF</span> <span class="cap-w" id="cw-4-3">SOFT</span></div>
+      <div class="cap-card" id="cap-g-5" data-layout-allow-overlap><span class="cap-w" id="cw-5-0">FINGERS.</span></div>
+      <div class="cap-card" id="cap-g-6" data-layout-allow-overlap><span class="cap-w" id="cw-6-0">FALLING</span> <span class="cap-w" id="cw-6-1">ROCKS</span> <span class="cap-w" id="cw-6-2">ARE</span> <span class="cap-w" id="cw-6-3">NOISY</span></div>
+      <div class="cap-card" id="cap-g-7" data-layout-allow-overlap><span class="cap-w" id="cw-7-0">BUT</span> <span class="cap-w" id="cw-7-1">ONLY</span> <span class="cap-w" id="cw-7-2">BECAUSE</span> <span class="cap-w" id="cw-7-3">OF</span></div>
+      <div class="cap-card" id="cap-g-8" data-layout-allow-overlap><span class="cap-w" id="cw-8-0">SENSITIVE</span> <span class="cap-w" id="cw-8-1">HUMAN</span> <span class="cap-w" id="cw-8-2">EARS.</span></div>
+      <div class="cap-card" id="cap-g-9" data-layout-allow-overlap><span class="cap-w" id="cw-9-0">WE</span> <span class="cap-w" id="cw-9-1">CANNOT</span> <span class="cap-w" id="cw-9-2">FORM</span> <span class="cap-w" id="cw-9-3">ANY</span></div>
+      <div class="cap-card" id="cap-g-10" data-layout-allow-overlap><span class="cap-w" id="cw-10-0">IDEA</span> <span class="cap-w" id="cw-10-1">AT</span> <span class="cap-w" id="cw-10-2">ALL</span> <span class="cap-w" id="cw-10-3">OF</span></div>
+      <div class="cap-card" id="cap-g-11" data-layout-allow-overlap><span class="cap-w" id="cw-11-0">WHAT</span> <span class="cap-w" id="cw-11-1">THE</span> <span class="cap-w" id="cw-11-2">WORLD</span> <span class="cap-w" id="cw-11-3">WOULD</span></div>
+      <div class="cap-card" id="cap-g-12" data-layout-allow-overlap><span class="cap-w" id="cw-12-0">BE</span> <span class="cap-w" id="cw-12-1">LIKE</span> <span class="cap-w" id="cw-12-2">WITHOUT</span> <span class="cap-w" id="cw-12-3">AN</span></div>
+      <div class="cap-card" id="cap-g-13" data-layout-allow-overlap><span class="cap-w" id="cw-13-0">OBSERVING</span> <span class="cap-w" id="cw-13-1">MIND.</span></div>
+      <div class="cap-card" id="cap-g-14" data-layout-allow-overlap><span class="cap-w" id="cw-14-0">EVEN</span> <span class="cap-w" id="cw-14-1">SUCH</span> <span class="cap-w" id="cw-14-2">THINGS</span> <span class="cap-w" id="cw-14-3">AS</span></div>
+      <div class="cap-card" id="cap-g-15" data-layout-allow-overlap><span class="cap-w" id="cw-15-0">DURATION,</span></div>
+      <div class="cap-card" id="cap-g-16" data-layout-allow-overlap><span class="cap-w" id="cw-16-0">THE</span> <span class="cap-w" id="cw-16-1">SPAN</span> <span class="cap-w" id="cw-16-2">OF</span> <span class="cap-w" id="cw-16-3">TIME</span></div>
+      <div class="cap-card" id="cap-g-17" data-layout-allow-overlap><span class="cap-w" id="cw-17-0">DEPEND</span> <span class="cap-w" id="cw-17-1">UPON</span> <span class="cap-w" id="cw-17-2">THE</span> <span class="cap-w" id="cw-17-3">HUMAN</span></div>
+      <div class="cap-card" id="cap-g-18" data-layout-allow-overlap><span class="cap-w" id="cw-18-0">MIND</span> <span class="cap-w" id="cw-18-1">TO</span> <span class="cap-w" id="cw-18-2">APPRECIATE.</span></div>
+      <div class="cap-card" id="cap-g-19" data-layout-allow-overlap><span class="cap-w" id="cw-19-0">SPACE</span> <span class="cap-w" id="cw-19-1">DEPENDS</span> <span class="cap-w" id="cw-19-2">ON</span> <span class="cap-w" id="cw-19-3">A</span></div>
+      <div class="cap-card" id="cap-g-20" data-layout-allow-overlap><span class="cap-w" id="cw-20-0">HUMAN</span> <span class="cap-w" id="cw-20-1">MIND</span> <span class="cap-w" id="cw-20-2">TO</span> <span class="cap-w" id="cw-20-3">OBSERVE</span></div>
+      <div class="cap-card" id="cap-g-21" data-layout-allow-overlap><span class="cap-w" id="cw-21-0">THE</span> <span class="cap-w" id="cw-21-1">WORLD</span> <span class="cap-w" id="cw-21-2">FROM</span> <span class="cap-w" id="cw-21-3">A</span></div>
+      <div class="cap-card" id="cap-g-22" data-layout-allow-overlap><span class="cap-w" id="cw-22-0">PARTICULAR</span> <span class="cap-w" id="cw-22-1">POSITION</span> <span class="cap-w" id="cw-22-2">AND</span></div>
+      <div class="cap-card" id="cap-g-23" data-layout-allow-overlap><span class="cap-w" id="cw-23-0">SO</span> <span class="cap-w" id="cw-23-1">KNOW</span> <span class="cap-w" id="cw-23-2">THAT</span> <span class="cap-w" id="cw-23-3">THERE</span></div>
+      <div class="cap-card" id="cap-g-24" data-layout-allow-overlap><span class="cap-w" id="cw-24-0">ARE</span> <span class="cap-w" id="cw-24-1">THINGS</span> <span class="cap-w" id="cw-24-2">WHICH</span> <span class="cap-w" id="cw-24-3">ARE</span></div>
+      <div class="cap-card" id="cap-g-25" data-layout-allow-overlap><span class="cap-w" id="cw-25-0">DISTANT</span> <span class="cap-w" id="cw-25-1">FROM</span> <span class="cap-w" id="cw-25-2">IT.</span></div>
+      <div class="cap-card poster-mode" id="cap-g-26" data-layout-allow-overlap><span class="cap-w" id="cw-26-0">WITHOUT</span> <span class="cap-w" id="cw-26-1">THIS</span> <span class="cap-w" id="cw-26-2">MIND</span> <span class="cap-w" id="cw-26-3">THERE</span></div>
+      <div class="cap-card poster-mode" id="cap-g-27" data-layout-allow-overlap><span class="cap-w" id="cw-27-0">COULD</span> <span class="cap-w" id="cw-27-1">NOT</span> <span class="cap-w" id="cw-27-2">BE</span> <span class="cap-w" id="cw-27-3">ANY</span></div>
+      <div class="cap-card poster-mode" id="cap-g-28" data-layout-allow-overlap><span class="cap-w" id="cw-28-0">WORLD</span> <span class="cap-w" id="cw-28-1">THAT</span> <span class="cap-w" id="cw-28-2">WE</span> <span class="cap-w" id="cw-28-3">COULD</span></div>
+      <div class="cap-card poster-mode" id="cap-g-29" data-layout-allow-overlap><span class="cap-w" id="cw-29-0">THINK</span> <span class="cap-w" id="cw-29-1">ABOUT</span> <span class="cap-w" id="cw-29-2">OR</span> <span class="cap-w" id="cw-29-3">CONCEIVE</span></div>
+      <div class="cap-card poster-mode" id="cap-g-30" data-layout-allow-overlap><span class="cap-w" id="cw-30-0">OR</span> <span class="cap-w" id="cw-30-1">IMAGINE</span> <span class="cap-w" id="cw-30-2">IN</span> <span class="cap-w" id="cw-30-3">ANY</span></div>
+      <div class="cap-card poster-mode" id="cap-g-31" data-layout-allow-overlap><span class="cap-w" id="cw-31-0">WAY</span> <span class="cap-w" id="cw-31-1">WHATSOEVER.</span></div>
+      <div class="cap-card" id="cap-g-32" data-layout-allow-overlap><span class="cap-w" id="cw-32-0">AND</span> <span class="cap-w" id="cw-32-1">SO</span> <span class="cap-w" id="cw-32-2">THIS</span> <span class="cap-w" id="cw-32-3">SHOWS</span></div>
+      <div class="cap-card" id="cap-g-33" data-layout-allow-overlap><span class="cap-w" id="cw-33-0">IN</span> <span class="cap-w" id="cw-33-1">A</span> <span class="cap-w" id="cw-33-2">VERY</span> <span class="cap-w" id="cw-33-3">CLEAR</span></div>
+      <div class="cap-card" id="cap-g-34" data-layout-allow-overlap><span class="cap-w" id="cw-34-0">WAY</span> <span class="cap-w" id="cw-34-1">THAT</span> <span class="cap-w" id="cw-34-2">OUR</span> <span class="cap-w" id="cw-34-3">MIND</span></div>
+      <div class="cap-card" id="cap-g-35" data-layout-allow-overlap><span class="cap-w" id="cw-35-0">AND</span> <span class="cap-w" id="cw-35-1">THE</span> <span class="cap-w" id="cw-35-2">EXTERNAL</span> <span class="cap-w" id="cw-35-3">WORLD</span></div>
+      <div class="cap-card" id="cap-g-36" data-layout-allow-overlap><span class="cap-w" id="cw-36-0">GO</span> <span class="cap-w" id="cw-36-1">TOGETHER.</span></div>
+      <div class="cap-card" id="cap-g-37" data-layout-allow-overlap><span class="cap-w" id="cw-37-0">THEY</span> <span class="cap-w" id="cw-37-1">ARE</span> <span class="cap-w" id="cw-37-2">INSEPARABLE</span> <span class="cap-w" id="cw-37-3">DIFFERENCES.</span></div>
+    </div>
+
+    <div id="sun-flash" data-layout-ignore></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Deterministic initial states (Zero CSS transforms on GSAP-animated elements!)
+    gsap.set("#stage-3d", { scale: 1, rotateX: 0, rotateY: 0, rotateZ: 0, x: 0, y: 0, transformOrigin: "50% 50%" });
+    gsap.set("#enso-wrap", { scale: 0.94, x: 0, y: 0, autoAlpha: 1, transformOrigin: "50% 50%" });
+    gsap.set("#enso-rotor", { rotation: -6, transformOrigin: "50% 50%" });
+    gsap.set("#enso-1", { autoAlpha: 0 });
+    gsap.set("#enso-2", { autoAlpha: 0 });
+    gsap.set("#enso-3", { autoAlpha: 0 });
+    gsap.set("#video-viewport", { x: 0, y: 0, scale: 1, transformOrigin: "50% 50%" });
+    gsap.set("#shoji-stage-img", { autoAlpha: 1, scale: 1, transformOrigin: "50% 50%" });
+    // Doors start closed across central doorway (aperture x=444..827, midpoint 635)
+    gsap.set("#door-left", { x: 0, autoAlpha: 1 });
+    gsap.set("#door-right", { x: 0, autoAlpha: 1 });
+    gsap.set("#waves-mid-wrap", { y: 260, x: 24, autoAlpha: 0.95 });
+    gsap.set("#waves-fg-wrap", { y: 310, x: -20, autoAlpha: 1 });
+    gsap.set("#caustics-overlay", { opacity: 0.34, y: 0, scale: 1.04 });
+    gsap.set("#diptych-strip", { x: -480, autoAlpha: 0 });
+    gsap.set("#washi-time-card", { x: -460, autoAlpha: 0 });
+    gsap.set("#clock-hand-group", { svgOrigin: "140 145", rotation: 0 });
+    gsap.set("#time-progress-bar", { scaleX: 0, transformOrigin: "left center" });
+    gsap.set("#space-hud", { autoAlpha: 0 });
+    gsap.set("#space-crosshair", { scale: 0.85, svgOrigin: "518 790" });
+    gsap.set("#ikko-poster", { autoAlpha: 0 });
+    gsap.set("#ikko-left-wing", { x: 0 });
+    gsap.set("#ikko-right-wing", { x: 0 });
+    gsap.set("#ikko-frame-border", { scale: 1, autoAlpha: 1 });
+    gsap.set("#ikko-poster-title", { y: 0, autoAlpha: 1 });
+    gsap.set("#prop-eye-sun", { autoAlpha: 0, scale: 0.45, rotation: -35, x: -90, y: 0, transformOrigin: "50% 50%" });
+    gsap.set("#prop-zen-rock", { autoAlpha: 0, scale: 0.65, y: -160, x: 60, transformOrigin: "50% 50%" });
+    gsap.set("#prop-sound-conch", { autoAlpha: 0, scale: 0.5, rotation: -22, x: -80, transformOrigin: "50% 50%" });
+    gsap.set("#conch-ripples", { autoAlpha: 0 });
+    gsap.set("#rip-1", { scale: 0.6, svgOrigin: "226 902", opacity: 0 });
+    gsap.set("#rip-2", { scale: 0.6, svgOrigin: "226 902", opacity: 0 });
+    gsap.set("#rip-3", { scale: 0.6, svgOrigin: "226 902", opacity: 0 });
+    gsap.set("#hero-title-block", { autoAlpha: 1, y: 0 });
+    gsap.set("#hanko-seal", { autoAlpha: 1, scale: 1, rotation: -2 });
+    gsap.set("#hanko-burst", { autoAlpha: 0, scale: 0.5, svgOrigin: "224 510" });
+    gsap.set("#sumi-stroke-1", { strokeDasharray: 720, strokeDashoffset: 720, autoAlpha: 0 });
+    gsap.set("#sumi-stroke-2", { strokeDasharray: 760, strokeDashoffset: 760, autoAlpha: 0 });
+    gsap.set("#hand-brush", { autoAlpha: 0, x: 920, y: 30, rotation: 6, transformOrigin: "2% 98%" });
+    gsap.set("#hand-hanko", { autoAlpha: 0, scaleX: -1, scaleY: 1, x: -340, y: -90, rotation: -12, transformOrigin: "50% 50%" });
+    gsap.set("#sun-flash", { opacity: 0 });
+
+    // Subtle continuous organic water-caustic drift & wave breathing across full 60.6s (deterministic, non-overlapping)
+    for (let s = 0; s < 12; s++) {
+      const t0 = Number((s * 5.05).toFixed(2));
+      const dir = (s % 2 === 0) ? 1 : -1;
+      tl.to("#caustics-overlay", { y: dir * 24, x: -dir * 14, duration: 5.00, ease: "sine.inOut" }, t0);
+      tl.to("#waves-mid-wrap", { x: dir * 32, duration: 5.00, ease: "sine.inOut" }, t0);
+      tl.to("#waves-fg-wrap", { x: -dir * 42, duration: 5.00, ease: "sine.inOut" }, t0);
+    }
+
+    // =========================================================================
+    // BEAT 01 (0.00 - 1.55s): SHOJI DOORS SLIDE OPEN — "The sun is light,"
+    // =========================================================================
+    tl.to("#door-left", { x: -378, duration: 0.78, ease: "power3.out" }, 0.12);
+    tl.to("#door-right", { x: 378, duration: 0.78, ease: "power3.out" }, 0.12);
+    tl.to("#door-left", { autoAlpha: 0, duration: 0.16 }, 0.92);
+    tl.to("#door-right", { autoAlpha: 0, duration: 0.16 }, 0.92);
+    tl.to("#waves-mid-wrap", { y: 20, duration: 0.95, ease: "power3.out" }, 0.20);
+    tl.to("#waves-fg-wrap", { y: 12, duration: 1.05, ease: "power3.out" }, 0.28);
+    // Faint first hint of gold enso glow inside cobalt bay
+    tl.to("#enso-1", { autoAlpha: 0.45, duration: 0.65, ease: "power2.out" }, 0.45);
+
+    // =========================================================================
+    // BEAT 02 (1.55 - 3.60s): "but only because of eyes."
+    // =========================================================================
+    tl.to("#prop-eye-sun", { autoAlpha: 1, scale: 1, rotation: 0, x: 0, duration: 0.42, ease: "back.out(1.6)" }, 1.80);
+    tl.to("#prop-eye-sun", { rotation: 22, duration: 1.38, ease: "steps(10)" }, 2.24);
+    tl.to("#stage-3d", { scale: 1.045, rotateY: -2.2, duration: 1.4, ease: "power2.out" }, 1.75);
+    // Fade hero title & seal cleanly out after thumb-stop opener so stage breathes
+    tl.to("#hero-title-block", { autoAlpha: 0, y: -26, duration: 0.42, ease: "power2.in" }, 3.25);
+    tl.to("#hanko-seal", { autoAlpha: 0, scale: 0.85, duration: 0.35, ease: "power2.in" }, 3.25);
+
+    // =========================================================================
+    // BEAT 03 (3.60 - 5.40s): "Rocks are hard,"
+    // =========================================================================
+    tl.to("#prop-eye-sun", { autoAlpha: 0, x: -160, rotation: -30, duration: 0.32, ease: "power2.in" }, 3.65);
+    tl.to("#stage-3d", { scale: 1.06, rotateY: 3.2, duration: 0.75, ease: "power2.out" }, 4.05);
+    tl.to("#prop-zen-rock", { autoAlpha: 1, scale: 1, y: 0, x: 0, duration: 0.34, ease: "bounce.out" }, 4.10);
+    tl.to("#waves-fg-wrap", { y: -28, duration: 0.55, ease: "power2.out" }, 4.35);
+
+    // =========================================================================
+    // BEAT 04 (5.40 - 7.80s): "but only because of soft fingers."
+    // Pixel-aligned brush tip (218, 1192) -> (890, 1186), sleeve off right edge!
+    // =========================================================================
+    tl.to("#hand-brush", { autoAlpha: 1, x: 0, y: 6, rotation: 0, duration: 0.28, ease: "power3.out" }, 5.45);
+    tl.set("#sumi-stroke-1", { autoAlpha: 1 }, 5.75);
+    tl.to("#sumi-stroke-1", { strokeDashoffset: 0, duration: 0.95, ease: "none" }, 5.75);
+    tl.to("#hand-brush", { x: 672, y: 0, rotation: 3, duration: 0.95, ease: "none" }, 5.75);
+    tl.to("#hand-brush", { autoAlpha: 0, x: 960, duration: 0.32, ease: "power2.in" }, 6.85);
+    tl.to("#sumi-stroke-1", { autoAlpha: 0, duration: 0.45 }, 7.55);
+    tl.to("#prop-zen-rock", { autoAlpha: 0, y: 120, duration: 0.38, ease: "power2.in" }, 7.85);
+
+    // =========================================================================
+    // BEAT 05-06 (8.60 - 14.30s): RADICAL TURN #1 — Exhibition Diptych + Acoustic Conch
+    // "Falling rocks are noisy, but only because of sensitive human ears."
+    // =========================================================================
+    tl.to("#diptych-strip", { x: 0, autoAlpha: 1, duration: 0.44, ease: "power3.out" }, 8.85);
+    tl.to("#stage-3d", { scale: 1.03, rotateY: -2.6, duration: 0.65, ease: "power2.out" }, 8.95);
+    tl.to("#prop-sound-conch", { autoAlpha: 1, scale: 1, rotation: 0, x: 0, duration: 0.38, ease: "back.out(1.7)" }, 9.35);
+    tl.to("#prop-sound-conch", { rotation: 10, duration: 4.2, ease: "steps(14)" }, 9.75);
+    // Live acoustic ripple rings radiating on "noisy" & "sensitive human ears"
+    tl.set("#conch-ripples", { autoAlpha: 1 }, 9.75);
+    tl.fromTo("#rip-1", { scale: 0.55, opacity: 0.9 }, { scale: 1.35, opacity: 0, duration: 1.15, ease: "power2.out", immediateRender: false }, 9.85);
+    tl.fromTo("#rip-2", { scale: 0.55, opacity: 0.85 }, { scale: 1.45, opacity: 0, duration: 1.35, ease: "power2.out", immediateRender: false }, 10.10);
+    tl.fromTo("#rip-3", { scale: 0.55, opacity: 0.8 }, { scale: 1.55, opacity: 0, duration: 1.45, ease: "power2.out", immediateRender: false }, 12.25);
+    tl.fromTo("#rip-1", { scale: 0.55, opacity: 0.9 }, { scale: 1.4, opacity: 0, duration: 1.25, ease: "power2.out", immediateRender: false }, 12.60);
+    // Exit diptych strip & conch cleanly
+    tl.to("#prop-sound-conch", { autoAlpha: 0, scale: 0.6, x: -120, duration: 0.34, ease: "power2.in" }, 14.05);
+    tl.to("#diptych-strip", { x: -480, autoAlpha: 0, duration: 0.42, ease: "power3.in" }, 14.15);
+    tl.set("#conch-ripples", { autoAlpha: 0 }, 14.20);
+
+    // =========================================================================
+    // BEAT 07-08 (14.50 - 19.70s): Gold Enso Stage 1 Brush Flick + Wave Parallax
+    // "We cannot form any idea at all of what the world would be like"
+    // =========================================================================
+    tl.to("#stage-3d", { scale: 1.05, rotateY: 1.8, duration: 0.9, ease: "power2.out" }, 14.65);
+    tl.fromTo("#hand-brush", { autoAlpha: 0, x: 860, y: -480, rotation: 10 }, { autoAlpha: 1, x: 260, y: -640, rotation: -6, duration: 0.42, ease: "power3.out", immediateRender: false }, 14.95);
+    tl.to("#enso-1", { autoAlpha: 1, duration: 0.32, ease: "power2.out" }, 15.25);
+    tl.to("#hand-brush", { x: 560, y: -740, rotation: 8, duration: 0.65, ease: "power2.inOut" }, 15.40);
+    tl.to("#hand-brush", { autoAlpha: 0, x: 940, duration: 0.32, ease: "power2.in" }, 16.15);
+    tl.to("#waves-mid-wrap", { y: -38, duration: 2.2, ease: "sine.inOut" }, 16.80);
+    tl.to("#waves-fg-wrap", { y: 42, duration: 2.2, ease: "sine.inOut" }, 16.80);
+    tl.to("#caustics-overlay", { opacity: 0.48, duration: 1.4, ease: "sine.inOut" }, 17.50);
+
+    // =========================================================================
+    // BEAT 09 (19.70 - 22.60s): RADICAL TURN #2 — Gold Enso Stage 2 Halo Snap
+    // "without an observing mind."
+    // =========================================================================
+    tl.to("#sun-flash", { opacity: 0.45, duration: 0.06 }, 19.76);
+    tl.to("#sun-flash", { opacity: 0, duration: 0.24 }, 19.82);
+    tl.to("#enso-1", { autoAlpha: 0, duration: 0.16 }, 19.80);
+    tl.to("#enso-2", { autoAlpha: 1, duration: 0.22, ease: "power3.out" }, 19.80);
+    tl.to("#enso-wrap", { scale: 1.05, duration: 0.6, ease: "power3.out" }, 19.80);
+    tl.to("#enso-rotor", { rotation: 6, duration: 0.6, ease: "power3.out" }, 19.80);
+    tl.to("#waves-fg-wrap", { y: 95, duration: 0.55, ease: "power2.out" }, 19.80);
+    tl.to("#stage-3d", { scale: 1.08, rotateY: 0, duration: 0.45, ease: "power3.out" }, 19.82);
+    tl.fromTo("#prop-eye-sun", { autoAlpha: 0, scale: 0.4, x: -40, y: -220, rotation: -18 }, { autoAlpha: 1, scale: 0.78, x: 0, y: -210, rotation: 0, duration: 0.36, ease: "back.out(1.6)", immediateRender: false }, 20.95);
+    tl.to("#prop-eye-sun", { autoAlpha: 0, x: -120, duration: 0.32, ease: "power2.in" }, 22.45);
+
+    // =========================================================================
+    // BEAT 10-11 (22.80 - 31.60s): RADICAL TURN #3 — Tokyo Timetable Washi Card
+    // "Even such things as duration, the span of time depend upon the human mind to appreciate."
+    // =========================================================================
+    tl.to("#stage-3d", { scale: 1.02, rotateY: -2.4, duration: 0.65, ease: "power2.out" }, 22.90);
+    tl.to("#waves-fg-wrap", { y: 18, duration: 0.65, ease: "power2.out" }, 23.00);
+    tl.to("#washi-time-card", { x: 0, autoAlpha: 1, duration: 0.48, ease: "power3.out" }, 23.10);
+    tl.to("#clock-hand-group", { rotation: 360, duration: 4.8, ease: "steps(24)" }, 23.60);
+    tl.to("#time-progress-bar", { scaleX: 1, duration: 5.4, ease: "none" }, 23.60);
+    tl.to("#caustics-overlay", { opacity: 0.52, duration: 1.8, ease: "sine.inOut" }, 28.40);
+    tl.to("#washi-time-card", { x: -460, autoAlpha: 0, duration: 0.42, ease: "power3.in" }, 31.30);
+
+    // =========================================================================
+    // BEAT 12-14 (31.80 - 41.80s): RADICAL TURN #4 — 3D Architectural Space Expansion
+    // "Space depends on a human mind to observe the world from a particular position..."
+    // =========================================================================
+    tl.to("#shoji-stage-img", { autoAlpha: 0.12, scale: 1.18, duration: 0.62, ease: "power3.out" }, 31.95);
+    tl.set("#door-left", { autoAlpha: 1, x: -410 }, 31.95);
+    tl.set("#door-right", { autoAlpha: 1, x: 410 }, 31.95);
+    tl.to("#door-left", { x: -245, duration: 0.62, ease: "power3.out" }, 32.00);
+    tl.to("#door-right", { x: 255, duration: 0.62, ease: "power3.out" }, 32.00);
+    // Center Alan Watts cleanly inside wide expanded cobalt space (dead-center in crosshair!)
+    tl.to("#video-viewport", { x: -64, y: -35, scale: 1.18, duration: 0.65, ease: "power3.out" }, 32.00);
+    tl.to("#enso-wrap", { x: -64, y: -32, scale: 1.14, duration: 0.65, ease: "power3.out" }, 32.00);
+    tl.to("#enso-rotor", { rotation: 18, duration: 0.65, ease: "power3.out" }, 32.00);
+    tl.to("#stage-3d", { scale: 1.04, rotateX: 3.2, rotateY: -3.5, duration: 0.85, ease: "power2.out" }, 32.05);
+    tl.to("#space-hud", { autoAlpha: 1, duration: 0.45, ease: "power2.out" }, 32.50);
+    // Beat 13 ("particular position"): lock crosshair tight on Watts's eyes!
+    tl.to("#space-crosshair", { scale: 1.0, duration: 0.35, ease: "back.out(1.7)" }, 37.25);
+    tl.to("#stage-3d", { scale: 1.09, rotateX: 0, rotateY: 0, duration: 0.55, ease: "power2.out" }, 37.30);
+    // Beat 14 ("things which are distant from it"): pull back for palpable distance!
+    tl.to("#stage-3d", { scale: 0.985, rotateY: 2.0, duration: 1.35, ease: "power2.inOut" }, 39.60);
+    tl.to("#space-hud", { autoAlpha: 0, duration: 0.25 }, 41.70);
+
+    // =========================================================================
+    // BEAT 15-17 (42.00 - 49.40s): RADICAL TURN #5 — Ikko Tanaka Vermilion Exhibition Poster!
+    // "Without this mind, there could not be any world that we could think about or conceive or imagine..."
+    // =========================================================================
+    tl.to("#sun-flash", { opacity: 0.62, duration: 0.05 }, 42.05);
+    tl.to("#sun-flash", { opacity: 0, duration: 0.16 }, 42.10);
+    tl.set("#stage-3d", { scale: 1.0, rotateX: 0, rotateY: 0, rotateZ: 0 }, 42.08);
+    // Completely hide shoji frame + enso + doors + waves so zero ghost bleed in crisp Kyoto poster!
+    tl.set("#shoji-stage-img", { autoAlpha: 0 }, 42.08);
+    tl.set("#enso-wrap", { autoAlpha: 0 }, 42.08);
+    tl.set("#door-left", { autoAlpha: 0 }, 42.08);
+    tl.set("#door-right", { autoAlpha: 0 }, 42.08);
+    tl.set("#waves-mid-wrap", { autoAlpha: 0 }, 42.08);
+    tl.set("#waves-fg-wrap", { autoAlpha: 0 }, 42.08);
+    tl.set("#caustics-overlay", { opacity: 0.12 }, 42.08);
+    // Fill 736x736 white poster aperture (x=172..908, y=462..1198) edge-to-edge with zero blue bars!
+    tl.set("#video-viewport", { x: -95, y: -72, scale: 1.42 }, 42.08);
+    tl.to("#ikko-poster", { autoAlpha: 1, duration: 0.08 }, 42.08);
+    tl.fromTo("#ikko-poster-title", { y: -24, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.34, ease: "power3.out", immediateRender: false }, 42.12);
+
+    // Beat 16: Staccato 2-beat tactile collage pop ("think about" -> rock, "conceive" -> eye-sun)
+    tl.fromTo("#prop-zen-rock", { autoAlpha: 0, x: -650, y: 120, scale: 0.55 }, { autoAlpha: 1, x: -660, y: 120, scale: 0.80, duration: 0.20, ease: "back.out(1.8)", immediateRender: false }, 45.85);
+    tl.to("#prop-zen-rock", { autoAlpha: 0, duration: 0.14 }, 46.65);
+    tl.fromTo("#prop-eye-sun", { autoAlpha: 0, x: 675, y: 170, scale: 0.55, rotation: -15 }, { autoAlpha: 1, x: 685, y: 170, scale: 0.82, rotation: 8, duration: 0.20, ease: "back.out(1.8)", immediateRender: false }, 46.70);
+    tl.to("#prop-eye-sun", { autoAlpha: 0, duration: 0.16 }, 47.45);
+
+    // Beat 17 ("imagine in any way whatsoever"): Byobu screen split revealing Full Luminous Gold Enso!
+    tl.to("#ikko-poster-title", { autoAlpha: 0, y: -30, duration: 0.28, ease: "power2.in" }, 47.70);
+    tl.to("#ikko-frame-border", { autoAlpha: 0, scale: 1.08, duration: 0.25 }, 47.75);
+    tl.to("#ikko-left-wing", { x: -560, duration: 0.65, ease: "power3.inOut" }, 47.80);
+    tl.to("#ikko-right-wing", { x: 560, duration: 0.65, ease: "power3.inOut" }, 47.80);
+    tl.set("#ikko-poster", { autoAlpha: 0 }, 48.55);
+
+    // Restore iconic 04-alan-watts.jpg sunlit bleached-cedar shoji sanctuary + FULL GOLD ENSO Stage 3!
+    tl.to("#shoji-stage-img", { autoAlpha: 1, scale: 1, duration: 0.55, ease: "power3.out" }, 47.90);
+    tl.to("#video-viewport", { x: 0, y: 0, scale: 1, duration: 0.55, ease: "power3.out" }, 47.90);
+    tl.to("#enso-wrap", { autoAlpha: 1, x: 0, y: 0, scale: 1.04, duration: 0.55, ease: "power3.out" }, 47.90);
+    tl.to("#enso-rotor", { rotation: 0, duration: 0.55, ease: "power3.out" }, 47.90);
+    tl.set("#enso-2", { autoAlpha: 0 }, 48.05);
+    tl.to("#enso-3", { autoAlpha: 1, duration: 0.45, ease: "power2.out" }, 48.05);
+    tl.to("#waves-mid-wrap", { autoAlpha: 0.96, y: 10, duration: 0.65, ease: "power3.out" }, 48.10);
+    tl.to("#waves-fg-wrap", { autoAlpha: 1, y: 0, duration: 0.72, ease: "power3.out" }, 48.15);
+    tl.to("#caustics-overlay", { opacity: 0.36, duration: 0.6 }, 48.15);
+
+    // =========================================================================
+    // BEAT 18-19 (49.60 - 57.50s): Hero Sanctuary Peak + Gold Enso + Sumi Brush Union
+    // "And so this shows in a very clear way that our mind and the external world go together."
+    // =========================================================================
+    tl.to("#stage-3d", { scale: 1.032, rotateY: 0, duration: 6.2, ease: "sine.inOut" }, 49.80);
+    tl.to("#enso-rotor", { rotation: 16, duration: 10.4, ease: "none" }, 49.80);
+    tl.fromTo("#hand-brush", { autoAlpha: 0, x: 900, y: 10, rotation: 6 }, { autoAlpha: 1, x: 0, y: -8, rotation: -3, duration: 0.28, ease: "power3.out", immediateRender: false }, 53.30);
+    tl.set("#sumi-stroke-2", { autoAlpha: 1 }, 53.60);
+    tl.to("#sumi-stroke-2", { strokeDashoffset: 0, duration: 1.35, ease: "none" }, 53.60);
+    tl.to("#hand-brush", { x: 692, y: -10, rotation: 4, duration: 1.35, ease: "none" }, 53.60);
+    tl.to("#hand-brush", { autoAlpha: 0, x: 960, duration: 0.35, ease: "power2.in" }, 55.05);
+    tl.to("#sumi-stroke-2", { autoAlpha: 0, duration: 0.55 }, 56.55);
+
+    // =========================================================================
+    // BEAT 20 (57.50 - 60.60s): "They are inseparable differences." + HANKO STAMP FINALE!
+    // =========================================================================
+    tl.to("#stage-3d", { scale: 1.0, duration: 1.2, ease: "power2.out" }, 57.50);
+    tl.to("#hero-title-block", { autoAlpha: 1, y: 0, duration: 0.45, ease: "power3.out" }, 57.60);
+    // Shoji doors gently frame inward on both outer edges
+    tl.set("#door-left", { autoAlpha: 1, x: -460 }, 57.60);
+    tl.set("#door-right", { autoAlpha: 1, x: 460 }, 57.60);
+    tl.to("#door-left", { x: -340, duration: 1.0, ease: "power3.out" }, 57.65);
+    tl.to("#door-right", { x: 340, duration: 1.0, ease: "power3.out" }, 57.65);
+
+    // Artisan hand enters cleanly from LEFT frame edge (mirrored, zero floating sleeve!) and STAMPS 無為 at 58.50s (2.10s dwell!)
+    tl.fromTo("#hand-hanko", { autoAlpha: 0, scaleX: -1, scaleY: 1, x: -260, y: -60, rotation: -10 }, { autoAlpha: 1, scaleX: -1, scaleY: 1, x: 0, y: -14, rotation: -2, duration: 0.44, ease: "power3.out", immediateRender: false }, 57.96);
+    // Firm stamp press at 58.50s (synced to hanko_seal_thump.wav!)
+    tl.to("#hand-hanko", { y: 12, scaleY: 0.97, rotation: 0, duration: 0.10, ease: "power4.in" }, 58.42);
+    tl.fromTo("#hanko-seal", { autoAlpha: 0, scale: 1.18, rotation: -3 }, { autoAlpha: 1, scale: 1.0, rotation: -1.5, duration: 0.14, ease: "power3.out", immediateRender: false }, 58.50);
+    tl.fromTo("#hanko-burst", { autoAlpha: 0.9, scale: 0.65 }, { autoAlpha: 0, scale: 1.35, duration: 0.45, ease: "power2.out", immediateRender: false }, 58.51);
+    // Retract hand cleanly back out left edge leaving permanent stamped 無為 seal for full 2.10s finale hold!
+    tl.to("#hand-hanko", { x: -290, y: -50, rotation: -10, autoAlpha: 0, duration: 0.46, ease: "power2.in" }, 58.78);
+    tl.to("#caustics-overlay", { opacity: 0.42, duration: 0.65, ease: "sine.out" }, 59.30);
+
+    // =========================================================================
+    // WHISPER-SYNCED KINETIC CAPTIONS
+    // =========================================================================
+    tl.to("#cw-0-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 0.200);
+    tl.to("#cw-0-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 0.300);
+    tl.to("#cw-0-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 0.300);
+    tl.to("#cw-0-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 0.480);
+    tl.to("#cw-0-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 0.560);
+    tl.to("#cw-0-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 0.740);
+    tl.to("#cw-0-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 0.880);
+    tl.to("#cw-0-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 1.060);
+    tl.fromTo("#cap-g-0", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 0.160);
+    tl.to("#cap-g-0", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 1.040);
+    tl.to("#cw-1-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 1.180);
+    tl.to("#cw-1-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 1.360);
+    tl.to("#cw-1-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 1.540);
+    tl.to("#cw-1-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 1.720);
+    tl.to("#cw-1-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 1.860);
+    tl.to("#cw-1-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 2.040);
+    tl.to("#cw-1-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 2.180);
+    tl.to("#cw-1-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 2.360);
+    tl.fromTo("#cap-g-1", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 1.140);
+    tl.to("#cap-g-1", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 2.260);
+    tl.to("#cw-2-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 2.400);
+    tl.to("#cw-2-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 2.580);
+    tl.fromTo("#cap-g-2", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 2.360);
+    tl.to("#cap-g-2", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 3.140);
+    tl.to("#cw-3-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 4.120);
+    tl.to("#cw-3-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 4.220);
+    tl.to("#cw-3-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 4.120);
+    tl.to("#cw-3-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 4.300);
+    tl.to("#cw-3-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 4.420);
+    tl.to("#cw-3-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 4.600);
+    tl.to("#cw-3-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 4.920);
+    tl.to("#cw-3-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 5.100);
+    tl.fromTo("#cap-g-3", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 4.080);
+    tl.to("#cap-g-3", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 5.180);
+    tl.to("#cw-4-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 5.320);
+    tl.to("#cw-4-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 5.500);
+    tl.to("#cw-4-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 5.600);
+    tl.to("#cw-4-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 5.780);
+    tl.to("#cw-4-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 5.980);
+    tl.to("#cw-4-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 6.160);
+    tl.to("#cw-4-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 6.200);
+    tl.to("#cw-4-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 6.380);
+    tl.fromTo("#cap-g-4", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 5.280);
+    tl.to("#cap-g-4", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 6.360);
+    tl.to("#cw-5-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 6.500);
+    tl.to("#cw-5-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 6.680);
+    tl.fromTo("#cap-g-5", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 6.460);
+    tl.to("#cap-g-5", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 7.240);
+    tl.to("#cw-6-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 9.380);
+    tl.to("#cw-6-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 9.480);
+    tl.to("#cw-6-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 9.380);
+    tl.to("#cw-6-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 9.560);
+    tl.to("#cw-6-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 9.760);
+    tl.to("#cw-6-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 9.940);
+    tl.to("#cw-6-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 10.000);
+    tl.to("#cw-6-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 10.180);
+    tl.fromTo("#cap-g-6", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 9.340);
+    tl.to("#cap-g-6", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 10.300);
+    tl.to("#cw-7-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 10.440);
+    tl.to("#cw-7-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 10.620);
+    tl.to("#cw-7-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 11.280);
+    tl.to("#cw-7-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 11.460);
+    tl.to("#cw-7-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 11.600);
+    tl.to("#cw-7-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 11.780);
+    tl.to("#cw-7-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 12.020);
+    tl.to("#cw-7-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 12.200);
+    tl.fromTo("#cap-g-7", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 10.400);
+    tl.to("#cap-g-7", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 12.520);
+    tl.to("#cw-8-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 12.660);
+    tl.to("#cw-8-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 12.840);
+    tl.to("#cw-8-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 13.120);
+    tl.to("#cw-8-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 13.300);
+    tl.to("#cw-8-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 13.620);
+    tl.to("#cw-8-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 13.800);
+    tl.fromTo("#cap-g-8", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 12.620);
+    tl.to("#cap-g-8", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 14.260);
+    tl.to("#cw-9-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 15.140);
+    tl.to("#cw-9-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 15.320);
+    tl.to("#cw-9-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 15.320);
+    tl.to("#cw-9-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 15.500);
+    tl.to("#cw-9-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 15.680);
+    tl.to("#cw-9-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 15.860);
+    tl.to("#cw-9-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 16.020);
+    tl.to("#cw-9-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 16.200);
+    tl.fromTo("#cap-g-9", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 15.100);
+    tl.to("#cap-g-9", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 16.320);
+    tl.to("#cw-10-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 16.460);
+    tl.to("#cw-10-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 16.640);
+    tl.to("#cw-10-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 16.960);
+    tl.to("#cw-10-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 17.140);
+    tl.to("#cw-10-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 17.200);
+    tl.to("#cw-10-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 17.380);
+    tl.to("#cw-10-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 17.600);
+    tl.to("#cw-10-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 17.780);
+    tl.fromTo("#cap-g-10", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 16.420);
+    tl.to("#cap-g-10", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 18.140);
+    tl.to("#cw-11-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 18.280);
+    tl.to("#cw-11-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 18.460);
+    tl.to("#cw-11-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 18.480);
+    tl.to("#cw-11-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 18.660);
+    tl.to("#cw-11-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 18.660);
+    tl.to("#cw-11-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 18.840);
+    tl.to("#cw-11-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 18.900);
+    tl.to("#cw-11-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 19.080);
+    tl.fromTo("#cap-g-11", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 18.240);
+    tl.to("#cap-g-11", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 18.960);
+    tl.to("#cw-12-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 19.100);
+    tl.to("#cw-12-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 19.260);
+    tl.to("#cw-12-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 19.260);
+    tl.to("#cw-12-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 19.440);
+    tl.to("#cw-12-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 19.780);
+    tl.to("#cw-12-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 19.960);
+    tl.to("#cw-12-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 20.860);
+    tl.to("#cw-12-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 21.040);
+    tl.fromTo("#cap-g-12", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 19.060);
+    tl.to("#cap-g-12", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 21.080);
+    tl.to("#cw-13-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 21.220);
+    tl.to("#cw-13-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 21.400);
+    tl.to("#cw-13-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 21.600);
+    tl.to("#cw-13-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 21.780);
+    tl.fromTo("#cap-g-13", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 21.180);
+    tl.to("#cap-g-13", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 22.220);
+    tl.to("#cw-14-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 23.180);
+    tl.to("#cw-14-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 23.360);
+    tl.to("#cw-14-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 23.380);
+    tl.to("#cw-14-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 23.560);
+    tl.to("#cw-14-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 23.620);
+    tl.to("#cw-14-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 23.800);
+    tl.to("#cw-14-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 23.960);
+    tl.to("#cw-14-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 24.140);
+    tl.fromTo("#cap-g-14", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 23.140);
+    tl.to("#cap-g-14", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 24.280);
+    tl.to("#cw-15-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 24.420);
+    tl.to("#cw-15-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 24.600);
+    tl.fromTo("#cap-g-15", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 24.380);
+    tl.to("#cap-g-15", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 26.080);
+    tl.to("#cw-16-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 27.460);
+    tl.to("#cw-16-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 27.640);
+    tl.to("#cw-16-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 27.740);
+    tl.to("#cw-16-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 27.920);
+    tl.to("#cw-16-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 28.040);
+    tl.to("#cw-16-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 28.180);
+    tl.to("#cw-16-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 28.180);
+    tl.to("#cw-16-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 28.360);
+    tl.fromTo("#cap-g-16", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 27.420);
+    tl.to("#cap-g-16", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 28.420);
+    tl.to("#cw-17-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 28.560);
+    tl.to("#cw-17-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 28.740);
+    tl.to("#cw-17-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 29.260);
+    tl.to("#cw-17-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 29.440);
+    tl.to("#cw-17-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 29.640);
+    tl.to("#cw-17-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 29.800);
+    tl.to("#cw-17-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 29.800);
+    tl.to("#cw-17-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 29.980);
+    tl.fromTo("#cap-g-17", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 28.520);
+    tl.to("#cap-g-17", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 29.900);
+    tl.to("#cw-18-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 30.040);
+    tl.to("#cw-18-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 30.220);
+    tl.to("#cw-18-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 30.380);
+    tl.to("#cw-18-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 30.560);
+    tl.to("#cw-18-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 30.760);
+    tl.to("#cw-18-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 30.940);
+    tl.fromTo("#cap-g-18", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 30.000);
+    tl.to("#cap-g-18", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 31.440);
+    tl.to("#cw-19-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 32.160);
+    tl.to("#cw-19-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 32.340);
+    tl.to("#cw-19-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 32.740);
+    tl.to("#cw-19-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 32.920);
+    tl.to("#cw-19-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 33.600);
+    tl.to("#cw-19-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 33.780);
+    tl.to("#cw-19-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 33.980);
+    tl.to("#cw-19-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 34.120);
+    tl.fromTo("#cap-g-19", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 32.120);
+    tl.to("#cap-g-19", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 33.980);
+    tl.to("#cw-20-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 34.120);
+    tl.to("#cw-20-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 34.300);
+    tl.to("#cw-20-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 34.360);
+    tl.to("#cw-20-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 34.540);
+    tl.to("#cw-20-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 34.820);
+    tl.to("#cw-20-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 35.000);
+    tl.to("#cw-20-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 35.380);
+    tl.to("#cw-20-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 35.560);
+    tl.fromTo("#cap-g-20", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 34.080);
+    tl.to("#cap-g-20", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 36.160);
+    tl.to("#cw-21-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 36.300);
+    tl.to("#cw-21-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 36.480);
+    tl.to("#cw-21-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 36.840);
+    tl.to("#cw-21-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 37.020);
+    tl.to("#cw-21-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 37.060);
+    tl.to("#cw-21-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 37.240);
+    tl.to("#cw-21-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 37.340);
+    tl.to("#cw-21-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 37.480);
+    tl.fromTo("#cap-g-21", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 36.260);
+    tl.to("#cap-g-21", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 37.340);
+    tl.to("#cw-22-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 37.480);
+    tl.to("#cw-22-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 37.660);
+    tl.to("#cw-22-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 37.820);
+    tl.to("#cw-22-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 38.000);
+    tl.to("#cw-22-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 38.340);
+    tl.to("#cw-22-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 38.520);
+    tl.fromTo("#cap-g-22", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 37.440);
+    tl.to("#cap-g-22", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 38.480);
+    tl.to("#cw-23-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 38.620);
+    tl.to("#cw-23-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 38.800);
+    tl.to("#cw-23-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 38.840);
+    tl.to("#cw-23-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 39.020);
+    tl.to("#cw-23-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 39.060);
+    tl.to("#cw-23-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 39.240);
+    tl.to("#cw-23-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 39.260);
+    tl.to("#cw-23-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 39.440);
+    tl.fromTo("#cap-g-23", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 38.580);
+    tl.to("#cap-g-23", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 39.300);
+    tl.to("#cw-24-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 39.440);
+    tl.to("#cw-24-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 39.580);
+    tl.to("#cw-24-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 39.580);
+    tl.to("#cw-24-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 39.760);
+    tl.to("#cw-24-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 39.820);
+    tl.to("#cw-24-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 40.000);
+    tl.to("#cw-24-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 40.300);
+    tl.to("#cw-24-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 40.480);
+    tl.fromTo("#cap-g-24", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 39.400);
+    tl.to("#cap-g-24", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 40.340);
+    tl.to("#cw-25-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 40.480);
+    tl.to("#cw-25-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 40.660);
+    tl.to("#cw-25-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 40.740);
+    tl.to("#cw-25-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 40.920);
+    tl.to("#cw-25-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 41.080);
+    tl.to("#cw-25-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 41.260);
+    tl.fromTo("#cap-g-25", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 40.440);
+    tl.to("#cap-g-25", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 41.520);
+    tl.to("#cw-26-0", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 42.200);
+    tl.to("#cw-26-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 42.380);
+    tl.to("#cw-26-1", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 42.520);
+    tl.to("#cw-26-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 42.700);
+    tl.to("#cw-26-2", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 42.880);
+    tl.to("#cw-26-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 43.060);
+    tl.to("#cw-26-3", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 43.300);
+    tl.to("#cw-26-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 43.480);
+    tl.fromTo("#cap-g-26", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 42.160);
+    tl.to("#cap-g-26", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 44.140);
+    tl.to("#cw-27-0", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 44.280);
+    tl.to("#cw-27-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 44.460);
+    tl.to("#cw-27-1", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 44.480);
+    tl.to("#cw-27-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 44.660);
+    tl.to("#cw-27-2", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 44.660);
+    tl.to("#cw-27-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 44.840);
+    tl.to("#cw-27-3", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 44.880);
+    tl.to("#cw-27-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 45.060);
+    tl.fromTo("#cap-g-27", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 44.240);
+    tl.to("#cap-g-27", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 45.000);
+    tl.to("#cw-28-0", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 45.140);
+    tl.to("#cw-28-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 45.320);
+    tl.to("#cw-28-1", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 45.440);
+    tl.to("#cw-28-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 45.620);
+    tl.to("#cw-28-2", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 45.660);
+    tl.to("#cw-28-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 45.820);
+    tl.to("#cw-28-3", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 45.820);
+    tl.to("#cw-28-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 45.980);
+    tl.fromTo("#cap-g-28", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 45.100);
+    tl.to("#cap-g-28", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 45.840);
+    tl.to("#cw-29-0", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 45.980);
+    tl.to("#cw-29-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 46.160);
+    tl.to("#cw-29-1", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 46.200);
+    tl.to("#cw-29-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 46.380);
+    tl.to("#cw-29-2", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 46.420);
+    tl.to("#cw-29-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 46.600);
+    tl.to("#cw-29-3", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 46.720);
+    tl.to("#cw-29-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 46.900);
+    tl.fromTo("#cap-g-29", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 45.940);
+    tl.to("#cap-g-29", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 47.040);
+    tl.to("#cw-30-0", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 47.180);
+    tl.to("#cw-30-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 47.360);
+    tl.to("#cw-30-1", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 47.400);
+    tl.to("#cw-30-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 47.580);
+    tl.to("#cw-30-2", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 47.800);
+    tl.to("#cw-30-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 47.980);
+    tl.to("#cw-30-3", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 48.300);
+    tl.to("#cw-30-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 48.480);
+    tl.fromTo("#cap-g-30", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 47.140);
+    tl.to("#cap-g-30", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 48.420);
+    tl.to("#cw-31-0", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 48.560);
+    tl.to("#cw-31-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 48.740);
+    tl.to("#cw-31-1", { color: "#F2C94C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 48.760);
+    tl.to("#cw-31-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 48.940);
+    tl.fromTo("#cap-g-31", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 48.520);
+    tl.to("#cap-g-31", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 49.420);
+    tl.to("#cw-32-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 50.060);
+    tl.to("#cw-32-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 50.160);
+    tl.to("#cw-32-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 50.080);
+    tl.to("#cw-32-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 50.260);
+    tl.to("#cw-32-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 50.260);
+    tl.to("#cw-32-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 50.440);
+    tl.to("#cw-32-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 50.480);
+    tl.to("#cw-32-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 50.660);
+    tl.fromTo("#cap-g-32", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 50.020);
+    tl.to("#cap-g-32", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 50.640);
+    tl.to("#cw-33-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 50.780);
+    tl.to("#cw-33-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 50.960);
+    tl.to("#cw-33-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 51.180);
+    tl.to("#cw-33-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 51.300);
+    tl.to("#cw-33-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 51.300);
+    tl.to("#cw-33-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 51.480);
+    tl.to("#cw-33-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 51.520);
+    tl.to("#cw-33-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 51.700);
+    tl.fromTo("#cap-g-33", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 50.740);
+    tl.to("#cap-g-33", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 51.620);
+    tl.to("#cw-34-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 51.760);
+    tl.to("#cw-34-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 51.940);
+    tl.to("#cw-34-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 52.140);
+    tl.to("#cw-34-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 52.320);
+    tl.to("#cw-34-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 52.960);
+    tl.to("#cw-34-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 53.140);
+    tl.to("#cw-34-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 53.480);
+    tl.to("#cw-34-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 53.660);
+    tl.fromTo("#cap-g-34", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 51.720);
+    tl.to("#cap-g-34", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 53.680);
+    tl.to("#cw-35-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 53.820);
+    tl.to("#cw-35-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 54.000);
+    tl.to("#cw-35-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 54.180);
+    tl.to("#cw-35-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 54.300);
+    tl.to("#cw-35-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 54.300);
+    tl.to("#cw-35-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 54.480);
+    tl.to("#cw-35-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 54.680);
+    tl.to("#cw-35-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 54.860);
+    tl.fromTo("#cap-g-35", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 53.780);
+    tl.to("#cap-g-35", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 55.060);
+    tl.to("#cw-36-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 55.200);
+    tl.to("#cw-36-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 55.380);
+    tl.to("#cw-36-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 56.000);
+    tl.to("#cw-36-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 56.180);
+    tl.fromTo("#cap-g-36", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 55.160);
+    tl.to("#cap-g-36", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 56.680);
+    tl.to("#cw-37-0", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 57.640);
+    tl.to("#cw-37-0", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 57.820);
+    tl.to("#cw-37-1", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 57.900);
+    tl.to("#cw-37-1", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 58.080);
+    tl.to("#cw-37-2", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 58.320);
+    tl.to("#cw-37-2", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 58.500);
+    tl.to("#cw-37-3", { color: "#D93B1C", scale: 1.07, duration: 0.06, ease: "power2.out" }, 59.600);
+    tl.to("#cw-37-3", { scale: 1.0, duration: 0.08, ease: "power2.out" }, 59.780);
+    tl.fromTo("#cap-g-37", { autoAlpha: 0, y: 14, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.09, ease: "power3.out", immediateRender: false }, 57.600);
+    tl.to("#cap-g-37", { autoAlpha: 0, y: -8, duration: 0.08, ease: "power2.in" }, 60.350);
+
+    // Pad timeline end cleanly to exact full duration
+    tl.set("#sun-flash", { opacity: 0 }, 60.600);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["root"] = tl;
+    tl.seek(0);
+  </script>
+</body>
+</html>

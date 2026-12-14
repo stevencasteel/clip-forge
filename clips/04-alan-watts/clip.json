@@ -1,0 +1,72 @@
+{
+  "episode_number": 4,
+  "slug": "04-alan-watts",
+  "title": "YOU ARE THE UNIVERSE: Mind and World Are Inseparable",
+  "speaker": "Alan Watts",
+  "source": {
+    "provider": "archive.org",
+    "item_id": "AlanWatts-TheSilentMind-Kqed-1959",
+    "title": "Alan Watts — The Silent Mind (KQED San Francisco, 1959)",
+    "filename": "AlanWatts-theSilentMind1959.mp4",
+    "url": "https://archive.org/download/AlanWatts-TheSilentMind-Kqed-1959/AlanWatts-theSilentMind1959.mp4",
+    "item_page": "https://archive.org/details/AlanWatts-TheSilentMind-Kqed-1959",
+    "backup_item_id": "AlanWatts-Time-Kqed-1959",
+    "native_resolution": "640x480",
+    "native_fps": 29.97
+  },
+  "start_sec": 1250.6,
+  "end_sec": 1311.2,
+  "duration_sec": 60.6,
+  "speech_end_sec": 60.05,
+  "start_hms": "00:20:50.60",
+  "end_hms": "00:21:51.20",
+  "hook_quote": "The sun is light, but only because of eyes. Rocks are hard, but only because of soft fingers. Falling rocks are noisy, but only because of sensitive human ears.",
+  "full_transcript": "The sun is light, but only because of eyes. Rocks are hard, but only because of soft fingers. Falling rocks are noisy, but only because of sensitive human ears. We cannot form any idea at all of what the world would be like without an observing mind. Even such things as duration, the span of time, depend upon the human mind to appreciate. Space depends on a human mind to observe the world from a particular position and so know that there are things which are distant from it. Without this mind, there could not be any world that we could think about or conceive or imagine in any way whatsoever. And so this shows in a very clear way that our mind and the external world go together. They are inseparable differences.",
+  "aspect_ratio": "9:16",
+  "resolution_master": "1080x1920",
+  "fps_timeline": 30,
+  "fps_nb3_puppetry": "6-12",
+  "platforms": [
+    "youtube_shorts",
+    "tiktok",
+    "x"
+  ],
+  "structure": "zen-shoji-call-and-response-optical-inversion",
+  "bespoke_physical_world": "Bleached white-cedar Japanese sliding shoji doors bathed in dappled turquoise-cyan water caustics, backlit cobalt sanctuary bay with hand-brushed metallic gold-leaf Zen enso circle, layered hand-cut persimmon-vermilion and Prussian-indigo Hokusai woodblock paper waves with refractive glass water droplets, Ikko Tanaka Japanese modernist exhibition cutouts, live bamboo sumi calligraphy brush & carved soapstone cinnabar hanko chop seal (無為).",
+  "palette": {
+    "bleached_cedar": "#D8C0A2",
+    "washi_cream": "#F4F1E8",
+    "cobalt_bay": "#0E4A84",
+    "water_caustic_cyan": "#74DCEB",
+    "gold_enso": "#DFB03A",
+    "persimmon_vermilion": "#E04826",
+    "prussian_indigo": "#113768",
+    "cinnabar_hanko": "#C83220",
+    "sumi_ink": "#14161A"
+  },
+  "style_blend": [
+    "bleached-cedar-shoji-stage",
+    "hokusai-cut-paper-woodblock-parallax",
+    "ikko-tanaka-modernist-poster-cuts",
+    "water-caustics-optical-refraction",
+    "nb3-artisan-hand-puppetry",
+    "diegetic-sumi-brush-and-hanko-seal"
+  ],
+  "hero_keyframe_ref": "assets/hero-frames/04-alan-watts.jpg",
+  "files": {
+    "words_json": "clips/04-alan-watts/words.json",
+    "kinetic_srt": "clips/04-alan-watts/subtitles-kinetic.srt",
+    "beat_sheet": "clips/04-alan-watts/beat-sheet.md",
+    "hyperframes_index": "clips/04-alan-watts/hyperframes_index.html"
+  },
+  "footage_verification": {
+    "on_camera_coverage_pct": 100,
+    "notes": "Continuous uninterrupted 1959 KQED broadcast medium close-up of Alan Watts direct-to-lens in front of sumi-e mountain screen; zero cutaways."
+  },
+  "nb3_assets": {
+    "source_plates": 9,
+    "rgba_cutouts": 14,
+    "backup_dir": "assets/nb3/04-alan-watts/"
+  },
+  "status": "rendered"
+}

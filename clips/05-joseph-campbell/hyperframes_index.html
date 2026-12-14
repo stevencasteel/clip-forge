@@ -1,0 +1,1108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>EP #05 — Joseph Campbell: The Hero's Journey</title>
+  <script src="assets/gsap.min.js"></script>
+  <script src="assets/camera-rig.js"></script>
+  <script src="assets/puppet-player.js"></script>
+  <style>
+    :root {
+      --navy: #0B0E1A;
+      --velvet: #7C131D;
+      --brass: #C99B3B;
+      --ivory: #FAF4E4;
+      --ink: #151310;
+      --crimson: #A61C14;
+      --font-marquee: "Oswald", "Inter", "Liberation Sans", sans-serif;
+      --font-mono: "JetBrains Mono", "Liberation Mono", monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: var(--navy);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    #root {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: var(--navy);
+      perspective: 1600px;
+      perspective-origin: 540px 960px;
+    }
+
+    #camera-rig {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      transform-origin: 540px 960px;
+      will-change: transform;
+    }
+
+    /* =====================================================================
+       STAGE INTERIOR APERTURE (clipped strictly behind proscenium arch)
+       Exact transparent window of proscenium_stage.png: x=[71,1008], y=[566,1375]
+       ===================================================================== */
+    #stage-interior {
+      position: absolute;
+      left: 68px;
+      top: 562px;
+      width: 944px;
+      height: 816px;
+      overflow: hidden;
+      background:
+        linear-gradient(180deg, #05060A 0%, #0E0C1C 18%, #151226 44%, #0B0B16 82%, #07070F 100%);
+      z-index: 4;
+    }
+
+    /* Seamless atmospheric theater haze & top truss fade (ZERO hard purple seam!) */
+    #stage-scrim-haze {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 32% 38% at 18% 12%, rgba(232, 62, 155, 0.24) 0%, transparent 72%),
+        radial-gradient(ellipse 30% 38% at 34% 12%, rgba(41, 211, 230, 0.22) 0%, transparent 72%),
+        radial-gradient(ellipse 34% 42% at 50% 16%, rgba(245, 184, 65, 0.22) 0%, transparent 74%),
+        radial-gradient(ellipse 32% 38% at 68% 12%, rgba(168, 72, 230, 0.22) 0%, transparent 72%),
+        radial-gradient(ellipse 32% 38% at 84% 12%, rgba(245, 165, 55, 0.22) 0%, transparent 72%);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* Soft overhead dark scrim vignette so truss fades smoothly into sky */
+    #stage-top-fade {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 110px;
+      background: linear-gradient(180deg, rgba(4, 5, 9, 0.85) 0%, rgba(8, 8, 16, 0.34) 48%, transparent 100%);
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    /* Dramatic Act II Indigo/Crimson Stage Mood Wash */
+    #ordeal-wash {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 90% 80% at 50% 45%, rgba(36, 20, 72, 0.30) 0%, rgba(10, 12, 34, 0.68) 100%);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 19;
+    }
+
+    /* Warm Golden Triumphal Bloom for Return Act */
+    #return-bloom {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 72% 65% at 50% 34%, rgba(255, 224, 138, 0.36) 0%, rgba(245, 178, 58, 0.12) 55%, transparent 100%);
+      mix-blend-mode: screen;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 20;
+    }
+
+    /* =====================================================================
+       SOFT VOLUMETRIC GEL SPOTLIGHT CONES (inside stage, blurred smoky falloff!)
+       ===================================================================== */
+    #gel-cones-layer {
+      position: absolute;
+      inset: 0;
+      width: 944px;
+      height: 816px;
+      pointer-events: none;
+      z-index: 18;
+      overflow: hidden;
+    }
+
+    .gel-cone {
+      position: absolute;
+      top: -90px;
+      width: 240px;
+      height: 880px;
+      transform-origin: 50% 0%;
+      filter: blur(28px);
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+
+    #cone-magenta {
+      left: 48px;
+      background:
+        radial-gradient(ellipse 46% 68% at 50% 24%, rgba(236, 56, 158, 0.58) 0%, rgba(236, 56, 158, 0.22) 48%, rgba(236, 56, 158, 0) 84%);
+    }
+
+    #cone-turquoise {
+      left: 184px;
+      background:
+        radial-gradient(ellipse 44% 68% at 50% 24%, rgba(44, 216, 238, 0.54) 0%, rgba(44, 216, 238, 0.20) 48%, rgba(44, 216, 238, 0) 84%);
+    }
+
+    #cone-saffron {
+      left: 342px;
+      width: 260px;
+      background:
+        radial-gradient(ellipse 48% 74% at 50% 28%, rgba(255, 198, 78, 0.52) 0%, rgba(255, 198, 78, 0.20) 52%, rgba(255, 198, 78, 0) 86%);
+    }
+
+    #cone-violet {
+      left: 514px;
+      background:
+        radial-gradient(ellipse 46% 68% at 50% 24%, rgba(176, 76, 240, 0.56) 0%, rgba(176, 76, 240, 0.20) 48%, rgba(176, 76, 240, 0) 84%);
+    }
+
+    #cone-amber {
+      left: 652px;
+      background:
+        radial-gradient(ellipse 46% 68% at 50% 24%, rgba(250, 162, 54, 0.56) 0%, rgba(250, 162, 54, 0.20) 48%, rgba(250, 162, 54, 0) 84%);
+    }
+
+    /* =====================================================================
+       LIVE JOSEPH CAMPBELL GILDED STAGE FRAME (exact 4:3 inside aperture)
+       ===================================================================== */
+    #campbell-box {
+      position: absolute;
+      left: 152px;
+      top: 266px;
+      width: 640px;
+      height: 480px;
+      border: 6px solid #B98E3A;
+      outline: 2px solid #F0D284;
+      outline-offset: -4px;
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.78),
+        0 0 36px rgba(245, 184, 65, 0.22),
+        inset 0 0 24px rgba(0, 0, 0, 0.45);
+      background: #0F0D0B;
+      overflow: hidden;
+      transform-origin: center center;
+      z-index: 8;
+    }
+
+    #campbell-video {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    #campbell-frame-vignette {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 76% 78% at 50% 44%, transparent 56%, rgba(10, 7, 5, 0.42) 100%);
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    /* =====================================================================
+       FLY-WIRE CELESTIAL PROPS (upper stage sky, zero face overlap!)
+       ===================================================================== */
+    .stage-prop {
+      position: absolute;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    #prop-cloud-left {
+      left: 22px;
+      top: 154px;
+      width: 280px;
+      height: auto;
+      z-index: 10;
+    }
+
+    #prop-cloud-right {
+      right: 18px;
+      top: 146px;
+      width: 296px;
+      height: auto;
+      z-index: 10;
+    }
+
+    #prop-sun {
+      left: 164px;
+      top: -12px;
+      width: 205px;
+      height: auto;
+      transform-origin: 50% 0%;
+      z-index: 12;
+    }
+
+    #prop-moon {
+      left: 344px;
+      top: -18px;
+      width: 148px;
+      height: auto;
+      transform-origin: 50% 0%;
+      z-index: 12;
+    }
+
+    #prop-chariot {
+      right: 118px;
+      top: -10px;
+      width: 268px;
+      height: auto;
+      transform-origin: 50% 0%;
+      z-index: 13;
+    }
+
+    /* Diegetic Gilded Stage Counter Placard (Beat 11: "14 YEARS") */
+    #placard-14yr {
+      position: absolute;
+      left: 126px;
+      top: 48px;
+      width: 260px;
+      padding: 10px 16px 12px 16px;
+      background: linear-gradient(180deg, #1A1726 0%, #0E0D17 100%);
+      border: 3px solid #C99B3B;
+      outline: 1px solid rgba(250, 224, 152, 0.5);
+      outline-offset: -5px;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.72);
+      text-align: center;
+      transform-origin: 50% 0%;
+      z-index: 14;
+      pointer-events: none;
+    }
+    #placard-14yr::before,
+    #placard-14yr::after {
+      content: "";
+      position: absolute;
+      top: -80px;
+      width: 2px;
+      height: 80px;
+      background: linear-gradient(180deg, rgba(201,155,59,0.2), #E4BE64);
+    }
+    #placard-14yr::before { left: 32px; }
+    #placard-14yr::after { right: 32px; }
+    .placard-num {
+      font-family: var(--font-marquee);
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #F6DA8E;
+      line-height: 1.05;
+    }
+    .placard-sub {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: #D8CEBC;
+      margin-top: 3px;
+    }
+
+    /* =====================================================================
+       WING FLATS (Balinese Barong) & FOREGROUND GOUACHE MOUNTAINS
+       ===================================================================== */
+    #wing-barong-left {
+      left: -8px;
+      bottom: -8px;
+      width: 224px;
+      height: auto;
+      transform-origin: bottom left;
+      z-index: 15;
+    }
+
+    #wing-barong-right {
+      right: -8px;
+      bottom: -8px;
+      width: 224px;
+      height: auto;
+      transform-origin: bottom right;
+      z-index: 15;
+    }
+
+    #mountain-left {
+      left: 86px;
+      bottom: -14px;
+      width: 288px;
+      height: auto;
+      transform-origin: bottom left;
+      z-index: 16;
+    }
+
+    #mountain-right {
+      right: 86px;
+      bottom: -14px;
+      width: 288px;
+      height: auto;
+      transform-origin: bottom right;
+      z-index: 16;
+    }
+
+    /* =====================================================================
+       FULL-STAGE MONOMYTH WHEEL LINEN CYCLORAMA DROP-IN (Beat 14-16 Climax)
+       ===================================================================== */
+    #monomyth-drop {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 944px;
+      height: 816px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
+      border-bottom: 8px solid #8A6522;
+      z-index: 21;
+      pointer-events: none;
+    }
+
+    #monomyth-img {
+      position: absolute;
+      left: 0;
+      top: -210px;
+      width: 944px;
+      height: 1240px;
+      object-fit: cover;
+      object-position: 50% 48%;
+      transform-origin: 50% 50%;
+      display: block;
+    }
+
+    #monomyth-batten {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 10px;
+      background: linear-gradient(180deg, #E2BC66 0%, #8C6420 55%, #4A320C 100%);
+      z-index: 3;
+    }
+
+    #monomyth-compass-svg {
+      position: absolute;
+      left: 112px;
+      top: 48px;
+      width: 720px;
+      height: 720px;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    /* =====================================================================
+       CRIMSON VELVET DRAW CURTAINS (zero green center seam via 18px overlap!)
+       ===================================================================== */
+    #curtain-mask {
+      position: absolute;
+      left: 60px;
+      top: 410px;
+      width: 960px;
+      height: 980px;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 26;
+    }
+
+    #curtain-left {
+      position: absolute;
+      left: -12px;
+      top: 0px;
+      width: 538px;
+      height: 982px;
+      object-fit: fill;
+      transform-origin: left center;
+    }
+
+    #curtain-right {
+      position: absolute;
+      right: -12px;
+      top: 0px;
+      width: 538px;
+      height: 982px;
+      object-fit: fill;
+      transform-origin: right center;
+    }
+
+    /* =====================================================================
+       GILDED PROSCENIUM STAGE FRAME OVERLAY
+       ===================================================================== */
+    #proscenium-stage {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+      pointer-events: none;
+      z-index: 30;
+    }
+
+    #footlight-glow {
+      position: absolute;
+      left: 80px;
+      top: 1380px;
+      width: 920px;
+      height: 150px;
+      background: radial-gradient(ellipse 80% 60% at 50% 68%, rgba(255, 208, 108, 0.28) 0%, rgba(255, 164, 62, 0.08) 55%, transparent 100%);
+      mix-blend-mode: screen;
+      pointer-events: none;
+      z-index: 32;
+    }
+
+    /* =====================================================================
+       STAGEHAND HAND + FULL-HEIGHT VELVET FLY-ROPE PUPPET (8 FPS NB3)
+       Clipped cleanly from below truss (y=562) down to stage planks (y=1376)
+       ===================================================================== */
+    #rope-rail-clip {
+      position: absolute;
+      right: 0px;
+      top: 562px;
+      width: 580px;
+      height: 814px;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 36;
+    }
+
+    #rope-puppet-rig {
+      position: absolute;
+      right: -12px;
+      top: 0px;
+      width: 580px;
+      height: 814px;
+      pointer-events: none;
+    }
+
+    /* Photorealistic braided rope continuation from truss rafters down to stage floor! */
+    #rope-ext-strip {
+      position: absolute;
+      left: 268.5px;
+      top: -120px;
+      width: 43px;
+      height: 1080px;
+      background-image: url("assets/rope_tile.png");
+      background-repeat: repeat-y;
+      background-size: 43px 102px;
+      z-index: 1;
+    }
+
+    .rope-frame {
+      position: absolute;
+      left: 0px;
+      top: 18px;
+      width: 580px;
+      height: 580px;
+      object-fit: contain;
+      z-index: 2;
+    }
+
+    /* =====================================================================
+       VINTAGE PERFORATED LETTERPRESS TICKET STUBS (ACT I / II / III)
+       Slams cleanly on lower stage apron BELOW Campbell's chin!
+       ===================================================================== */
+    .ticket-stub {
+      position: absolute;
+      left: 340px;
+      top: 1252px;
+      width: 400px;
+      height: auto;
+      pointer-events: none;
+      z-index: 42;
+      filter: drop-shadow(0 16px 24px rgba(0, 0, 0, 0.72));
+    }
+
+    #ticket-flash {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 68%, rgba(255, 240, 190, 0.42) 0%, transparent 62%);
+      mix-blend-mode: screen;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 41;
+    }
+
+    /* =====================================================================
+       LIVE BACKLIT MARQUEE LIGHTBOX (Exact cream pane: x=[108..971], y=[1604..1764])
+       ===================================================================== */
+    #marquee-dock {
+      position: absolute;
+      left: 118px;
+      top: 1606px;
+      width: 844px;
+      height: 156px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 48;
+    }
+
+    #marquee-meta-bar {
+      position: absolute;
+      top: 7px;
+      left: 18px;
+      right: 18px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .marquee-act-label {
+      position: absolute;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: #4A3E2E;
+      white-space: nowrap;
+      opacity: 0;
+    }
+
+    #marquee-captions {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      top: 32px;
+      bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mq-phrase {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      text-align: center;
+      line-height: 1.08;
+      padding: 0 10px;
+      opacity: 0;
+    }
+
+    .mq-word {
+      display: inline-block;
+      margin: 0 6px;
+      font-family: var(--font-marquee);
+      font-size: 46px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #5C5244;
+      transform-origin: center bottom;
+    }
+
+    .mq-word.is-spoken {
+      color: #151310;
+    }
+
+    .mq-word.is-active {
+      color: #A61C14;
+    }
+
+    .mq-word.is-hot.is-spoken {
+      color: #8E1610;
+    }
+
+    .mq-word.is-hot.is-active {
+      color: #A61C14;
+      text-decoration: underline;
+      text-decoration-thickness: 4px;
+      text-underline-offset: 4px;
+    }
+
+    #marquee-outro-lock {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      text-align: center;
+      font-family: var(--font-marquee);
+      font-size: 54px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #151310;
+      opacity: 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="root" data-width="1080" data-height="1920" data-start="0" data-duration="62.83" data-fps="30">
+    <div id="camera-rig" data-layout-allow-overflow data-layout-allow-overlap>
+
+      <!-- STAGE INTERIOR (clipped cleanly inside gilded proscenium aperture) -->
+      <div id="stage-interior" data-layout-allow-overflow data-layout-allow-overlap>
+        <div id="stage-scrim-haze"></div>
+        <div id="stage-top-fade"></div>
+
+        <!-- Live Archival Joseph Campbell Footage in Gilded Stage Frame -->
+        <div id="campbell-box" data-layout-allow-overlap>
+          <video
+            id="campbell-video"
+            class="clip"
+            data-start="0"
+            data-duration="62.83"
+            data-track-index="0"
+            src="assets/clip_raw.mp4"
+            muted
+            playsinline
+            preload="auto"
+          ></video>
+          <div id="campbell-frame-vignette"></div>
+        </div>
+
+        <!-- Backstage Hand-Painted Clouds -->
+        <img id="prop-cloud-left" class="stage-prop" src="assets/prop_cloud_left.png" alt="" data-layout-allow-overflow data-layout-allow-overlap />
+        <img id="prop-cloud-right" class="stage-prop" src="assets/prop_cloud_right.png" alt="" data-layout-allow-overflow data-layout-allow-overlap />
+
+        <!-- Hanging Fly-Wire Celestial Props -->
+        <img id="prop-sun" class="stage-prop" src="assets/prop_sun.png" alt="" data-layout-allow-overflow data-layout-allow-overlap />
+        <img id="prop-moon" class="stage-prop" src="assets/prop_moon.png" alt="" data-layout-allow-overflow data-layout-allow-overlap />
+        <img id="prop-chariot" class="stage-prop" src="assets/prop_chariot.png" alt="" data-layout-allow-overflow data-layout-allow-overlap />
+
+        <!-- Beat 11 Diegetic Hanging Stage Counter -->
+        <div id="placard-14yr" data-layout-allow-overlap data-layout-allow-safe-zone>
+          <div class="placard-num">XIV YEARS</div>
+          <div class="placard-sub" data-layout-ignore>CHILDHOOD THRESHOLD</div>
+        </div>
+
+        <!-- Balinese Barong Guardian Wing Flats -->
+        <img id="wing-barong-left" class="stage-prop" src="assets/wing_barong_left.png" alt="" data-layout-allow-overflow data-layout-allow-overlap />
+        <img id="wing-barong-right" class="stage-prop" src="assets/wing_barong_right.png" alt="" data-layout-allow-overflow data-layout-allow-overlap />
+
+        <!-- Foreground Painted Gouache Mountain Flats -->
+        <img id="mountain-left" class="stage-prop" src="assets/mountain_left.png" alt="" data-layout-allow-overflow data-layout-allow-overlap />
+        <img id="mountain-right" class="stage-prop" src="assets/mountain_right.png" alt="" data-layout-allow-overflow data-layout-allow-overlap />
+
+        <!-- Soft Volumetric Blurred Gel Spotlight Cones -->
+        <div id="gel-cones-layer" data-layout-allow-overflow data-layout-allow-overlap>
+          <div id="cone-magenta" class="gel-cone"></div>
+          <div id="cone-turquoise" class="gel-cone"></div>
+          <div id="cone-saffron" class="gel-cone"></div>
+          <div id="cone-violet" class="gel-cone"></div>
+          <div id="cone-amber" class="gel-cone"></div>
+        </div>
+
+        <!-- Stage Mood Lighting Washes -->
+        <div id="ordeal-wash"></div>
+        <div id="return-bloom"></div>
+
+        <!-- Full-Stage Hand-Painted Linen Monomyth Wheel Cyclorama Drop-In -->
+        <div id="monomyth-drop" data-layout-allow-overflow data-layout-allow-overlap>
+          <img id="monomyth-img" src="assets/backdrop_monomyth.jpg" alt="" />
+          <svg id="monomyth-compass-svg" viewBox="0 0 720 720" fill="none">
+            <circle id="compass-outer" cx="360" cy="360" r="326" stroke="#F6DC92" stroke-width="4" stroke-dasharray="2048" stroke-dashoffset="2048" opacity="0.88" />
+            <circle id="compass-inner" cx="360" cy="360" r="312" stroke="#E0B04A" stroke-width="1.5" stroke-dasharray="10 14" opacity="0.65" />
+            <g id="compass-markers" opacity="0">
+              <circle cx="360" cy="34" r="7" fill="#FFE69A" />
+              <circle cx="686" cy="360" r="7" fill="#FFE69A" />
+              <circle cx="360" cy="686" r="7" fill="#8AE6F2" />
+              <circle cx="34" cy="360" r="7" fill="#FFE69A" />
+            </g>
+          </svg>
+          <div id="monomyth-batten"></div>
+        </div>
+      </div>
+
+      <!-- CRIMSON VELVET DRAW CURTAINS -->
+      <div id="curtain-mask" data-layout-allow-overflow data-layout-allow-overlap>
+        <img id="curtain-left" src="assets/curtain_left.png" alt="" />
+        <img id="curtain-right" src="assets/curtain_right.png" alt="" />
+      </div>
+
+      <!-- GILDED PROSCENIUM STAGE FRAME OVERLAY -->
+      <img id="proscenium-stage" src="assets/proscenium_stage.png" alt="" data-layout-allow-overlap />
+      <div id="footlight-glow" data-layout-allow-overlap></div>
+
+      <!-- FOREGROUND STAGEHAND FULL-HEIGHT VELVET-ROPE PUPPET (8 FPS NB3) -->
+      <div id="rope-rail-clip" data-layout-allow-overflow data-layout-allow-overlap>
+        <div id="rope-puppet-rig" data-layout-allow-overflow data-layout-allow-overlap>
+          <div id="rope-ext-strip"></div>
+          <img id="rope-frame-1" class="rope-frame" src="assets/puppet_rope_1.png" alt="" />
+          <img id="rope-frame-2" class="rope-frame" src="assets/puppet_rope_2.png" alt="" />
+        </div>
+      </div>
+
+      <!-- VINTAGE PERFORATED LETTERPRESS ACT TICKET STUBS -->
+      <div id="ticket-flash" data-layout-allow-overlap></div>
+      <img id="ticket-act1" class="ticket-stub" src="assets/ticket_act1.png" alt="" data-layout-allow-overlap data-layout-allow-safe-zone />
+      <img id="ticket-act2" class="ticket-stub" src="assets/ticket_act2.png" alt="" data-layout-allow-overlap data-layout-allow-safe-zone />
+      <img id="ticket-act3" class="ticket-stub" src="assets/ticket_act3.png" alt="" data-layout-allow-overlap data-layout-allow-safe-zone />
+
+      <!-- LIVE BACKLIT MARQUEE LIGHTBOX -->
+      <div id="marquee-dock" data-layout-allow-overlap data-layout-allow-safe-zone>
+        <div id="marquee-meta-bar" data-layout-allow-safe-zone>
+          <div id="meta-intro" class="marquee-act-label" data-layout-ignore>JOSEPH CAMPBELL · THE POWER OF MYTH · 1988</div>
+          <div id="meta-act1" class="marquee-act-label" data-layout-ignore>ACT I · THE CALL TO INITIATION</div>
+          <div id="meta-act2" class="marquee-act-label" data-layout-ignore>ACT II · THE ORDEAL · DEATH &amp; RESURRECTION</div>
+          <div id="meta-wheel" class="marquee-act-label" data-layout-ignore>THE MONOMYTH · BASIC MOTIF OF THE HERO JOURNEY</div>
+          <div id="meta-act3" class="marquee-act-label" data-layout-ignore>ACT III · THE RETURN · SOURCE OF LIFE</div>
+        </div>
+        <div id="marquee-captions" data-layout-allow-safe-zone></div>
+        <div id="marquee-outro-lock" data-layout-ignore>THE HERO'S JOURNEY</div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    const DURATION = 62.83;
+    const WORDS = [{"word": "It's", "start": 0.0, "end": 0.46}, {"word": "a", "start": 0.46, "end": 0.64}, {"word": "cycle,", "start": 0.64, "end": 1.0}, {"word": "it's", "start": 1.34, "end": 1.58}, {"word": "a", "start": 1.58, "end": 1.7}, {"word": "going", "start": 1.7, "end": 2.02}, {"word": "and", "start": 2.02, "end": 2.52}, {"word": "a", "start": 2.52, "end": 2.64}, {"word": "return", "start": 2.64, "end": 3.14}, {"word": "that", "start": 3.14, "end": 3.72}, {"word": "the", "start": 3.72, "end": 3.92}, {"word": "hero", "start": 3.92, "end": 4.1}, {"word": "cycle", "start": 4.1, "end": 4.42}, {"word": "represents.", "start": 4.42, "end": 5.06}, {"word": "But", "start": 6.26, "end": 6.44}, {"word": "then", "start": 6.44, "end": 6.72}, {"word": "this", "start": 6.72, "end": 7.1}, {"word": "can", "start": 7.1, "end": 7.36}, {"word": "be", "start": 7.36, "end": 7.54}, {"word": "seen", "start": 7.54, "end": 7.8}, {"word": "also", "start": 7.8, "end": 8.16}, {"word": "in", "start": 8.16, "end": 8.56}, {"word": "the", "start": 8.56, "end": 8.72}, {"word": "simple", "start": 8.72, "end": 9.04}, {"word": "initiation", "start": 9.04, "end": 9.64}, {"word": "ritual", "start": 9.64, "end": 10.26}, {"word": "where", "start": 10.26, "end": 11.14}, {"word": "a", "start": 11.14, "end": 11.36}, {"word": "child", "start": 11.36, "end": 11.8}, {"word": "has", "start": 11.8, "end": 12.12}, {"word": "to", "start": 12.12, "end": 12.32}, {"word": "give", "start": 12.32, "end": 12.48}, {"word": "up", "start": 12.48, "end": 12.66}, {"word": "his", "start": 12.66, "end": 12.94}, {"word": "childhood", "start": 12.94, "end": 13.52}, {"word": "and", "start": 13.52, "end": 14.02}, {"word": "become", "start": 14.02, "end": 14.28}, {"word": "an", "start": 14.28, "end": 14.46}, {"word": "adult,", "start": 14.46, "end": 14.94}, {"word": "has", "start": 15.52, "end": 15.74}, {"word": "to", "start": 15.74, "end": 16.04}, {"word": "die,", "start": 16.04, "end": 16.6}, {"word": "you", "start": 16.72, "end": 17.02}, {"word": "might", "start": 17.02, "end": 17.24}, {"word": "say,", "start": 17.24, "end": 17.56}, {"word": "to", "start": 17.62, "end": 17.84}, {"word": "its", "start": 17.84, "end": 18.02}, {"word": "infantile", "start": 18.02, "end": 18.92}, {"word": "personality", "start": 18.92, "end": 19.96}, {"word": "and", "start": 19.96, "end": 20.46}, {"word": "psyche", "start": 20.46, "end": 20.9}, {"word": "and", "start": 20.9, "end": 21.66}, {"word": "come", "start": 21.66, "end": 21.9}, {"word": "back", "start": 21.9, "end": 22.22}, {"word": "as", "start": 22.22, "end": 22.68}, {"word": "a", "start": 22.68, "end": 23.08}, {"word": "self-responsible", "start": 23.08, "end": 24.5}, {"word": "adult.", "start": 24.5, "end": 25.2}, {"word": "It's", "start": 26.2, "end": 26.68}, {"word": "a", "start": 26.68, "end": 26.8}, {"word": "fundamental", "start": 26.8, "end": 27.24}, {"word": "experience", "start": 27.24, "end": 27.94}, {"word": "that", "start": 27.94, "end": 28.16}, {"word": "everyone", "start": 28.16, "end": 28.44}, {"word": "has", "start": 28.44, "end": 28.82}, {"word": "to", "start": 28.82, "end": 29.04}, {"word": "undergo.", "start": 29.04, "end": 29.48}, {"word": "We're", "start": 30.2, "end": 30.66}, {"word": "in", "start": 30.66, "end": 30.96}, {"word": "our", "start": 30.96, "end": 31.18}, {"word": "childhood", "start": 31.18, "end": 31.84}, {"word": "for", "start": 31.84, "end": 32.82}, {"word": "at", "start": 32.82, "end": 33.34}, {"word": "least", "start": 33.34, "end": 33.58}, {"word": "14", "start": 33.58, "end": 34.16}, {"word": "years", "start": 34.16, "end": 34.66}, {"word": "and", "start": 34.66, "end": 35.6}, {"word": "then", "start": 35.6, "end": 35.96}, {"word": "to", "start": 35.96, "end": 36.12}, {"word": "get", "start": 36.12, "end": 36.28}, {"word": "out", "start": 36.28, "end": 36.52}, {"word": "of", "start": 36.52, "end": 36.68}, {"word": "that", "start": 36.68, "end": 36.94}, {"word": "posture", "start": 36.94, "end": 38.66}, {"word": "of", "start": 38.66, "end": 39.1}, {"word": "dependency,", "start": 39.1, "end": 39.9}, {"word": "psychological", "start": 40.34, "end": 40.76}, {"word": "dependency", "start": 40.76, "end": 41.62}, {"word": "into", "start": 41.62, "end": 42.52}, {"word": "one", "start": 42.52, "end": 42.74}, {"word": "of", "start": 42.74, "end": 42.96}, {"word": "psychological", "start": 42.96, "end": 43.94}, {"word": "self-responsibility", "start": 43.94, "end": 45.42}, {"word": "requires", "start": 45.42, "end": 46.24}, {"word": "a", "start": 46.24, "end": 46.52}, {"word": "death", "start": 46.52, "end": 46.86}, {"word": "and", "start": 46.86, "end": 47.5}, {"word": "resurrection", "start": 47.5, "end": 47.96}, {"word": "and", "start": 47.96, "end": 48.38}, {"word": "that", "start": 48.38, "end": 48.56}, {"word": "is", "start": 48.56, "end": 48.78}, {"word": "the", "start": 48.78, "end": 48.98}, {"word": "basic", "start": 48.98, "end": 49.28}, {"word": "motif", "start": 49.28, "end": 49.68}, {"word": "of", "start": 49.68, "end": 49.94}, {"word": "the", "start": 49.94, "end": 50.08}, {"word": "hero", "start": 50.08, "end": 50.32}, {"word": "journey.", "start": 50.32, "end": 50.74}, {"word": "Leaving", "start": 50.74, "end": 51.58}, {"word": "one", "start": 51.58, "end": 52.46}, {"word": "condition,", "start": 52.46, "end": 53.06}, {"word": "finding", "start": 53.88, "end": 54.36}, {"word": "the", "start": 54.36, "end": 54.86}, {"word": "source", "start": 54.86, "end": 55.28}, {"word": "of", "start": 55.28, "end": 55.5}, {"word": "life", "start": 55.5, "end": 55.74}, {"word": "to", "start": 55.74, "end": 56.04}, {"word": "bring", "start": 56.04, "end": 56.24}, {"word": "you", "start": 56.24, "end": 56.42}, {"word": "forth", "start": 56.42, "end": 56.74}, {"word": "in", "start": 56.74, "end": 57.62}, {"word": "a", "start": 57.62, "end": 58.14}, {"word": "richer", "start": 58.14, "end": 60.08}, {"word": "or", "start": 60.08, "end": 60.44}, {"word": "more", "start": 60.44, "end": 60.62}, {"word": "mature", "start": 60.62, "end": 61.12}, {"word": "or", "start": 61.12, "end": 61.64}, {"word": "other", "start": 61.64, "end": 62.12}, {"word": "condition.", "start": 62.12, "end": 62.46}];
+
+    const HOT_WORDS = new Set([
+      "cycle", "going", "return", "hero", "initiation", "ritual", "childhood",
+      "adult", "die", "infantile", "psyche", "self-responsible", "fundamental",
+      "14", "dependency", "self-responsibility", "death", "resurrection",
+      "motif", "journey", "leaving", "source", "life", "richer", "mature", "condition"
+    ]);
+
+    const tl = gsap.timeline({ paused: true });
+    tl.to({}, { duration: DURATION }, 0);
+
+    // =========================================================================
+    // 0. INITIAL DETERMINISTIC STAGE STATE AT t = 0
+    // =========================================================================
+    tl.set("#curtain-left",  { x: 0, scaleX: 1.0 }, 0);
+    tl.set("#curtain-right", { x: 0, scaleX: 1.0 }, 0);
+
+    tl.set("#campbell-box", { scale: 1.22, y: -48 }, 0);
+
+    tl.set("#prop-cloud-left",  { x: -320, y: 0, opacity: 0 }, 0);
+    tl.set("#prop-cloud-right", { x: 320, y: 0, opacity: 0 }, 0);
+    tl.set("#prop-sun",         { y: -420, rotation: 0, opacity: 0 }, 0);
+    tl.set("#prop-moon",        { y: -400, rotation: 0, opacity: 0 }, 0);
+    tl.set("#prop-chariot",     { y: -480, rotation: 0, opacity: 0 }, 0);
+    tl.set("#placard-14yr",     { y: -260, rotation: -3, opacity: 0 }, 0);
+
+    tl.set("#wing-barong-left",  { x: -260, y: 0, opacity: 0 }, 0);
+    tl.set("#wing-barong-right", { x: 260, y: 0, opacity: 0 }, 0);
+    tl.set("#mountain-left",     { x: -160, y: 180, opacity: 0 }, 0);
+    tl.set("#mountain-right",    { x: 160, y: 180, opacity: 0 }, 0);
+
+    tl.set("#monomyth-drop", { y: -860, opacity: 1 }, 0);
+    tl.set("#monomyth-img",  { scale: 1.0 }, 0);
+    tl.set("#compass-outer", { strokeDashoffset: 2048 }, 0);
+    tl.set("#compass-markers", { opacity: 0 }, 0);
+
+    // Soft volumetric spotlight beams
+    tl.set("#cone-magenta",   { rotation: -14, opacity: 0.08 }, 0);
+    tl.set("#cone-turquoise", { rotation: -7,  opacity: 0.06 }, 0);
+    tl.set("#cone-saffron",   { rotation: 0,   opacity: 0.56 }, 0);
+    tl.set("#cone-violet",    { rotation: 9,   opacity: 0.06 }, 0);
+    tl.set("#cone-amber",     { rotation: 15,  opacity: 0.08 }, 0);
+    tl.set("#ordeal-wash",    { opacity: 0 }, 0);
+    tl.set("#return-bloom",   { opacity: 0 }, 0);
+    tl.set("#footlight-glow", { opacity: 0.45 }, 0);
+
+    // Stagehand rope puppet hidden offstage right
+    tl.set("#rope-puppet-rig", { x: 460, y: 0, opacity: 0 }, 0);
+    const ropeRig = PuppetPlayer.createRig(["#rope-frame-1", "#rope-frame-2"]);
+    ropeRig.showOnly(tl, 1, 0);
+
+    // Ticket stubs hidden until their act begins
+    tl.set("#ticket-act1", { x: 0, y: 90, scale: 1.42, rotation: -6, opacity: 0 }, 0);
+    tl.set("#ticket-act2", { x: 0, y: 90, scale: 1.42, rotation: 5,  opacity: 0 }, 0);
+    tl.set("#ticket-act3", { x: 0, y: 90, scale: 1.42, rotation: -5, opacity: 0 }, 0);
+    tl.set("#ticket-flash", { opacity: 0 }, 0);
+
+    tl.set(".marquee-act-label", { opacity: 0, y: 6 }, 0);
+    tl.set("#meta-intro", { opacity: 1, y: 0 }, 0);
+    tl.set("#marquee-outro-lock", { yPercent: -50, opacity: 0, scale: 0.94 }, 0);
+
+    function switchMarqueeAct(outSel, inSel, atTime) {
+      tl.to(outSel, { opacity: 0, y: -6, duration: 0.18, ease: "power2.in" }, atTime);
+      tl.fromTo(inSel, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out", immediateRender: false }, atTime + 0.12);
+    }
+
+    function scheduleRopeTug(startTime, tugCount) {
+      const count = tugCount || 1;
+      tl.fromTo("#rope-puppet-rig",
+        { x: 420, y: -10, opacity: 0 },
+        { x: 0, y: 0, opacity: 1, duration: 0.24, ease: "power3.out", immediateRender: false },
+        startTime
+      );
+      let t = startTime + 0.22;
+      for (let i = 0; i < count; i++) {
+        ropeRig.showOnly(tl, 1, Number(t.toFixed(3)));
+        tl.to("#rope-puppet-rig", { y: 28, duration: 0.08, ease: "power3.in" }, Number((t + 0.06).toFixed(3)));
+        ropeRig.showOnly(tl, 2, Number((t + 0.125).toFixed(3)));
+        tl.to("#rope-puppet-rig", { y: 0, duration: 0.14, ease: "power2.out" }, Number((t + 0.26).toFixed(3)));
+        ropeRig.showOnly(tl, 1, Number((t + 0.375).toFixed(3)));
+        t += 0.44;
+      }
+      tl.to("#rope-puppet-rig", { x: 440, opacity: 0, duration: 0.24, ease: "power2.in" }, Number((t + 0.06).toFixed(3)));
+    }
+
+    // Ticket slam at top:1252 (below Campbell's chin!) -> dock onto lower-right marquee rim (x:+356, y:+424)
+    function scheduleTicketAct(sel, prevSel, atTime) {
+      if (prevSel) {
+        tl.to(prevSel, { x: 520, rotation: 16, opacity: 0, duration: 0.22, ease: "power2.in" }, atTime);
+      }
+      CameraRig.flashOverlay(tl, "#ticket-flash", atTime + 0.04, { peakOpacity: 0.52, attackDur: 0.05, decayDur: 0.22 });
+      tl.fromTo(sel,
+        { x: 0, y: 90, scale: 1.42, rotation: -7, opacity: 0 },
+        { x: 0, y: 0, scale: 0.94, rotation: -3.2, opacity: 1, duration: 0.26, ease: "back.out(2.0)", immediateRender: false },
+        atTime
+      );
+      cam.shake(atTime + 0.14, { intensityPx: 6, rotDeg: 0.45, duration: 0.22, steps: 5 });
+      tl.to(sel,
+        { x: 356, y: 424, scale: 0.54, rotation: -8.5, duration: 0.46, ease: "power3.inOut" },
+        atTime + 1.05
+      );
+    }
+
+    // =========================================================================
+    // 1. PAN-CLAMPED CAMERA RIG (zero exposed borders!)
+    // =========================================================================
+    const cam = CameraRig.createCameraRig(tl, "#camera-rig", { safetyPx: 2 });
+
+    // Beat 01 (0.00s): Cold-open thumb-stop crash zoom-out + velvet curtain parting
+    cam.crashZoom({ scale: 1.15, y: -30, rotation: -0.6 }, { scale: 1.0, x: 0, y: 0, rotation: 0 }, 0.0, { duration: 0.36 });
+
+    tl.to("#curtain-left",  { x: -346, scaleX: 0.78, duration: 1.05, ease: "power3.inOut" }, 0.12);
+    tl.to("#curtain-right", { x:  346, scaleX: 0.78, duration: 1.05, ease: "power3.inOut" }, 0.12);
+
+    // 5 overhead soft volumetric gel spotlights snap alive
+    tl.to("#cone-magenta",   { opacity: 0.58, rotation: -10, duration: 0.35, ease: "power2.out" }, 0.28);
+    tl.to("#cone-turquoise", { opacity: 0.56, rotation: -4,  duration: 0.35, ease: "power2.out" }, 0.36);
+    tl.to("#cone-saffron",   { opacity: 0.62, rotation: 0,   duration: 0.30, ease: "power2.out" }, 0.42);
+    tl.to("#cone-violet",    { opacity: 0.56, rotation: 6,   duration: 0.35, ease: "power2.out" }, 0.48);
+    tl.to("#cone-amber",     { opacity: 0.58, rotation: 11,  duration: 0.35, ease: "power2.out" }, 0.54);
+    tl.to("#footlight-glow", { opacity: 0.85, duration: 0.45 }, 0.35);
+
+    // Beat 02 (1.34s-5.10s): Campbell glides into gilded frame; Clouds + Sun & Moon descend on brass fly-wires
+    tl.to("#campbell-box", { scale: 1.0, y: 0, duration: 0.95, ease: "power3.inOut" }, 1.30);
+    tl.to("#prop-cloud-left",  { x: 0, opacity: 0.96, duration: 0.90, ease: "power3.out" }, 1.45);
+    tl.to("#prop-cloud-right", { x: 0, opacity: 0.96, duration: 0.90, ease: "power3.out" }, 1.60);
+    tl.to("#prop-sun",  { y: 0, opacity: 1, duration: 0.95, ease: "back.out(1.3)" }, 1.75);
+    tl.to("#prop-moon", { y: 0, opacity: 1, duration: 0.95, ease: "back.out(1.3)" }, 2.55);
+
+    // Gentle deterministic pendulum sway + soft spotlight sweep (strictly <= 62.6s so ZERO overrun!)
+    for (let s = 3.0; s <= 59.0; s += 3.2) {
+      tl.to("#prop-sun",     { rotation:  2.4, duration: 1.6, ease: "sine.inOut" }, s);
+      tl.to("#prop-sun",     { rotation: -2.2, duration: 1.6, ease: "sine.inOut" }, s + 1.6);
+      tl.to("#prop-moon",    { rotation: -2.8, duration: 1.6, ease: "sine.inOut" }, s);
+      tl.to("#prop-moon",    { rotation:  2.5, duration: 1.6, ease: "sine.inOut" }, s + 1.6);
+      tl.to("#prop-chariot", { rotation:  1.9, duration: 1.6, ease: "sine.inOut" }, s);
+      tl.to("#prop-chariot", { rotation: -1.8, duration: 1.6, ease: "sine.inOut" }, s + 1.6);
+      tl.to("#cone-magenta",   { rotation: -7,  duration: 1.6, ease: "sine.inOut" }, s);
+      tl.to("#cone-magenta",   { rotation: -14, duration: 1.6, ease: "sine.inOut" }, s + 1.6);
+      tl.to("#cone-turquoise", { rotation: 3,   duration: 1.6, ease: "sine.inOut" }, s);
+      tl.to("#cone-turquoise", { rotation: -8,  duration: 1.6, ease: "sine.inOut" }, s + 1.6);
+      tl.to("#cone-violet",    { rotation: 13,  duration: 1.6, ease: "sine.inOut" }, s);
+      tl.to("#cone-violet",    { rotation: 4,   duration: 1.6, ease: "sine.inOut" }, s + 1.6);
+      tl.to("#cone-amber",     { rotation: 8,   duration: 1.6, ease: "sine.inOut" }, s);
+      tl.to("#cone-amber",     { rotation: 16,  duration: 1.6, ease: "sine.inOut" }, s + 1.6);
+    }
+
+    // Beat 03 (5.65s): Stagehand Rope Tug #1
+    scheduleRopeTug(5.65, 1);
+
+    // Beat 04 (6.26s): Gouache mountain flats glide in
+    cam.moveTo({ scale: 1.05, y: 12 }, 6.26, { duration: 1.2 });
+    tl.to("#mountain-left",  { x: 0, y: 0, opacity: 1, duration: 0.78, ease: "power3.out" }, 6.35);
+    tl.to("#mountain-right", { x: 0, y: 0, opacity: 1, duration: 0.78, ease: "power3.out" }, 6.50);
+
+    // Beat 05 (9.04s): ACT I · CALL Ticket Stub Slam & Dock
+    switchMarqueeAct("#meta-intro", "#meta-act1", 8.95);
+    scheduleTicketAct("#ticket-act1", null, 9.04);
+
+    // Beat 06 (11.80s): Balinese Barong Guardian Wing Flats glide onto the wooden stage floor
+    cam.moveTo({ scale: 1.0, x: 0, y: 0 }, 11.70, { duration: 0.9 });
+    tl.to("#wing-barong-left",  { x: 0, opacity: 1, duration: 0.85, ease: "power3.out" }, 11.80);
+    tl.to("#wing-barong-right", { x: 0, opacity: 1, duration: 0.85, ease: "power3.out" }, 11.95);
+
+    // Beat 07 (15.40s): ACT II · ORDEAL ("has to die") -> Indigo/Violet Spotlight Shift + Ticket 2
+    switchMarqueeAct("#meta-act1", "#meta-act2", 15.35);
+    scheduleTicketAct("#ticket-act2", "#ticket-act1", 15.48);
+    tl.to("#ordeal-wash", { opacity: 0.82, duration: 0.35, ease: "power2.out" }, 15.52);
+    tl.to("#cone-saffron", { opacity: 0.18, duration: 0.28 }, 15.52);
+    tl.to("#cone-violet",  { opacity: 0.84, duration: 0.28 }, 15.52);
+    tl.to("#cone-magenta", { opacity: 0.78, duration: 0.28 }, 15.52);
+    tl.to("#prop-sun",     { y: -380, opacity: 0, duration: 0.65, ease: "power2.in" }, 15.55);
+    tl.to("#prop-moon",    { y: 34, scale: 1.12, duration: 0.65, ease: "power2.out" }, 15.65);
+    cam.punch(16.12, { scaleDelta: 0.045, attackDur: 0.09, releaseDur: 0.26 });
+
+    // Beat 08 (17.62s): Intimate push into "infantile personality and psyche"
+    cam.moveTo({ scale: 1.08, y: 20 }, 17.65, { duration: 1.1 });
+    tl.to("#mountain-left",  { x: 18, duration: 1.1, ease: "power2.inOut" }, 17.65);
+    tl.to("#mountain-right", { x: -18, duration: 1.1, ease: "power2.inOut" }, 17.65);
+
+    // Beat 09 (20.46s): "come back as a self-responsible adult" -> Golden Sun & Warm Light Return
+    cam.moveTo({ scale: 1.02, x: 0, y: 0 }, 20.50, { duration: 1.0 });
+    tl.to("#ordeal-wash",    { opacity: 0.12, duration: 0.75 }, 20.50);
+    tl.to("#cone-saffron",   { opacity: 0.72, duration: 0.65 }, 20.55);
+    tl.to("#prop-sun",       { y: 0, opacity: 1, duration: 0.85, ease: "back.out(1.2)" }, 20.80);
+    tl.to("#prop-moon",      { y: 0, scale: 1.0, duration: 0.75, ease: "power2.out" }, 20.80);
+    tl.to("#mountain-left",  { x: 0, duration: 0.8, ease: "power2.out" }, 20.80);
+    tl.to("#mountain-right", { x: 0, duration: 0.8, ease: "power2.out" }, 20.80);
+
+    // Beat 10 (25.85s): Stagehand Rope Tug #2 (double tug!) -> Golden Winged Solar Chariot descends
+    scheduleRopeTug(25.85, 2);
+    tl.to("#prop-chariot", { y: 0, opacity: 1, duration: 1.05, ease: "back.out(1.3)" }, 26.25);
+
+    // Beat 11 (30.20s): "at least 14 years" -> Diegetic Hanging Stage Placard XIV YEARS
+    cam.moveTo({ scale: 1.06, x: -14, y: 12 }, 30.20, { duration: 1.1 });
+    tl.to("#prop-sun", { y: -380, opacity: 0, duration: 0.55, ease: "power2.in" }, 31.80);
+    tl.to("#placard-14yr", { y: 0, rotation: 0, opacity: 1, duration: 0.62, ease: "back.out(1.5)" }, 32.30);
+    tl.to("#placard-14yr", { y: -260, opacity: 0, duration: 0.50, ease: "power2.in" }, 36.10);
+    tl.to("#prop-sun", { y: 0, opacity: 1, duration: 0.65, ease: "power2.out" }, 36.45);
+
+    // Beat 12 (36.40s): "posture of dependency" -> Velvet curtains inch inward dramatically
+    cam.moveTo({ scale: 1.09, x: 0, y: 18 }, 36.50, { duration: 1.0 });
+    tl.to("#curtain-left",  { x: -292, scaleX: 0.84, duration: 0.95, ease: "power2.inOut" }, 36.60);
+    tl.to("#curtain-right", { x:  292, scaleX: 0.84, duration: 0.95, ease: "power2.inOut" }, 36.60);
+    tl.to("#ordeal-wash",   { opacity: 0.52, duration: 0.8 }, 36.70);
+
+    // Beat 13 (40.34s): "psychological self-responsibility" -> Curtains flare wide + punch
+    tl.to("#curtain-left",  { x: -346, scaleX: 0.78, duration: 0.75, ease: "power3.out" }, 40.40);
+    tl.to("#curtain-right", { x:  346, scaleX: 0.78, duration: 0.75, ease: "power3.out" }, 40.40);
+    tl.to("#ordeal-wash",   { opacity: 0.16, duration: 0.65 }, 40.50);
+    cam.moveTo({ scale: 1.01, x: 0, y: 0 }, 40.60, { duration: 0.85 });
+    cam.punch(44.05, { scaleDelta: 0.045, attackDur: 0.10, releaseDur: 0.28 });
+
+    // Beat 14 (46.05s): Stagehand Rope Tug #3 + FULL-STAGE MONOMYTH WHEEL CYCLORAMA DROP-IN!
+    scheduleRopeTug(46.05, 1);
+    switchMarqueeAct("#meta-act2", "#meta-wheel", 46.45);
+
+    tl.to("#monomyth-drop", { y: 0, duration: 0.56, ease: "bounce.out" }, 46.48);
+    cam.shake(46.78, { intensityPx: 11, rotDeg: 0.75, duration: 0.30, steps: 6 });
+    tl.to("#cone-saffron",   { opacity: 0.76, duration: 0.30 }, 46.55);
+    tl.to("#cone-turquoise", { opacity: 0.68, duration: 0.30 }, 46.55);
+    tl.to("#cone-amber",     { opacity: 0.70, duration: 0.30 }, 46.55);
+
+    // Beat 15 (48.56s-50.80s): Monomyth Wheel zooms & golden compass traces
+    tl.to("#monomyth-img",    { scale: 1.09, duration: 6.5, ease: "sine.inOut" }, 47.00);
+    tl.to("#compass-outer",   { strokeDashoffset: 0, duration: 3.4, ease: "power2.inOut" }, 47.25);
+    tl.to("#compass-markers", { opacity: 1, duration: 0.5 }, 48.80);
+    cam.moveTo({ scale: 1.05, x: 0, y: 8 }, 48.50, { duration: 1.8 });
+
+    // Beat 16 (50.74s): ACT III · RETURN Ticket Stub Slam & Dock
+    switchMarqueeAct("#meta-wheel", "#meta-act3", 50.65);
+    scheduleTicketAct("#ticket-act3", "#ticket-act2", 50.74);
+
+    // Beat 17 (53.40s): Stagehand Rope Tug #4 -> Hoist Monomyth Wheel -> Campbell in Golden Triumph!
+    scheduleRopeTug(53.40, 1);
+    tl.to("#monomyth-drop", { y: -860, duration: 0.72, ease: "power3.inOut" }, 53.72);
+    tl.to("#return-bloom",  { opacity: 0.85, duration: 0.65, ease: "power2.out" }, 53.85);
+    tl.to("#ordeal-wash",   { opacity: 0, duration: 0.45 }, 53.75);
+    cam.moveTo({ scale: 1.02, x: 0, y: 0 }, 53.80, { duration: 0.85 });
+
+    // Beat 18-19 (55.74s-61.50s): Full Luminous Hero-Frame Miniature Theater Tableau
+    tl.to("#prop-chariot",   { y: -12, scale: 1.04, duration: 1.4, ease: "sine.inOut" }, 55.60);
+    tl.to("#prop-sun",       { y: 8,   scale: 1.05, duration: 1.4, ease: "sine.inOut" }, 55.60);
+    tl.to("#footlight-glow", { opacity: 1.0, duration: 1.2 }, 56.00);
+    cam.moveTo({ scale: 1.0, x: 0, y: 0 }, 58.20, { duration: 2.2 });
+
+    // Beat 20 (61.80s-62.83s): Theatrical Velvet Curtain Call & Backlit Marquee Title Lock
+    tl.to("#curtain-left",  { x: -245, scaleX: 0.88, duration: 0.90, ease: "power2.inOut" }, 61.85);
+    tl.to("#curtain-right", { x:  245, scaleX: 0.88, duration: 0.90, ease: "power2.inOut" }, 61.85);
+    tl.to("#return-bloom",  { opacity: 0.45, duration: 0.80 }, 61.95);
+
+    // =========================================================================
+    // 2. LIVE WHISPER-SYNCED BACKLIT MARQUEE KINETIC CAPTIONS
+    // =========================================================================
+    function groupWords(words) {
+      const groups = [];
+      let cur = [];
+      let chars = 0;
+      function flush() {
+        if (!cur.length) return;
+        groups.push({
+          start: cur[0].start,
+          end: cur[cur.length - 1].end,
+          words: cur.slice()
+        });
+        cur = [];
+        chars = 0;
+      }
+      for (let i = 0; i < words.length; i++) {
+        const w = words[i];
+        if (cur.length > 0) {
+          const prev = cur[cur.length - 1];
+          const gap = w.start - prev.end;
+          const endedSentence = /[.!?;:]$/.test(prev.word);
+          const endedClause = /,$/.test(prev.word) && cur.length >= 3;
+          if (gap >= 0.45 || endedSentence || endedClause || cur.length >= 5 || chars + w.word.length + 1 > 32) {
+            flush();
+          }
+        }
+        cur.push(w);
+        chars += w.word.length + 1;
+      }
+      flush();
+      return groups;
+    }
+
+    const capHost = document.getElementById("marquee-captions");
+    const phrases = groupWords(WORDS);
+
+    for (let i = 0; i < phrases.length; i++) {
+      const g = phrases[i];
+      const nextStart = i + 1 < phrases.length ? phrases[i + 1].start : 62.50;
+      const showAt = Math.max(0.0, g.start - 0.03);
+      const hideAt = Math.max(showAt + 0.16, Math.min(g.end + 0.22, nextStart - 0.04));
+
+      const pEl = document.createElement("div");
+      pEl.className = "mq-phrase";
+      pEl.id = "mq-p-" + i;
+      pEl.setAttribute("data-layout-allow-safe-zone", "");
+
+      const fullText = g.words.map(w => w.word).join(" ");
+      const fontSize = fullText.length > 26 ? 38 : fullText.length > 20 ? 42 : 48;
+
+      const wEls = [];
+      for (let j = 0; j < g.words.length; j++) {
+        const w = g.words[j];
+        const clean = w.word.toLowerCase().replace(/[^a-z0-9'-]/g, "");
+        const isHot = HOT_WORDS.has(clean);
+        const sp = document.createElement("span");
+        sp.className = "mq-word" + (isHot ? " is-hot" : "");
+        sp.style.fontSize = fontSize + "px";
+        sp.textContent = w.word;
+        pEl.appendChild(sp);
+        wEls.push({ el: sp, w, baseCls: sp.className });
+      }
+      capHost.appendChild(pEl);
+
+      tl.set(pEl, { yPercent: -50, y: 10, opacity: 0 }, 0);
+      tl.fromTo(pEl,
+        { yPercent: -50, y: 10, opacity: 0 },
+        { yPercent: -50, y: 0, opacity: 1, duration: 0.12, ease: "power2.out", immediateRender: false },
+        showAt
+      );
+      tl.to(pEl,
+        { yPercent: -50, y: -8, opacity: 0, duration: 0.10, ease: "power2.in" },
+        hideAt
+      );
+
+      for (let j = 0; j < wEls.length; j++) {
+        const item = wEls[j];
+        tl.set(item.el, { className: item.baseCls, scale: 1.0, y: 0 }, 0);
+        tl.set(item.el, { className: item.baseCls + " is-spoken is-active", scale: 1.07, y: -2 }, item.w.start);
+        tl.set(item.el, { className: item.baseCls + " is-spoken", scale: 1.0, y: 0 }, item.w.end);
+      }
+    }
+
+    tl.fromTo("#marquee-outro-lock",
+      { yPercent: -50, opacity: 0, scale: 0.94 },
+      { yPercent: -50, opacity: 1, scale: 1.0, duration: 0.22, ease: "power2.out", immediateRender: false },
+      62.48
+    );
+
+    window.__timelines = { root: tl };
+    tl.seek(0);
+  </script>
+</body>
+</html>
