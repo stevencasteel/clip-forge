@@ -49,20 +49,27 @@ Build around a bespoke physical-world collage backbone while pulling kinetic ene
 
 ---
 
-## Radical Intra-Video Variety (Do NOT Lock One Palette or Formula)
+## Radical Intra-Video Scene Changes (MANDATORY — NEVER Stay in One Room!)
 
-1. **Jump Color Palettes & Layout Geometry *Inside* Every Video:** Alternate between `T04` analog split-screen CRT layouts, `T03` center-locked concentric shadowbox tunnels, `T01` live full-frame footage invaded by ripping acid cutouts, and `T05` UV blacklight Posca zine bursts so the viewer never gets visually fatigued.
-2. **Ditch Freytag's Pyramid (Anti-Formula Story Structures):** Rotate across Seamless Spiral Loops, Accelerating Parallel Mosaics, Deadpan → Brainrot → Deadpan, Inside-Out Expansion, Inverted Anti-Climax, and Chaos ↔ Void Call-and-Response.
-3. **Multi-Layer Creative Abstraction:** Treat found reference/archival imagery as an animatable springboard — push materiality, color, and composition several layers beyond literal stock inspiration while keeping raw photographic realism where visceral power demands it.
-4. **NB3 Mixed-Media Puppetry:** Use Nano Banana 3's multi-turn consistency to puppet characters and objects across **keyframes + in-betweens** (blinking, expression shifts, hands opening/grabbing/releasing props) played at **6–12 fps tactile stop-motion cadence** inside smooth **60 fps camera speed-ramps and concentric parallax**.
+> **See [`docs/RETENTION_AND_MOTION_BENCHMARKS.md`](RETENTION_AND_MOTION_BENCHMARKS.md)** for the full 33,000-frame empirical study (`@caesarscales`) and mandatory pre-render rulebook.
+
+1. **The 2-Second World-Switch Rule (24–30 Distinct Scenes per 60s Video):** **NEVER** keep the camera inside the same static room, desk, stage, or frame layout for an entire video! The bespoke hero frame is **Scene 1 (0–2.2s)** — not a 60-second container. Every **1.8–2.5 seconds**, transition dynamically into a **radically different environment, spatial scale, color polarity, and visual medium** (e.g., sunlit shoji room → macro sumi-e ink vortex → 3D topographic ocean → full-bleed archival 16mm clip → bold Saul Bass graphic-poster slam → tight speaker close-up → 3D mechanical cutaway).
+2. **Continuous Camera & Motion Physics:** Target **≥96% active-motion frames** and **≥83% camera-motion frames**. Bridge radical scene changes with **motivated kinetic transitions** (Z-axis portal dives, whip-pans, match-cuts, cellophane/paper tears, aperture slams) so the eye never rests on a static stage.
+3. **Every Clause = Action + Camera Move; Every Noun = Visual:** Audit `words.json` clause-by-clause. Every spoken concrete noun (*wave, mask, clock, galaxy, prison, dragon*) must appear physically on screen on the exact timestamp it is spoken, backed by an always-alive background (caustics, dust, clouds, smoke, scrolling typography, parallax 3D depth).
+4. **Ditch Freytag's Pyramid (Anti-Formula Story Structures):** Rotate across Seamless Spiral Loops, Accelerating Parallel Mosaics, Deadpan → Brainrot → Deadpan, Inside-Out Expansion, Inverted Anti-Climax, and Chaos ↔ Void Call-and-Response.
+5. **High Figure-Ground Separation:** Keep hero subjects (archival speaker faces, NB3 cutouts, diegetic captions) luminously separated from colored 3D/mixed-media environments (crisp tonal contrast, rim separation, subtle soft subject glow) so faces never turn muddy on a phone screen.
+6. **NB3 Mixed-Media Puppetry:** Use Nano Banana 3's multi-turn consistency to puppet characters and objects across **keyframes + in-betweens** (blinking, expression shifts every **0.3–0.8s**, hands opening/grabbing/releasing props) played at **6–12 fps tactile stop-motion cadence** inside continuously moving **30–60 fps 3D camera rigs**.
 
 ---
 
 ## Pacing & Format Targets (~60s Short-Form)
 - **Aspect ratio:** `9:16` (`1080x1920` or `2160x3840`)
-- **Thumb-Stop Hook (0–0.3s):** Instant visual velocity, hyper-saturated acid color contrast, and unmistakable multi-plane depth on Frame 1.
-- **Visual cadence:** Major visual/material turn, cellophane slide, cutout rip, or camera move every **1.5–3 seconds**.
-- **Captions:** Driven by `*-words.json` / `*-subtitles-kinetic.srt` (or Steven's narration transcript) so key words land on the exact millisecond they're spoken.
+- **Thumb-Stop Hook (0–0.3s):** Instant visual velocity, hyper-saturated color contrast, and unmistakable multi-plane 3D depth on Frame 1.
+- **Full Scene/World Switch Cadence:** **Every 1.8–2.5 seconds** (**24–30 distinct scenes per 60s episode**).
+- **New Visual Event Cadence:** **Every ≤1.0 second**; puppet/micro-motion beat every **0.3–0.8 seconds**.
+- **Audio & SFX Cadence:** Tightened dialogue pacing (~3.4–3.8 words/sec for narrated pieces; dead >0.45s silences trimmed on archival talks) + **~8 frame-locked SFX per 10 seconds** (40–50+ cues/min) tucked cleanly under voice at `-14 LUFS`.
+- **Captions:** Driven by `*-words.json` / `*-subtitles-kinetic.srt` (1–2 punchy words at a time, millisecond-locked to Whisper/Gemini timestamps).
+
 
 
 
