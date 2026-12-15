@@ -1,6 +1,7 @@
 {
-  "video": "renders/01-alan-moore.mp4",
-  "label": "01-alan-moore | R0 baseline (v1 render)",
+  "video": "01-alan-moore.mp4",
+  "label": "01-alan-moore | round 00",
+  "mode": "final",
   "container": {
     "duration_sec": 54.0,
     "width": 1080,
@@ -85,9 +86,11 @@
     "true_peak_dbtp": -0.0
   },
   "speech": {
+    "source": "words.json (declared; must be regenerated from the EDL for this edit)",
     "words": 126,
     "first_word_sec": 0.0,
     "last_word_end_sec": 52.4,
+    "tail_after_last_word_sec": 1.6,
     "words_per_sec": 2.4,
     "dead_air_gaps_over_0_45s": [
       {
@@ -116,9 +119,9 @@
       }
     ],
     "dead_air_total_sec": 4.76,
-    "longest_gap_sec": 1.08,
-    "note": "words.json must be re-timed to the CURRENT edit or these numbers are fiction"
+    "longest_gap_sec": 1.08
   },
+  "exceptions": [],
   "gates": {
     "resolution_1080x1920": true,
     "size_under_45mb": true,
@@ -128,13 +131,52 @@
     "no_black_frames": true,
     "no_frozen_frames": false,
     "dominant_world_le_25pct": false,
+    "hero_world_dwell_le_20pct": true,
     "same_world_run_le_6s": false,
     "distinct_worlds_ge_10": false,
     "same_world_buckets_le_40pct": false,
     "first_word_le_0_5s": true,
-    "no_dead_air_over_0_8s": false
+    "no_dead_air_over_0_8s": false,
+    "tail_after_last_word_le_1_5s": false,
+    "no_console_errors": null,
+    "no_page_errors": null,
+    "no_missing_assets": null,
+    "captions_in_safe_zone": null,
+    "caption_size_ge_64px": null,
+    "caption_contrast_ge_4_5": null
   },
-  "gates_passed": "6/13",
+  "gates_counted": [
+    "caption_contrast_ge_4_5",
+    "caption_size_ge_64px",
+    "captions_in_safe_zone",
+    "distinct_worlds_ge_10",
+    "dominant_world_le_25pct",
+    "duration_ok",
+    "first_word_le_0_5s",
+    "hero_world_dwell_le_20pct",
+    "lufs_minus14_pm1",
+    "no_black_frames",
+    "no_console_errors",
+    "no_dead_air_over_0_8s",
+    "no_frozen_frames",
+    "no_missing_assets",
+    "no_page_errors",
+    "resolution_1080x1920",
+    "same_world_buckets_le_40pct",
+    "same_world_run_le_6s",
+    "size_under_45mb",
+    "tail_after_last_word_le_1_5s",
+    "true_peak_ok"
+  ],
+  "gates_passed": "7/21",
+  "gates_missing": [
+    "no_console_errors",
+    "no_page_errors",
+    "no_missing_assets",
+    "captions_in_safe_zone",
+    "caption_size_ge_64px",
+    "caption_contrast_ge_4_5"
+  ],
   "thresholds": {
     "resolution": [
       1080,
@@ -151,7 +193,9 @@
     "max_freeze_sec": 0.5,
     "max_first_word_sec": 0.5,
     "max_dead_air_gap_sec": 0.8,
+    "max_tail_after_last_word_sec": 1.5,
     "max_dominant_world_pct": 25.0,
+    "max_hero_world_dwell_pct": 20.0,
     "max_same_world_run_sec": 6.0,
     "min_distinct_worlds": 10,
     "max_same_world_bucket_pct": 40.0

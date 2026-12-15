@@ -6,7 +6,7 @@ Welcome to **clip-forge**. This repo is designed so multiple AI agents across cl
 1. Read `catalog.json` to see all ingested `sources` and in-progress/completed `clips`.
 2. Read `docs/STYLE_GUIDE.md` before proposing creative direction, motion design, or visual treatments.
 3. Read `docs/ASSET_PIPELINE.md` before generating images or ingesting new audio/video transcripts.
-4. Read `docs/RETENTION_AND_MOTION_BENCHMARKS.md` before designing ANY storyboard, beat sheet, or video render — **mandatory 2-second radical scene-change law (24–30 distinct worlds per 60s episode, never one static room)**.
+4. Read `docs/RETENTION_AND_MOTION_BENCHMARKS.md` before designing ANY storyboard, beat sheet, or video render — **mandatory 2-second radical scene-change law (24–30 distinct scenes per 60s episode, never one static room)**.
 5. **Idea-first, not frame-first.** Design every episode from the transcript outward (idea spine → hook → clause map → world casting → shots → assets). The hero frame is one cast member (≤ 3 shots: thumb-stop, punchline, or loop seam), a portal you dive out of — never the container the whole episode lives in.
 6. To rebuild or raise the quality of existing episodes, run the **Gauntlet Loop**: `docs/GAUNTLET_LOOP.md` (Blind Critic packet: `docs/gauntlet/JUDGE_RUBRIC.md`).
 

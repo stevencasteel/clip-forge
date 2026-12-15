@@ -166,18 +166,27 @@
       "gauntlet": {
         "round": 0,
         "telemetry": "renders/qa/gauntlet/round-00/01-alan-moore/telemetry.json",
-        "gates_passed": "6/13",
+        "gates_passed": "7/21",
         "failed_gates": [
-          "true_peak_ok",
-          "no_frozen_frames",
-          "dominant_world_le_25pct",
-          "same_world_run_le_6s",
           "distinct_worlds_ge_10",
+          "dominant_world_le_25pct",
+          "no_dead_air_over_0_8s",
+          "no_frozen_frames",
           "same_world_buckets_le_40pct",
-          "no_dead_air_over_0_8s"
+          "same_world_run_le_6s",
+          "tail_after_last_word_le_1_5s",
+          "true_peak_ok"
         ],
         "judge_score": null,
-        "verdict": "FAIL"
+        "verdict": "FAIL",
+        "unmeasured_gates": [
+          "caption_contrast_ge_4_5",
+          "caption_size_ge_64px",
+          "captions_in_safe_zone",
+          "no_console_errors",
+          "no_missing_assets",
+          "no_page_errors"
+        ]
       }
     },
     {
@@ -203,17 +212,26 @@
       "gauntlet": {
         "round": 0,
         "telemetry": "renders/qa/gauntlet/round-00/02-carl-jung/telemetry.json",
-        "gates_passed": "7/13",
+        "gates_passed": "8/21",
         "failed_gates": [
-          "no_frozen_frames",
-          "dominant_world_le_25pct",
-          "same_world_run_le_6s",
           "distinct_worlds_ge_10",
+          "dominant_world_le_25pct",
+          "hero_world_dwell_le_20pct",
+          "no_dead_air_over_0_8s",
+          "no_frozen_frames",
           "same_world_buckets_le_40pct",
-          "no_dead_air_over_0_8s"
+          "same_world_run_le_6s"
         ],
         "judge_score": null,
-        "verdict": "FAIL"
+        "verdict": "FAIL",
+        "unmeasured_gates": [
+          "caption_contrast_ge_4_5",
+          "caption_size_ge_64px",
+          "captions_in_safe_zone",
+          "no_console_errors",
+          "no_missing_assets",
+          "no_page_errors"
+        ]
       }
     },
     {
@@ -239,17 +257,26 @@
       "gauntlet": {
         "round": 0,
         "telemetry": "renders/qa/gauntlet/round-00/03-manly-hall/telemetry.json",
-        "gates_passed": "7/13",
+        "gates_passed": "8/21",
         "failed_gates": [
-          "no_frozen_frames",
-          "dominant_world_le_25pct",
-          "same_world_run_le_6s",
           "distinct_worlds_ge_10",
+          "dominant_world_le_25pct",
+          "hero_world_dwell_le_20pct",
+          "no_dead_air_over_0_8s",
+          "no_frozen_frames",
           "same_world_buckets_le_40pct",
-          "no_dead_air_over_0_8s"
+          "same_world_run_le_6s"
         ],
         "judge_score": null,
-        "verdict": "FAIL"
+        "verdict": "FAIL",
+        "unmeasured_gates": [
+          "caption_contrast_ge_4_5",
+          "caption_size_ge_64px",
+          "captions_in_safe_zone",
+          "no_console_errors",
+          "no_missing_assets",
+          "no_page_errors"
+        ]
       }
     },
     {
@@ -274,16 +301,25 @@
       "gauntlet": {
         "round": 0,
         "telemetry": "renders/qa/gauntlet/round-00/04-alan-watts/telemetry.json",
-        "gates_passed": "8/13",
+        "gates_passed": "9/21",
         "failed_gates": [
-          "dominant_world_le_25pct",
-          "same_world_run_le_6s",
           "distinct_worlds_ge_10",
+          "dominant_world_le_25pct",
+          "hero_world_dwell_le_20pct",
+          "no_dead_air_over_0_8s",
           "same_world_buckets_le_40pct",
-          "no_dead_air_over_0_8s"
+          "same_world_run_le_6s"
         ],
         "judge_score": null,
-        "verdict": "FAIL"
+        "verdict": "FAIL",
+        "unmeasured_gates": [
+          "caption_contrast_ge_4_5",
+          "caption_size_ge_64px",
+          "captions_in_safe_zone",
+          "no_console_errors",
+          "no_missing_assets",
+          "no_page_errors"
+        ]
       }
     },
     {
@@ -308,18 +344,27 @@
       "gauntlet": {
         "round": 0,
         "telemetry": "renders/qa/gauntlet/round-00/05-joseph-campbell/telemetry.json",
-        "gates_passed": "6/13",
+        "gates_passed": "7/21",
         "failed_gates": [
-          "duration_ok",
-          "no_frozen_frames",
-          "dominant_world_le_25pct",
-          "same_world_run_le_6s",
           "distinct_worlds_ge_10",
+          "dominant_world_le_25pct",
+          "duration_ok",
+          "hero_world_dwell_le_20pct",
+          "no_dead_air_over_0_8s",
+          "no_frozen_frames",
           "same_world_buckets_le_40pct",
-          "no_dead_air_over_0_8s"
+          "same_world_run_le_6s"
         ],
         "judge_score": null,
-        "verdict": "FAIL"
+        "verdict": "FAIL",
+        "unmeasured_gates": [
+          "caption_contrast_ge_4_5",
+          "caption_size_ge_64px",
+          "captions_in_safe_zone",
+          "no_console_errors",
+          "no_missing_assets",
+          "no_page_errors"
+        ]
       }
     },
     {
@@ -344,16 +389,26 @@
       "gauntlet": {
         "round": 0,
         "telemetry": "renders/qa/gauntlet/round-00/06-ram-dass/telemetry.json",
-        "gates_passed": "8/13",
+        "gates_passed": "8/21",
         "failed_gates": [
-          "dominant_world_le_25pct",
-          "same_world_run_le_6s",
           "distinct_worlds_ge_10",
+          "dominant_world_le_25pct",
+          "hero_world_dwell_le_20pct",
+          "no_dead_air_over_0_8s",
           "same_world_buckets_le_40pct",
-          "no_dead_air_over_0_8s"
+          "same_world_run_le_6s",
+          "tail_after_last_word_le_1_5s"
         ],
         "judge_score": null,
-        "verdict": "FAIL"
+        "verdict": "FAIL",
+        "unmeasured_gates": [
+          "caption_contrast_ge_4_5",
+          "caption_size_ge_64px",
+          "captions_in_safe_zone",
+          "no_console_errors",
+          "no_missing_assets",
+          "no_page_errors"
+        ]
       }
     }
   ],

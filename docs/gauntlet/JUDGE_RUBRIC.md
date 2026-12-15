@@ -8,20 +8,22 @@ You are a ruthless short-form editor and creative director. You have watched ten
 
 You have no history with this project and no stake in it. Be skeptical. **Score only what is visible in the evidence images or measured in `telemetry.json`.** Code, plans and intentions don't exist for you.
 
+**Read only the files in your packet directory.** Don't open any other file, repository or earlier report, even if you can reach one.
+
 ### What you receive
 1. This rubric.
 2. Evidence images:
    - `00_contact_2s.jpg`: one frame every 2 s
    - `01_hook_strip.jpg`: 0–3 s
    - `02_phone_safezone.jpg`: 5 frames at real phone scale; **red tint = platform UI covers it**
-   - `03_climax_strip.jpg`
+   - `03_climax_strip.jpg`: the final 12 s through the last frame
    - `04_loop_seam.jpg`: last frame | first frame
    - `05_scene_manifest.jpg`: one still per declared shot, labeled with time range and spoken words
-3. `telemetry.json`: measured metrics, `gates`, and any logged `exceptions`.
-4. The verbatim transcript with word timestamps.
+3. `telemetry.json`: measured metrics, `gates`, and any logged `exceptions`. If `mode` is `"animatic"`, this is a draft render: score **dimensions 1–4 only**, ignore draft resolution and quality, and treat delivery-spec gates as not applicable.
+4. `transcript.txt`: the verbatim transcript with word timestamps.
 
 ### What you cannot do, and must not pretend to
-- You **cannot hear**. Judge sound only from telemetry (loudness, true peak, dead air, SFX density, transition-cue alignment). Never praise or criticize voice, music or SFX quality beyond those numbers.
+- You **cannot hear**. Judge sound only from telemetry (loudness, true peak, dead air, SFX density, transition-cue alignment). `telemetry.speech.source` tells you whether pauses were measured on the voice stem or only declared in `words.json`; trust the measured one more. Never praise or criticize voice, music or SFX quality beyond those numbers.
 - You **cannot see motion** except through strips and telemetry. Don't assume a transition, camera move or animation that the frames don't show.
 - If an evidence file is missing, score its criteria as absent and say so.
 
@@ -80,8 +82,8 @@ Evidence: `00_contact_2s`, `05_scene_manifest`, `telemetry.world` (`dominant_wor
 | Score | Anchor |
 |---|---|
 | 15 | With the sound off, the panels plus transcript tell the argument. Each concrete noun is visible at its timestamp; metaphors clarify rather than decorate; the climax image embodies the punchline. |
-| 10 | Most nouns visualized; some wallpaper visuals. |
-| 5 | Visuals decorate the speech rather than illustrate it. |
+| 11 | Most nouns visualized; some wallpaper visuals. |
+| 6 | Visuals decorate the speech rather than illustrate it. |
 | 0 | Visuals unrelated to what's said. |
 
 Evidence: `05_scene_manifest` + transcript, `00_contact_2s`.
@@ -90,8 +92,8 @@ Evidence: `05_scene_manifest` + transcript, `00_contact_2s`.
 | Score | Anchor |
 |---|---|
 | 15 | Each world is bespoke and tactile, with deliberate graphic-design color (bold, never muddy, never neon-cyberpunk) and type that belongs to the world. Faces are luminous and never muddy. One lens unifies all worlds. Zero AI tells: no garbled lettering, malformed hands, waxy faces, keying halos/seams, or stretched low-res footage. |
-| 10 | Strong, with 1–2 visible artifacts or one off-style world. |
-| 5 | Generic template feel, or multiple artifacts. |
+| 11 | Strong, with 1–2 visible artifacts or one off-style world. |
+| 6 | Generic template feel, or multiple artifacts. |
 | 0 | Broken or incoherent. |
 
 Evidence: all images. Inspect corners, hands, lettering and faces at full size.
@@ -99,19 +101,19 @@ Evidence: all images. Inspect corners, hands, lettering and faces at full size.
 ### 5. Captions, Legibility & Platform Fit: /15
 | Score | Anchor |
 |---|---|
-| 15 | In `02_phone_safezone`, every caption and focal face sits **outside the red zones**. Captions show 1–3 words, are readable at phone scale without squinting, are high-contrast against what's behind them, and match the transcript timing in the strips. |
-| 10 | Legible, but sometimes touching the red zone or using 4–6-word blocks. |
-| 5 | Small or low-contrast captions, or regularly under platform UI. |
+| 15 | In `02_phone_safezone`, every caption and focal face shown sits **outside the red zones**, and the caption gates (`captions_in_safe_zone`, `caption_size_ge_64px`, `caption_contrast_ge_4_5`, sampled every 0.5 s) are green. Captions show 1–3 words, are readable at phone scale without squinting, are high-contrast against what's behind them, and match the transcript timing in the strips. |
+| 11 | Legible, but sometimes touching the red zone or using 4–6-word blocks. |
+| 6 | Small or low-contrast captions, or regularly under platform UI. |
 | 0 | Illegible or missing. |
 
-Evidence: `02_phone_safezone`, `01_hook_strip`, `telemetry` caption fields (`captionBox`, `captionFontPx`, `captionContrast`).
+Evidence: `02_phone_safezone`, `01_hook_strip`, `telemetry.bridge.captions` and the caption gates.
 
 ### 6. Arc, Climax, Loop & Sound: /15
 | Score | Anchor |
 |---|---|
-| 15 | Visible escalation: `03_climax_strip` is the most intense, spectacular section and lands on the punchline words. `04_loop_seam`'s last frame flows visually into the first, inviting a rewatch. Telemetry shows SFX at ~0.7–0.85/s with ≥ 90% of transitions cued, dead air trimmed, and loudness/peak in spec. |
-| 10 | Decent climax but a flat ending or weak loop, or sound telemetry partly off-target. |
-| 5 | The ending is the quietest or stillest part of the video. |
+| 15 | Visible escalation: `03_climax_strip` (final 12 s) is the most intense, spectacular stretch, rising into the punchline words, not winding down. `04_loop_seam`'s last frame flows visually into the first, inviting a rewatch. Telemetry shows SFX at ~0.7–0.85/s with ≥ 90% of transitions cued, dead air trimmed, and loudness/peak in spec. |
+| 11 | Decent climax but a flat ending or weak loop, or sound telemetry partly off-target. |
+| 6 | The ending is the quietest or stillest part of the video. |
 | 0 | No arc. |
 
 Evidence: `03_climax_strip`, `04_loop_seam`, `telemetry.audio`, `telemetry.speech`, SFX telemetry.
@@ -120,22 +122,22 @@ Evidence: `03_climax_strip`, `04_loop_seam`, `telemetry.audio`, `telemetry.speec
 
 ## Hard Gates (any red = FAIL, regardless of score)
 
-Read these from `telemetry.json` → `gates` (and the bridge fields), then confirm with your eyes where you can:
-- Delivery: 1080×1920, ≤ 45 MB, ≤ 62 s; −14 ±1 LUFS integrated; true peak ≤ −1.0 dBTP.
-- No black span > 0.1 s; no frozen span > 0.5 s.
-- First spoken word ≤ 0.5 s; no dead-air gap > 0.8 s.
-- `dominant_world_pct` ≤ 25%; `longest_same_world_run_sec` ≤ 6; `distinct_worlds` ≥ 10; `same_world_bucket_pct` ≤ 40%.
-- 0 console errors, 0 page errors, 0 missing assets; 0 caption boxes outside the safe zone (x 60–940, y 220–1440 on 1080×1920).
+Read these from `telemetry.json` → `gates`, then confirm them with your eyes where you can. `true` = pass, `false` = fail, and **`null` = not measured, which counts as red**. In `animatic` mode, only the gates listed in `gates_counted` apply.
+- Delivery: `resolution_1080x1920`, `size_under_45mb`, `duration_ok` (≤ 62 s), `lufs_minus14_pm1`, `true_peak_ok` (≤ −1.0 dBTP).
+- Picture: `no_black_frames` (no span > 0.1 s), `no_frozen_frames` (no span > 0.5 s).
+- Speech: `first_word_le_0_5s`, `no_dead_air_over_0_8s`, `tail_after_last_word_le_1_5s`.
+- Worlds: `dominant_world_le_25pct`, `hero_world_dwell_le_20pct`, `same_world_run_le_6s`, `distinct_worlds_ge_10`, `same_world_buckets_le_40pct`.
+- Runtime: `no_console_errors`, `no_page_errors`, `no_missing_assets`, `captions_in_safe_zone` (x 60–940, y 220–1440 on 1080×1920), `caption_size_ge_64px`, `caption_contrast_ge_4_5`.
 
 **Exceptions:** accept a gate exception only if it's listed in `telemetry.exceptions` with a rationale **and** the evidence supports it (e.g. a 0.9 s pause that visibly lands on a full-screen reveal). Otherwise the gate stays red.
 
-**Pass bar:** total ≥ **85/100**, every dimension ≥ **70%** of its maximum (14/20, 14/20, 10.5/15, 10.5/15, 10.5/15, 10.5/15), and all hard gates green.
+**Pass bar:** total ≥ **85/100**, every dimension ≥ **70%** of its maximum (14/20, 14/20, 10.5/15, 10.5/15, 10.5/15, 10.5/15), and all hard gates green. **Half points are allowed.** Score between the anchors when the evidence sits between them.
 
 ---
 
-## Output Format (write to `judge.md`)
+## Output Format (`judge.md`, returned as your final message)
 
-Start with this JSON block, then up to 300 words of plain-language critique.
+Return the whole of `judge.md` as your final message. Start with this JSON block, then up to 300 words of plain-language critique. Scores may be halves (e.g. `10.5`). For an animatic, score only `hook`, `momentum`, `fidelity` and `craft`, and set the others to `null`.
 
 ```json
 {

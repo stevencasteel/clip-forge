@@ -20,7 +20,7 @@ Each v1 hero frame is strong, and each already has natural **doors** in it. Use 
 
 ## #01 Alan Moore: "Magic Is Language" (54 s)
 
-**Measured R0:** dominant world 48%, longest same-world run 18 s, 7 worlds, dead air 4.8 s (gaps 0.64 s @ 7.4, **1.08 s @ 16.3**, 0.64 s @ 19.7, 0.86 s @ 25.2, 0.76 s @ 35.6, 0.78 s @ 44.0), **true peak 0.0 dBTP (clipping)**, captions at y≈1522 (under platform UI). Climax 40–52 s is four near-identical framed close-ups on black: the most important line plays over the stillest stretch.
+**Measured R0:** dominant world 48%, longest same-world run 18 s, 7 worlds, dead air 4.8 s (gaps 0.64 s @ 7.4, **1.08 s @ 16.3**, 0.64 s @ 19.7, 0.86 s @ 25.2, 0.76 s @ 35.6, 0.78 s @ 44.0), **true peak 0.0 dBTP (clipping)**, 1.6 s of tail after the last word, captions at y≈1522 (under platform UI). Climax 40–52 s is four near-identical framed close-ups on black: the most important line plays over the stillest stretch.
 
 **Keep from v1:** the 9-panel comic plate (it's a great thumb-stop), the flaming tarot cascade, the Glycon serpent puppets (coiled/hiss/lunge), the "MAGIC IS LANGUAGE" banner, and CMYK acetate misregistration as the lens.
 

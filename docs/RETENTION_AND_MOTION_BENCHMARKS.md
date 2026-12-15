@@ -76,7 +76,7 @@ Pixel-motion % is a weak signal: a slow camera drift inside one static room stil
 | `distinct_worlds` (palette clusters of 2 s buckets) | **≥ 10** | 7 / 4 / 3 | 3 / 2 / 3 |
 | `speech.longest_gap_sec` (dead air) | **≤ 0.8 s** | 1.08 / 2.22 / 1.20 s | 2.38 / 1.20 / 1.00 s |
 
-- **Design target vs. measured floor:** design **24–30 shots** per 60s (this document's law). The telemetry enforces the floor — palette-similar scenes (e.g. two warm paper worlds) merge into one measured "world", so ≥ 10 measured worlds is what 24–30 well-designed shots typically produce.
+- **Design target vs. measured floor:** design **24–30 shots** per 60s (this document's law), with no same-room hold > 2.5 s audited on the shot table. The telemetry enforces the floor — palette-similar scenes (e.g. two warm paper worlds) merge into one measured "world", so ≥ 10 measured worlds is what 24–30 well-designed shots typically produce, and the measured same-world gate is 6 s rather than the 2.5 s design rule.
 - **Hero-world budget:** the hero frame's world appears in **≤ 3 shots** (thumb-stop, punchline, or loop seam) — use it as a **portal** (dive through its panels, slides, or compartments), never as the container.
 - **Calibration:** a synthetic 2 s world-switching montage built from v1 footage reads 17% dominant world, 2 s longest run, 13 worlds — the gates are achievable. Metrics are proxies; the Blind Critic's eyes (see `docs/gauntlet/JUDGE_RUBRIC.md`) make the final call.
 

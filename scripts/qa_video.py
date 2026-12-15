@@ -1,32 +1,42 @@
 #!/usr/bin/env python3
 """
-Render-agnostic Gauntlet evidence pack + telemetry for a finished 9:16 episode MP4.
+Render-agnostic Gauntlet evidence pack + telemetry for a 9:16 episode MP4.
 
 It measures what the eye and ear actually get, not what the beat sheet claims:
   - World fingerprint: how long the video stays inside one visual "world"
     (palette-histogram similarity). dominant_world_pct (share of runtime in the
     single largest world) is the gate that catches "the whole episode lives inside
     the hero frame". Pixel-motion % misses that failure, because slow camera drift
-    counts as motion even when the layout never changes. hero_world_dwell_pct is
-    informational only: shifting overlays can make the hero-still match fragile.
+    counts as motion even when the layout never changes.
   - Shot cadence (ffmpeg scdet), black/frozen spans, active-motion %.
-  - Speech pacing from words.json: first-word time, words/sec, dead-air gaps.
+  - Speech pacing: from the VOICE STEM when given (--voice, measured), else from
+    words.json (declared). First-word time, dead-air gaps, tail after last word.
   - Loudness (EBU R128 integrated LUFS, LRA, true peak) and delivery spec.
+  - Optional capture-harness results (--bridge): console/page errors, missing
+    assets, caption safe-zone/size/contrast checks, SFX cue alignment.
 
 Evidence images (what the Blind Critic judge sees):
   00_contact_2s.jpg        one frame every 2 s (the 2-second law, at a glance)
   01_hook_strip.jpg        0.0-3.0 s at hook resolution (thumb-stop moment)
   02_phone_safezone.jpg    5 frames at real phone scale with platform-UI zones tinted red
-  03_climax_strip.jpg      around --climax (default: final 8 s)
+  03_climax_strip.jpg      the final 12 s to the last frame (or --climax-2 s to the end)
   04_loop_seam.jpg         last frame | first frame (does the end flow into the start?)
   telemetry.json           every metric below plus pass/fail gates
 
-Usage:
-  python3 scripts/qa_video.py renders/01-alan-moore.mp4 \
-      --words clips/01-alan-moore/words.json \
+Gate values: true = pass, false = fail, null = not measured (missing evidence).
+Missing evidence never counts as a pass. The gate set is the same on every run,
+so gates_passed totals are comparable across rounds.
+
+Usage (Gauntlet round, final render):
+  python3 scripts/qa_video.py exports/01-alan-moore.r01.mp4 \
+      --words clips/01-alan-moore/words.json --voice exports/01-alan-moore.r01.voice.wav \
       --hero assets/hero-frames/01-alan-moore.jpg \
-      --out renders/qa/gauntlet/round-00/01-alan-moore \
-      --label "R0 baseline (v1 render)"
+      --bridge exports/01-alan-moore.r01.bridge.json \
+      --exceptions clips/01-alan-moore/exceptions.json \
+      --out renders/qa/gauntlet/round-01/01-alan-moore --label "01-alan-moore | round 01"
+
+Animatic (draft render; delivery-spec gates are skipped, everything else applies):
+  python3 scripts/qa_video.py exports/01-alan-moore.r01.draft.mp4 --mode animatic ...
 
 Requires: ffmpeg/ffprobe on PATH, numpy, Pillow.
 """
@@ -43,7 +53,8 @@ from PIL import Image, ImageDraw, ImageFont
 # ---------------------------------------------------------------------------
 # Thresholds. World similarity is histogram intersection of 8x8x8 RGB bins on a
 # 54x96 thumbnail; 0.70 separated "same set, new props/zoom" from "new world"
-# when calibrated against episodes #01-#06 v1 renders (Dec 2026).
+# when calibrated against episodes #01-#06 v1 renders (Dec 2026): v1 dominant
+# world 48-87%; a synthetic 2 s world-switch montage reads 17%.
 # ---------------------------------------------------------------------------
 WORLD_SIM = 0.70
 HERO_FOUND_SIM = 0.45  # still-vs-render match needed to say the hero world appears at all
@@ -52,7 +63,7 @@ FP_FPS = 2  # world-fingerprint sample rate
 
 # Platform UI overlay zones on a 1080x1920 canvas (approximate union of the
 # TikTok / YouTube Shorts / Reels chrome: top tabs, right action rail, bottom
-# caption + username + audio strip). Keep captions and key faces/text out.
+# caption + username + audio strip). Safe zone = x 60-940, y 220-1440.
 UNSAFE_TOP = 220
 UNSAFE_BOTTOM = 480
 UNSAFE_RIGHT = 140
@@ -68,11 +79,14 @@ GATES = {
     "max_freeze_sec": 0.50,
     "max_first_word_sec": 0.50,
     "max_dead_air_gap_sec": 0.80,
+    "max_tail_after_last_word_sec": 1.50,
     "max_dominant_world_pct": 25.0,
+    "max_hero_world_dwell_pct": 20.0,
     "max_same_world_run_sec": 6.0,
     "min_distinct_worlds": 10,
     "max_same_world_bucket_pct": 40.0,
 }
+DELIVERY_GATES = {"resolution_1080x1920", "size_under_45mb", "lufs_minus14_pm1", "true_peak_ok"}
 
 
 def run(cmd):
@@ -97,15 +111,9 @@ def probe(path):
     }
 
 
-def frames_rgb(path, fps, w, h, start=None, dur=None):
-    cmd = ["ffmpeg", "-v", "error"]
-    if start is not None:
-        cmd += ["-ss", f"{start:.3f}"]
-    cmd += ["-i", path]
-    if dur is not None:
-        cmd += ["-t", f"{dur:.3f}"]
-    cmd += ["-vf", f"fps={fps},scale={w}:{h}", "-pix_fmt", "rgb24", "-f", "rawvideo", "-"]
-    raw = run(cmd).stdout
+def frames_rgb(path, fps, w, h):
+    raw = run(["ffmpeg", "-v", "error", "-i", path, "-vf", f"fps={fps},scale={w}:{h}",
+               "-pix_fmt", "rgb24", "-f", "rawvideo", "-"]).stdout
     return np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)
 
 
@@ -130,11 +138,9 @@ def inter(a, b):
 def world_metrics(path, duration, hero_path=None):
     fr = frames_rgb(path, FP_FPS, 54, 96)
     hs = [hist(f) for f in fr]
-    opening = np.mean(hs[:FP_FPS], axis=0)  # first second
     out = {}
     # Primary "one-container" signal: share of runtime inside the single largest world
     # cluster. Needs no hero still, so it also catches a non-hero room hogging the edit.
-    # Calibration: v1 renders #01-#06 read 48-87%; a 2 s world-switch montage reads 17%.
     centers, counts = [], []
     for h in hs:
         sims = [inter(h, c) for c in centers]
@@ -144,11 +150,15 @@ def world_metrics(path, duration, hero_path=None):
             centers.append(h)
             counts.append(1)
     out["dominant_world_pct"] = round(100 * max(counts) / len(hs), 1)
+    opening = np.mean(hs[:FP_FPS], axis=0)
     out["opening_world_dwell_pct"] = round(100 * float(np.mean([inter(h, opening) > WORLD_SIM for h in hs])), 1)
+
+    out["hero_world_dwell_pct"] = None
     if hero_path and os.path.exists(hero_path):
         # The render's grade/grain/overlays shift the palette, so a raw still-vs-frame
         # comparison under-reads. Anchor on the rendered frame that best matches the hero
-        # still, then measure dwell render-to-render with the normal threshold.
+        # still, then measure dwell render-to-render with the normal threshold. Can
+        # under-read when overlays keep shifting the palette (v1 #01); never the only gate.
         hero = hist(Image.open(hero_path).convert("RGB").resize((54, 96)))
         sims = [inter(h, hero) for h in hs]
         best = int(np.argmax(sims))
@@ -160,9 +170,6 @@ def world_metrics(path, duration, hero_path=None):
             out["hero_world_dwell_pct"] = round(100 * float(np.mean([inter(h, anchor) > WORLD_SIM for h in hs])), 1)
             out["hero_anchor_sec"] = round(best / FP_FPS, 2)
             out["hero_anchor_match"] = round(sims[best], 2)
-    else:
-        out["hero_world_dwell_pct"] = out["opening_world_dwell_pct"]
-        out["hero_world_dwell_note"] = "no --hero given; measured against the opening second"
 
     step = int(BUCKET_SEC * FP_FPS)
     buckets = hs[::step]
@@ -171,17 +178,16 @@ def world_metrics(path, duration, hero_path=None):
     for s in same:
         run_len = run_len + 1 if s else 1
         longest = max(longest, run_len)
-    # greedy clustering of 2 s buckets into distinct worlds
-    centers = []
+    bcenters = []
     for b in buckets:
-        if not any(inter(b, c) > WORLD_SIM for c in centers):
-            centers.append(b)
+        if not any(inter(b, c) > WORLD_SIM for c in bcenters):
+            bcenters.append(b)
     switches = sum(1 for s in same if not s)
     out.update({
         "buckets_2s": len(buckets),
         "same_world_bucket_pct": round(100 * float(np.mean(same)) if same else 0.0, 1),
         "longest_same_world_run_sec": round(longest * BUCKET_SEC, 1),
-        "distinct_worlds": len(centers),
+        "distinct_worlds": len(bcenters),
         "world_switches": switches,
         "world_switches_per_min": round(switches * 60.0 / max(duration, 1e-6), 1),
         "bucket_similarity_to_previous": [round(inter(buckets[i], buckets[i - 1]), 2) for i in range(1, len(buckets))],
@@ -211,12 +217,14 @@ def shot_metrics(path, duration):
     }
 
 
-def detect_spans(path, vf, start_key, end_key):
+def detect_spans(path, vf, start_key, end_key, duration):
     r = run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-an", "-vf", vf, "-f", "null", "-"])
     err = r.stderr.decode("utf-8", "ignore")
     starts = [float(x) for x in re.findall(start_key + r"[:=]\s*([0-9.]+)", err)]
     ends = [float(x) for x in re.findall(end_key + r"[:=]\s*([0-9.]+)", err)]
-    return [[round(s, 2), round(e, 2)] for s, e in zip(starts, ends + [None] * (len(starts) - len(ends))) if e is not None]
+    # A span still open at end-of-file has no *_end line: close it at the duration.
+    ends += [duration] * (len(starts) - len(ends))
+    return [[round(s, 2), round(e, 2)] for s, e in zip(starts, ends)]
 
 
 def loudness(path):
@@ -231,7 +239,7 @@ def loudness(path):
     return {"integrated_lufs": grab(r"I:"), "lra_lu": grab(r"LRA:"), "true_peak_dbtp": grab(r"Peak:")}
 
 
-def speech_metrics(words_path):
+def speech_from_words(words_path, duration):
     w = json.load(open(words_path))
     if isinstance(w, dict):
         w = w.get("words", [])
@@ -241,14 +249,56 @@ def speech_metrics(words_path):
     dead = [{"gap_sec": g, "at_sec": t} for g, t in gaps if g > 0.45]
     span = w[-1]["end"] - w[0]["start"]
     return {
+        "source": "words.json (declared; must be regenerated from the EDL for this edit)",
         "words": len(w),
         "first_word_sec": round(w[0]["start"], 2),
         "last_word_end_sec": round(w[-1]["end"], 2),
+        "tail_after_last_word_sec": round(max(0.0, duration - w[-1]["end"]), 2),
         "words_per_sec": round(len(w) / max(span, 1e-6), 2),
         "dead_air_gaps_over_0_45s": dead,
         "dead_air_total_sec": round(sum(d["gap_sec"] for d in dead), 2),
         "longest_gap_sec": max((g for g, _ in gaps), default=0.0),
-        "note": "words.json must be re-timed to the CURRENT edit or these numbers are fiction",
+    }
+
+
+def speech_from_voice(voice_path, duration):
+    """Measured pauses on the isolated voice stem: 20 ms RMS envelope, threshold set
+    relative to the stem's own noise floor so archival hiss doesn't mask gaps."""
+    sr = 16000
+    raw = run(["ffmpeg", "-v", "error", "-i", voice_path, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"]).stdout
+    x = np.frombuffer(raw, np.float32)
+    if len(x) < sr:
+        return {}
+    hop = sr // 50
+    n = len(x) // hop
+    rms = np.sqrt(np.mean(x[: n * hop].reshape(n, hop) ** 2, axis=1) + 1e-12)
+    db = 20 * np.log10(rms)
+    floor, loud = np.percentile(db, 10), np.percentile(db, 95)
+    thr = max(floor + 10.0, loud - 35.0)
+    active = db > thr
+    if not active.any():
+        return {"source": "voice stem (measured)", "error": "no speech detected"}
+    idx = np.flatnonzero(active)
+    first, last = float(idx[0]) * 0.02, float(idx[-1] + 1) * 0.02
+    gaps, start = [], None
+    for i in range(idx[0], idx[-1] + 1):
+        if not active[i] and start is None:
+            start = i
+        elif active[i] and start is not None:
+            g = float(i - start) * 0.02
+            if g > 0.45:
+                gaps.append({"gap_sec": round(g, 2), "at_sec": round(float(start) * 0.02, 2)})
+            start = None
+    return {
+        "source": "voice stem (measured)",
+        "floor_db": round(float(floor), 1),
+        "threshold_db": round(float(thr), 1),
+        "first_word_sec": round(first, 2),
+        "last_word_end_sec": round(last, 2),
+        "tail_after_last_word_sec": round(max(0.0, duration - last), 2),
+        "dead_air_gaps_over_0_45s": gaps,
+        "dead_air_total_sec": round(sum(g["gap_sec"] for g in gaps), 2),
+        "longest_gap_sec": max((g["gap_sec"] for g in gaps), default=0.0),
     }
 
 
@@ -306,24 +356,58 @@ def evidence(path, duration, out_dir, label, climax):
     grid(imgs, [f"{t:.1f}s @ phone scale" for t in phone_t], 5,
          f"{label} | 02 phone-scale legibility, red = platform UI covers this", os.path.join(out_dir, "02_phone_safezone.jpg"), 390)
 
-    c0 = max(0.0, (climax if climax is not None else duration - 8.0) - (2.0 if climax is not None else 0.0))
-    c_t = [min(c0 + 0.5 * i, duration - 0.05) for i in range(12)]
-    grid([frame_at(path, t, 432, 768) for t in c_t], [f"{t:.1f}s" for t in c_t], 6,
-         f"{label} | 03 climax strip", os.path.join(out_dir, "03_climax_strip.jpg"), 240)
+    # Climax strip always runs to the last frame, so the punchline/ending is never cut off.
+    end = duration - 0.05
+    c0 = max(0.0, (climax - 2.0) if climax is not None else end - 12.0)
+    n = 24
+    step = max(0.5, (end - c0) / (n - 1))
+    c_t = [t for t in np.arange(c0, end, step)][: n - 1] + [end]
+    grid([frame_at(path, t, 432, 768) for t in c_t], [f"{t:.1f}s" for t in c_t], 8,
+         f"{label} | 03 climax strip ({c_t[0]:.1f}s to end)", os.path.join(out_dir, "03_climax_strip.jpg"), 200)
 
-    grid([frame_at(path, duration - 0.05, 432, 768), frame_at(path, 0.0, 432, 768)],
-         [f"END {duration - 0.05:.2f}s", "START 0.00s"], 2,
+    grid([frame_at(path, end, 432, 768), frame_at(path, 0.0, 432, 768)],
+         [f"END {end:.2f}s", "START 0.00s"], 2,
          f"{label} | 04 loop seam", os.path.join(out_dir, "04_loop_seam.jpg"), 360)
+
+
+def bridge_gates(bridge):
+    """Capture-harness results. The harness measures captions from the DOM itself
+    (getBoundingClientRect / computed style on [data-qa-caption]); it never copies
+    builder scene names or descriptions into telemetry."""
+    if bridge is None:
+        return {k: None for k in ("no_console_errors", "no_page_errors", "no_missing_assets",
+                                  "captions_in_safe_zone", "caption_size_ge_64px", "caption_contrast_ge_4_5")}, None
+
+    def count(v):
+        return len(v) if isinstance(v, list) else int(v or 0)
+
+    cap = bridge.get("captions", {})
+    samples = int(cap.get("samples", 0))
+    gates = {
+        "no_console_errors": count(bridge.get("consoleErrors")) == 0,
+        "no_page_errors": count(bridge.get("pageErrors")) == 0,
+        "no_missing_assets": count(bridge.get("missingAssets")) == 0,
+        "captions_in_safe_zone": (samples > 0 and count(cap.get("outsideSafeZone")) == 0) if samples else None,
+        "caption_size_ge_64px": (count(cap.get("undersized")) == 0) if samples else None,
+        "caption_contrast_ge_4_5": (count(cap.get("lowContrast")) == 0) if samples else None,
+    }
+    allowed = ("consoleErrors", "pageErrors", "missingAssets", "captions", "sceneBoundaries", "sfx")
+    return gates, {k: bridge[k] for k in allowed if k in bridge}
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("video")
-    ap.add_argument("--words", help="words.json re-timed to THIS edit")
+    ap.add_argument("--mode", choices=["final", "animatic"], default="final",
+                    help="animatic = draft render: delivery-spec gates are reported but not counted")
+    ap.add_argument("--words", help="words.json for THIS edit (regenerated from the EDL)")
+    ap.add_argument("--voice", help="isolated voice stem for THIS edit (measured pauses; preferred over --words)")
     ap.add_argument("--hero", help="hero frame still, to measure hero-world dwell")
+    ap.add_argument("--bridge", help="capture-harness JSON (errors, missing assets, caption checks, SFX alignment)")
+    ap.add_argument("--exceptions", help="JSON list of {gate, at_sec, rationale} logged gate exceptions")
     ap.add_argument("--out", required=True)
-    ap.add_argument("--label", default="")
-    ap.add_argument("--climax", type=float, help="climax timestamp (sec) for the climax strip")
+    ap.add_argument("--label", default="", help="keep neutral (slug + round); it is printed on every evidence sheet")
+    ap.add_argument("--climax", type=float, help="ad hoc only: start the climax strip 2 s before this time")
     ap.add_argument("--no-images", action="store_true")
     a = ap.parse_args()
 
@@ -332,17 +416,32 @@ def main():
     meta = probe(a.video)
     dur = meta["duration_sec"]
 
-    tel = {"video": a.video, "label": label, "container": meta}
+    tel = {"video": os.path.basename(a.video), "label": label, "mode": a.mode, "container": meta}
     tel["world"] = world_metrics(a.video, dur, a.hero)
     tel["shots"] = shot_metrics(a.video, dur)
     tel["motion"] = motion_metrics(a.video)
-    tel["black_spans"] = detect_spans(a.video, "blackdetect=d=0.05:pix_th=0.08", "black_start", "black_end")
-    tel["freeze_spans"] = detect_spans(a.video, "freezedetect=n=0.003:d=0.5", "freeze_start", "freeze_end")
+    tel["black_spans"] = detect_spans(a.video, "blackdetect=d=0.05:pix_th=0.08", "black_start", "black_end", dur)
+    tel["freeze_spans"] = detect_spans(a.video, "freezedetect=n=0.003:d=0.5", "freeze_start", "freeze_end", dur)
     tel["audio"] = loudness(a.video)
-    if a.words:
-        tel["speech"] = speech_metrics(a.words)
+    sp = {}
+    if a.voice:
+        sp = speech_from_voice(a.voice, dur)
+        if a.words:
+            sp["declared_words"] = speech_from_words(a.words, dur)
+    elif a.words:
+        sp = speech_from_words(a.words, dur)
+    tel["speech"] = sp
+    bg, bridge = bridge_gates(json.load(open(a.bridge)) if a.bridge else None)
+    if bridge is not None:
+        tel["bridge"] = bridge
+    exc = []
+    if a.exceptions and os.path.exists(a.exceptions):
+        for e in json.load(open(a.exceptions)):
+            exc.append({"gate": str(e.get("gate")), "at_sec": e.get("at_sec"), "rationale": str(e.get("rationale", ""))[:160]})
+    tel["exceptions"] = exc
 
-    g, w, au, sp = GATES, tel["world"], tel["audio"], tel.get("speech", {})
+    g, w, au = GATES, tel["world"], tel["audio"]
+    has_sp = bool(sp) and "first_word_sec" in sp
     gates = {
         "resolution_1080x1920": (meta["width"], meta["height"]) == g["resolution"],
         "size_under_45mb": meta["size_mb"] <= g["max_size_mb"],
@@ -352,15 +451,21 @@ def main():
         "no_black_frames": all(e - s <= g["max_black_sec"] for s, e in tel["black_spans"]),
         "no_frozen_frames": all(e - s <= g["max_freeze_sec"] for s, e in tel["freeze_spans"]),
         "dominant_world_le_25pct": w["dominant_world_pct"] <= g["max_dominant_world_pct"],
+        "hero_world_dwell_le_20pct": None if w["hero_world_dwell_pct"] is None else w["hero_world_dwell_pct"] <= g["max_hero_world_dwell_pct"],
         "same_world_run_le_6s": w["longest_same_world_run_sec"] <= g["max_same_world_run_sec"],
         "distinct_worlds_ge_10": w["distinct_worlds"] >= g["min_distinct_worlds"],
         "same_world_buckets_le_40pct": w["same_world_bucket_pct"] <= g["max_same_world_bucket_pct"],
+        "first_word_le_0_5s": sp["first_word_sec"] <= g["max_first_word_sec"] if has_sp else None,
+        "no_dead_air_over_0_8s": sp["longest_gap_sec"] <= g["max_dead_air_gap_sec"] if has_sp else None,
+        "tail_after_last_word_le_1_5s": sp["tail_after_last_word_sec"] <= g["max_tail_after_last_word_sec"] if has_sp else None,
     }
-    if sp:
-        gates["first_word_le_0_5s"] = sp["first_word_sec"] <= g["max_first_word_sec"]
-        gates["no_dead_air_over_0_8s"] = sp["longest_gap_sec"] <= g["max_dead_air_gap_sec"]
+    gates.update(bg)
+    gates = {k: (None if v is None else bool(v)) for k, v in gates.items()}
+    counted = {k: v for k, v in gates.items() if not (a.mode == "animatic" and k in DELIVERY_GATES)}
     tel["gates"] = gates
-    tel["gates_passed"] = f"{sum(gates.values())}/{len(gates)}"
+    tel["gates_counted"] = sorted(counted)
+    tel["gates_passed"] = f"{sum(1 for v in counted.values() if v is True)}/{len(counted)}"
+    tel["gates_missing"] = [k for k, v in counted.items() if v is None]
     tel["thresholds"] = g
 
     with open(os.path.join(a.out, "telemetry.json"), "w") as f:
@@ -372,10 +477,12 @@ def main():
           f"hero-world dwell {w['hero_world_dwell_pct']}% | "
           f"longest same-world run {w['longest_same_world_run_sec']}s | distinct worlds {w['distinct_worlds']} | "
           f"LUFS {au['integrated_lufs']} TP {au['true_peak_dbtp']}"
-          + (f" | dead air {sp['dead_air_total_sec']}s (max gap {sp['longest_gap_sec']}s)" if sp else ""))
-    failed = [k for k, v in gates.items() if not v]
+          + (f" | dead air {sp['dead_air_total_sec']}s (max gap {sp['longest_gap_sec']}s, {sp['source'].split(' (')[0]})" if has_sp else ""))
+    failed = [k for k, v in counted.items() if v is False]
     if failed:
         print("  FAILED:", ", ".join(failed))
+    if tel["gates_missing"]:
+        print("  NOT MEASURED (counts as not passed):", ", ".join(tel["gates_missing"]))
     return 0
 
 
