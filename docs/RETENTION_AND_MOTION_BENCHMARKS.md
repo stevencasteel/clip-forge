@@ -65,6 +65,23 @@ Every agent MUST verify these rules against `beat-sheet.md` and the pre-render c
 
 ---
 
+## 4b. How the Law Is Measured (So It Can't Be Gamed)
+
+Pixel-motion % is a weak signal: a slow camera drift inside one static room still counts as "motion", which is how Episodes `#01–#06` passed motion checks while never leaving their hero room. `scripts/qa_video.py` measures what the viewer actually experiences:
+
+| Telemetry field | Gate | v1 `#01 / #02 / #03` | v1 `#04 / #05 / #06` |
+| :--- | :--- | :--- | :--- |
+| `dominant_world_pct` — share of runtime inside the single largest palette-world | **≤ 25%** | 48% / 63% / 84% | 81% / 87% / 86% |
+| `longest_same_world_run_sec` | **≤ 6 s** | 18 / 30 / 42 s | 42 / 64 / 20 s |
+| `distinct_worlds` (palette clusters of 2 s buckets) | **≥ 10** | 7 / 4 / 3 | 3 / 2 / 3 |
+| `speech.longest_gap_sec` (dead air) | **≤ 0.8 s** | 1.08 / 2.22 / 1.20 s | 2.38 / 1.20 / 1.00 s |
+
+- **Design target vs. measured floor:** design **24–30 shots** per 60s (this document's law). The telemetry enforces the floor — palette-similar scenes (e.g. two warm paper worlds) merge into one measured "world", so ≥ 10 measured worlds is what 24–30 well-designed shots typically produce.
+- **Hero-world budget:** the hero frame's world appears in **≤ 3 shots** (thumb-stop, punchline, or loop seam) — use it as a **portal** (dive through its panels, slides, or compartments), never as the container.
+- **Calibration:** a synthetic 2 s world-switching montage built from v1 footage reads 17% dominant world, 2 s longest run, 13 worlds — the gates are achievable. Metrics are proxies; the Blind Critic's eyes (see `docs/gauntlet/JUDGE_RUBRIC.md`) make the final call.
+
+---
+
 ## 5. What We Explicitly Adapt (NOT Copy Blindly) From the Stickman Kit
 
 - **Keep our visual identity:** We do **NOT** copy generic white bean-head stickmen or thick-ink cartoon clones. YouTube actively suppresses mass-produced lookalike channels (as Caesar himself warns in Section V). Instead, we pair his **empirical retention physics** (2.1s world switches, 83.5% camera motion, 96.6% active motion, 0.8 SFX/sec, every-noun-visualized, 2D subjects in 3D worlds) with **@stevencasteel's unmistakable graphic-design-school tactile mixed media** (archival footage, NB3 photoreal cutouts/puppets, sunlit skeuomorphic materials, real PBR 3D worlds, zero neon clichés).

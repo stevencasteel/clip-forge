@@ -47,6 +47,11 @@ python3 scripts/parse_aistudio.py \
 
 ## Media Storage Policy
 
-GitHub has a 100 MB per-file limit, and large binaries slow down cloud agent clones.
-- **Store in Git:** transcripts, word-level JSONs, `.srt`/`.vtt` subtitles, AI Studio saved JSONs, clip scripts, style guides, asset prompts, edit timelines, and `catalog.json`.
-- **Store outside Git (Google Drive / local disk / cloud bucket):** raw `.mp4`/`.mp3` recordings, 8K transparent PNG assets, and final rendered `.mp4` exports. Reference them via `meta.json` or `clip.json`.
+GitHub has a 100 MB per-file limit, and large binaries slow down cloud agent clones. (See `AGENTS.md` §3 — this is the single source of truth.)
+- **Store in Git:** transcripts, word-level JSONs, `.srt`/`.vtt` subtitles, AI Studio saved JSONs, clip scripts, style guides, asset prompts, edit timelines, `catalog.json`, verified hero frames (`assets/hero-frames/`), verified NB3 plates (`assets/nb3/<slug>/`), **QA-passing** `1080×1920` delivery renders under 45 MB (`renders/`), and QA evidence (`renders/qa/`).
+- **Store outside Git:** raw downloaded source `.mp4`/`.wav`, intermediate frame sequences, and `> 50 MB` archival masters (attach those to GitHub Releases).
+
+## Quality Gate & Gauntlet Loop
+
+- `scripts/qa_video.py` — measures a finished render the way a viewer experiences it (world-switch cadence, dominant-world share, dead air, loudness/true peak, phone-scale safe zones) and writes the evidence pack a judge reviews.
+- `docs/GAUNTLET_LOOP.md` — the adversarial builder ⇄ Blind Critic loop used to rebuild Episodes #01–#03 (and next #04–#06) to a verified bar. Round-0 baseline lives in `renders/qa/gauntlet/round-00/`.

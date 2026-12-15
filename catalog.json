@@ -162,7 +162,23 @@
       ],
       "render_repo_path": "renders/01-alan-moore.mp4",
       "qa_sheet_repo_path": "renders/qa/01-alan-moore-qa-sheet.png",
-      "nb3_assets_repo_dir": "assets/nb3/01-alan-moore/"
+      "nb3_assets_repo_dir": "assets/nb3/01-alan-moore/",
+      "gauntlet": {
+        "round": 0,
+        "telemetry": "renders/qa/gauntlet/round-00/01-alan-moore/telemetry.json",
+        "gates_passed": "6/13",
+        "failed_gates": [
+          "true_peak_ok",
+          "no_frozen_frames",
+          "dominant_world_le_25pct",
+          "same_world_run_le_6s",
+          "distinct_worlds_ge_10",
+          "same_world_buckets_le_40pct",
+          "no_dead_air_over_0_8s"
+        ],
+        "judge_score": null,
+        "verdict": "FAIL"
+      }
     },
     {
       "episode_number": 2,
@@ -183,7 +199,22 @@
       ],
       "render_repo_path": "renders/02-carl-jung.mp4",
       "qa_sheet_repo_path": "renders/qa/02-carl-jung-qa-sheet.png",
-      "nb3_assets_repo_dir": "assets/nb3/02-carl-jung/"
+      "nb3_assets_repo_dir": "assets/nb3/02-carl-jung/",
+      "gauntlet": {
+        "round": 0,
+        "telemetry": "renders/qa/gauntlet/round-00/02-carl-jung/telemetry.json",
+        "gates_passed": "7/13",
+        "failed_gates": [
+          "no_frozen_frames",
+          "dominant_world_le_25pct",
+          "same_world_run_le_6s",
+          "distinct_worlds_ge_10",
+          "same_world_buckets_le_40pct",
+          "no_dead_air_over_0_8s"
+        ],
+        "judge_score": null,
+        "verdict": "FAIL"
+      }
     },
     {
       "episode_number": 3,
@@ -204,7 +235,22 @@
       ],
       "render_repo_path": "renders/03-manly-hall.mp4",
       "qa_sheet_repo_path": "renders/qa/03-manly-hall-qa-sheet.png",
-      "nb3_assets_repo_dir": "assets/nb3/03-manly-hall/"
+      "nb3_assets_repo_dir": "assets/nb3/03-manly-hall/",
+      "gauntlet": {
+        "round": 0,
+        "telemetry": "renders/qa/gauntlet/round-00/03-manly-hall/telemetry.json",
+        "gates_passed": "7/13",
+        "failed_gates": [
+          "no_frozen_frames",
+          "dominant_world_le_25pct",
+          "same_world_run_le_6s",
+          "distinct_worlds_ge_10",
+          "same_world_buckets_le_40pct",
+          "no_dead_air_over_0_8s"
+        ],
+        "judge_score": null,
+        "verdict": "FAIL"
+      }
     },
     {
       "episode_number": 4,
@@ -224,7 +270,21 @@
         "youtube_shorts",
         "tiktok",
         "x"
-      ]
+      ],
+      "gauntlet": {
+        "round": 0,
+        "telemetry": "renders/qa/gauntlet/round-00/04-alan-watts/telemetry.json",
+        "gates_passed": "8/13",
+        "failed_gates": [
+          "dominant_world_le_25pct",
+          "same_world_run_le_6s",
+          "distinct_worlds_ge_10",
+          "same_world_buckets_le_40pct",
+          "no_dead_air_over_0_8s"
+        ],
+        "judge_score": null,
+        "verdict": "FAIL"
+      }
     },
     {
       "episode_number": 5,
@@ -244,7 +304,23 @@
         "youtube_shorts",
         "tiktok",
         "x"
-      ]
+      ],
+      "gauntlet": {
+        "round": 0,
+        "telemetry": "renders/qa/gauntlet/round-00/05-joseph-campbell/telemetry.json",
+        "gates_passed": "6/13",
+        "failed_gates": [
+          "duration_ok",
+          "no_frozen_frames",
+          "dominant_world_le_25pct",
+          "same_world_run_le_6s",
+          "distinct_worlds_ge_10",
+          "same_world_buckets_le_40pct",
+          "no_dead_air_over_0_8s"
+        ],
+        "judge_score": null,
+        "verdict": "FAIL"
+      }
     },
     {
       "episode_number": 6,
@@ -264,7 +340,21 @@
         "youtube_shorts",
         "tiktok",
         "x"
-      ]
+      ],
+      "gauntlet": {
+        "round": 0,
+        "telemetry": "renders/qa/gauntlet/round-00/06-ram-dass/telemetry.json",
+        "gates_passed": "8/13",
+        "failed_gates": [
+          "dominant_world_le_25pct",
+          "same_world_run_le_6s",
+          "distinct_worlds_ge_10",
+          "same_world_buckets_le_40pct",
+          "no_dead_air_over_0_8s"
+        ],
+        "judge_score": null,
+        "verdict": "FAIL"
+      }
     }
   ],
   "roster_path": "roster-36.json"

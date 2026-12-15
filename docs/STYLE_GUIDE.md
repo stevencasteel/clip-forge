@@ -68,7 +68,10 @@ Build around a bespoke physical-world collage backbone while pulling kinetic ene
 - **Full Scene/World Switch Cadence:** **Every 1.8–2.5 seconds** (**24–30 distinct scenes per 60s episode**).
 - **New Visual Event Cadence:** **Every ≤1.0 second**; puppet/micro-motion beat every **0.3–0.8 seconds**.
 - **Audio & SFX Cadence:** Tightened dialogue pacing (~3.4–3.8 words/sec for narrated pieces; dead >0.45s silences trimmed on archival talks) + **~8 frame-locked SFX per 10 seconds** (40–50+ cues/min) tucked cleanly under voice at `-14 LUFS`.
-- **Captions:** Driven by `*-words.json` / `*-subtitles-kinetic.srt` (1–2 punchy words at a time, millisecond-locked to Whisper/Gemini timestamps).
+- **Captions:** Driven by `*-words.json` / `*-subtitles-kinetic.srt` (1–3 punchy words at a time, millisecond-locked to Whisper/Gemini timestamps, re-timed after every edit).
+  - **Phone safe zone:** the caption block sits fully inside `x 60–940, y 220–1440` on the `1080×1920` canvas — platform UI (top tabs, right action rail, bottom caption/username/audio strip) covers everything outside it. v1 Episodes #01–#03 all placed captions at `y ≈ 1520–1650`, under the UI.
+  - **Size & contrast:** active line `≥ 64 px` (≈ 23 pt on a 390 pt-wide phone) and `≥ 4.5:1` contrast against whatever is behind it; never ghost unspoken words below ~70% opacity.
+  - Diegetic styling (comic card, museum plaque, Dymo tape…) is encouraged — but style never overrides size, position, or contrast. Check `02_phone_safezone.jpg` from `scripts/qa_video.py`.
 
 
 

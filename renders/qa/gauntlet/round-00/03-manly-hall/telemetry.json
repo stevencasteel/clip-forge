@@ -1,0 +1,190 @@
+{
+  "video": "renders/03-manly-hall.mp4",
+  "label": "03-manly-hall | R0 baseline (v1 render)",
+  "container": {
+    "duration_sec": 60.667,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_mb": 29.16,
+    "bitrate_kbps": 3845
+  },
+  "world": {
+    "dominant_world_pct": 83.5,
+    "opening_world_dwell_pct": 83.5,
+    "hero_world_dwell_pct": 83.5,
+    "hero_anchor_sec": 51.5,
+    "hero_anchor_match": 0.76,
+    "buckets_2s": 31,
+    "same_world_bucket_pct": 86.7,
+    "longest_same_world_run_sec": 42.0,
+    "distinct_worlds": 3,
+    "world_switches": 4,
+    "world_switches_per_min": 4.0,
+    "bucket_similarity_to_previous": [
+      0.92,
+      0.91,
+      0.81,
+      0.96,
+      0.84,
+      0.83,
+      0.97,
+      0.84,
+      0.83,
+      0.82,
+      0.9,
+      0.94,
+      0.81,
+      0.77,
+      0.9,
+      0.71,
+      0.97,
+      0.91,
+      0.82,
+      0.76,
+      0.44,
+      0.05,
+      0.05,
+      0.93,
+      0.87,
+      0.42,
+      0.85,
+      0.85,
+      0.93,
+      0.81
+    ]
+  },
+  "shots": {
+    "hard_cut_count": 5,
+    "hard_cut_times": [
+      44.23,
+      44.37,
+      44.4,
+      44.9,
+      45.0
+    ],
+    "longest_shot_sec": 44.23
+  },
+  "motion": {
+    "active_motion_pct": 70.3,
+    "motion_note": "weak signal: slow drift inside one static layout still counts as motion; trust world metrics"
+  },
+  "black_spans": [],
+  "freeze_spans": [
+    [
+      0.93,
+      1.6
+    ],
+    [
+      4.6,
+      5.13
+    ],
+    [
+      7.37,
+      7.93
+    ],
+    [
+      12.8,
+      13.3
+    ],
+    [
+      13.67,
+      14.17
+    ],
+    [
+      15.03,
+      15.63
+    ],
+    [
+      16.07,
+      16.67
+    ],
+    [
+      38.8,
+      39.3
+    ]
+  ],
+  "audio": {
+    "integrated_lufs": -14.0,
+    "lra_lu": 3.3,
+    "true_peak_dbtp": -1.5
+  },
+  "speech": {
+    "words": 116,
+    "first_word_sec": 0.0,
+    "last_word_end_sec": 60.38,
+    "words_per_sec": 1.92,
+    "dead_air_gaps_over_0_45s": [
+      {
+        "gap_sec": 1.14,
+        "at_sec": 3.14
+      },
+      {
+        "gap_sec": 1.06,
+        "at_sec": 13.12
+      },
+      {
+        "gap_sec": 0.98,
+        "at_sec": 17.68
+      },
+      {
+        "gap_sec": 1.2,
+        "at_sec": 23.14
+      },
+      {
+        "gap_sec": 0.9,
+        "at_sec": 29.06
+      },
+      {
+        "gap_sec": 0.82,
+        "at_sec": 39.2
+      },
+      {
+        "gap_sec": 0.56,
+        "at_sec": 48.92
+      }
+    ],
+    "dead_air_total_sec": 6.66,
+    "longest_gap_sec": 1.2,
+    "note": "words.json must be re-timed to the CURRENT edit or these numbers are fiction"
+  },
+  "gates": {
+    "resolution_1080x1920": true,
+    "size_under_45mb": true,
+    "duration_ok": true,
+    "lufs_minus14_pm1": true,
+    "true_peak_ok": true,
+    "no_black_frames": true,
+    "no_frozen_frames": false,
+    "dominant_world_le_25pct": false,
+    "same_world_run_le_6s": false,
+    "distinct_worlds_ge_10": false,
+    "same_world_buckets_le_40pct": false,
+    "first_word_le_0_5s": true,
+    "no_dead_air_over_0_8s": false
+  },
+  "gates_passed": "7/13",
+  "thresholds": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "max_size_mb": 45.0,
+    "max_duration_sec": 62.0,
+    "lufs_range": [
+      -15.0,
+      -13.0
+    ],
+    "max_true_peak_dbtp": -1.0,
+    "max_black_sec": 0.1,
+    "max_freeze_sec": 0.5,
+    "max_first_word_sec": 0.5,
+    "max_dead_air_gap_sec": 0.8,
+    "max_dominant_world_pct": 25.0,
+    "max_same_world_run_sec": 6.0,
+    "min_distinct_worlds": 10,
+    "max_same_world_bucket_pct": 40.0
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "video": "renders/05-joseph-campbell.mp4",
+  "label": "05-joseph-campbell | R0 baseline (v1 render)",
+  "container": {
+    "duration_sec": 62.826,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_mb": 21.99,
+    "bitrate_kbps": 2800
+  },
+  "world": {
+    "dominant_world_pct": 87.3,
+    "opening_world_dwell_pct": 89.7,
+    "hero_world_dwell_pct": 99.2,
+    "hero_anchor_sec": 36.5,
+    "hero_anchor_match": 0.82,
+    "buckets_2s": 32,
+    "same_world_bucket_pct": 100.0,
+    "longest_same_world_run_sec": 64.0,
+    "distinct_worlds": 2,
+    "world_switches": 0,
+    "world_switches_per_min": 0.0,
+    "bucket_similarity_to_previous": [
+      0.71,
+      0.97,
+      0.96,
+      0.88,
+      0.94,
+      0.89,
+      0.91,
+      0.81,
+      0.91,
+      0.91,
+      0.78,
+      0.97,
+      0.96,
+      0.96,
+      0.97,
+      0.92,
+      0.97,
+      0.94,
+      0.87,
+      0.97,
+      0.83,
+      0.91,
+      0.91,
+      0.85,
+      0.9,
+      0.96,
+      0.81,
+      0.92,
+      0.97,
+      0.9,
+      0.94
+    ]
+  },
+  "shots": {
+    "hard_cut_count": 0,
+    "hard_cut_times": [],
+    "longest_shot_sec": 62.83
+  },
+  "motion": {
+    "active_motion_pct": 45.3,
+    "motion_note": "weak signal: slow drift inside one static layout still counts as motion; trust world metrics"
+  },
+  "black_spans": [],
+  "freeze_spans": [
+    [
+      4.47,
+      5.03
+    ],
+    [
+      16.97,
+      17.67
+    ],
+    [
+      18.93,
+      19.43
+    ],
+    [
+      19.43,
+      19.93
+    ],
+    [
+      23.6,
+      24.27
+    ],
+    [
+      28.47,
+      29.0
+    ],
+    [
+      34.77,
+      35.6
+    ],
+    [
+      37.8,
+      38.67
+    ],
+    [
+      60.63,
+      61.13
+    ]
+  ],
+  "audio": {
+    "integrated_lufs": -14.1,
+    "lra_lu": 4.0,
+    "true_peak_dbtp": -1.5
+  },
+  "speech": {
+    "words": 129,
+    "first_word_sec": 0.0,
+    "last_word_end_sec": 62.46,
+    "words_per_sec": 2.07,
+    "dead_air_gaps_over_0_45s": [
+      {
+        "gap_sec": 1.2,
+        "at_sec": 5.06
+      },
+      {
+        "gap_sec": 0.58,
+        "at_sec": 14.94
+      },
+      {
+        "gap_sec": 1.0,
+        "at_sec": 25.2
+      },
+      {
+        "gap_sec": 0.72,
+        "at_sec": 29.48
+      },
+      {
+        "gap_sec": 0.82,
+        "at_sec": 53.06
+      }
+    ],
+    "dead_air_total_sec": 4.32,
+    "longest_gap_sec": 1.2,
+    "note": "words.json must be re-timed to the CURRENT edit or these numbers are fiction"
+  },
+  "gates": {
+    "resolution_1080x1920": true,
+    "size_under_45mb": true,
+    "duration_ok": false,
+    "lufs_minus14_pm1": true,
+    "true_peak_ok": true,
+    "no_black_frames": true,
+    "no_frozen_frames": false,
+    "dominant_world_le_25pct": false,
+    "same_world_run_le_6s": false,
+    "distinct_worlds_ge_10": false,
+    "same_world_buckets_le_40pct": false,
+    "first_word_le_0_5s": true,
+    "no_dead_air_over_0_8s": false
+  },
+  "gates_passed": "6/13",
+  "thresholds": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "max_size_mb": 45.0,
+    "max_duration_sec": 62.0,
+    "lufs_range": [
+      -15.0,
+      -13.0
+    ],
+    "max_true_peak_dbtp": -1.0,
+    "max_black_sec": 0.1,
+    "max_freeze_sec": 0.5,
+    "max_first_word_sec": 0.5,
+    "max_dead_air_gap_sec": 0.8,
+    "max_dominant_world_pct": 25.0,
+    "max_same_world_run_sec": 6.0,
+    "min_distinct_worlds": 10,
+    "max_same_world_bucket_pct": 40.0
+  }
+}
